@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "dataset": "UK",
+      "test": "shared_bins_and_counts",
+      "passed": true,
+      "min_mcmc_bin": 6246,
+      "max_mcmc_bin": 6254,
+      "min_laplace_bin": 3274,
+      "laplace_bins_at_least_200": true
+    },
+    {
+      "dataset": "UK",
+      "test": "joint_draws_and_correlations",
+      "passed": true
+    },
+    {
+      "dataset": "UK",
+      "test": "upper_endpoint_mc_uncertainty",
+      "passed": true,
+      "flagged": 0,
+      "beyond_combined_mc_band": 0
+    },
+    {
+      "dataset": "UK",
+      "test": "matched_model_fingerprint",
+      "passed": true
+    },
+    {
+      "dataset": "Canada",
+      "test": "shared_bins_and_counts",
+      "passed": true,
+      "min_mcmc_bin": 6243,
+      "max_mcmc_bin": 6257,
+      "min_laplace_bin": 2267,
+      "laplace_bins_at_least_200": true
+    },
+    {
+      "dataset": "Canada",
+      "test": "joint_draws_and_correlations",
+      "passed": true
+    },
+    {
+      "dataset": "Canada",
+      "test": "upper_endpoint_mc_uncertainty",
+      "passed": true,
+      "flagged": 25,
+      "beyond_combined_mc_band": 17
+    },
+    {
+      "dataset": "Canada",
+      "test": "matched_model_fingerprint",
+      "passed": true
+    },
+    {
+      "test": "selected_indicator_mixing",
+      "passed": true,
+      "max_rhat": 1.001166400883301,
+      "min_bulk_ess": 3898.2679251888935
+    },
+    {
+      "test": "spatial_cv_groups_buffer_and_completeness",
+      "passed": true,
+      "held_out_stations": 2498,
+      "folds": 5
+    }
+  ],
+  "all_passed": true
+}

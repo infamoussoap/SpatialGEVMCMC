@@ -1,0 +1,32 @@
+{
+  "stations": [
+    {
+      "dataset": "Canada",
+      "station": 667,
+      "station_name": "STEFANSSON ISLAND",
+      "n_observations": 3
+    },
+    {
+      "dataset": "Canada",
+      "station": 649,
+      "station_name": "EUREKA A",
+      "n_observations": 3
+    },
+    {
+      "dataset": "UK",
+      "station": 0,
+      "station_name": "foula",
+      "n_observations": 5
+    },
+    {
+      "dataset": "Canada",
+      "station": 131,
+      "station_name": "BOWEN ISLAND BOWEN BAY",
+      "n_observations": 3
+    }
+  ],
+  "control_rule": "First station in finalized ordering with n=3, .95<=R_mu<=1.05, .02<=U(z100)<=.03 and .94<=C(z100)<=.96; selected for illustration only",
+  "eligible_controls": 5,
+  "exact_control_criteria_met": true,
+  "fallback_rule": "If none qualify, minimize |log R_mu|/.05 + |U-.025|/.005 + |C-.95|/.01 among n=3 stations; ties use finalized station order. This fallback is an illustration, not a confirmed agreement case."
+}

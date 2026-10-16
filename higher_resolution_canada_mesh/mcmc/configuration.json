@@ -1,0 +1,72 @@
+{
+  "run": {
+    "chains": 5,
+    "samples": 5000,
+    "chunk_size": 250
+  },
+  "adaptation": {
+    "windows": 4,
+    "window_size": 1000,
+    "tune": 500,
+    "settle": 500
+  },
+  "lrsol": {
+    "steps": 8,
+    "total_angle": 1.0,
+    "target_accept": 0.8,
+    "min_total_angle": 0.0001,
+    "max_total_angle": 1.5707963267948966,
+    "angle_jitter": 0.0
+  },
+  "centered": {
+    "steps": 8,
+    "total_angle": 0.3,
+    "target_accept": 0.8,
+    "min_total_angle": 0.0001,
+    "max_total_angle": 1.5707963267948966,
+    "angle_jitter": 0.0
+  },
+  "laplace": {
+    "maxiter": 1500,
+    "refresh_maxiter": 1500
+  },
+  "shared_angles": true,
+  "xi": {
+    "xi_max": 0.5,
+    "zeta_prior_mean": 0.0,
+    "zeta_prior_sd": 0.65
+  },
+  "sampler": "blocked_asis_median_fields",
+  "implementation_package": "lrsol_asis_gev",
+  "cooldown_before_each_fit_s": 300,
+  "model": {
+    "mu_prior": {
+      "rho0": 600.0,
+      "p_rho": 0.5,
+      "tau0": 40.0,
+      "p_tau": 0.5
+    },
+    "logsigma_prior": {
+      "rho0": 600.0,
+      "p_rho": 0.5,
+      "tau0": 1.0,
+      "p_tau": 0.5
+    },
+    "mu_intercept": 33.917807,
+    "logsigma_intercept": 3.25422,
+    "response_units": "cm",
+    "coordinate_units": "km"
+  },
+  "seed": 2026101403,
+  "dataset": "Canada",
+  "source_csv": "Experiments/finalized_data/eccc_annual_max_monthly_snowfall_1996_2025_clean_coord_fixed_nonzero.csv",
+  "mesh": "higher_resolution_canada_mesh/mesh.npz",
+  "extension": {
+    "check_every": 1000,
+    "maximum_samples": 10000,
+    "rhat_limit": 1.01,
+    "ess_bulk_min": 400,
+    "ess_tail_min": 400,
+    "scope": "All sampler coordinates and both mesh fields"
+  }
+}

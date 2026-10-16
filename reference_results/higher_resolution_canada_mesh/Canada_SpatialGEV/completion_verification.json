@@ -1,0 +1,38 @@
+{
+  "verified_utc": "2026-10-16T10:10:42.751511+00:00",
+  "passed": true,
+  "model_matches_mcmc": true,
+  "optimizer_and_curvature_checks_passed": true,
+  "saved_array_shapes": {
+    "mesh_mu": [
+      1,
+      25000,
+      3951
+    ],
+    "mesh_logsigma": [
+      1,
+      25000,
+      3951
+    ],
+    "theta_samples": [
+      1,
+      25000,
+      5
+    ],
+    "hyper_samples": [
+      1,
+      25000,
+      4
+    ],
+    "xi_samples": [
+      1,
+      25000
+    ]
+  },
+  "all_saved_draws_finite": true,
+  "analytic_field_means_verified": true,
+  "source_hashes_verified": true,
+  "invalid_observed_support_draws": 0,
+  "fit_s": 76.22972158399352,
+  "total_wall_s": 143.13291033399582
+}

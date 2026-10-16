@@ -1,0 +1,2 @@
+initialization_s,input_and_model_setup_s,sampler_initialization_s,laplace_reference_s,burnin_s,sampling_s,mcmc_compilation_s,sampling_compilation_s,reference_adaptation_s,other_run_overhead_s,analysis_s
+24.322453625733033,1.1032264588866383,23.219227166846395,22.990303167141974,475.8887594998814,716.6629528331105,2.1293378330301493,0.0,44.617362833814695,6.888697708025575,100.93830612488091

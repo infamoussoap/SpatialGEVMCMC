@@ -1,0 +1,231 @@
+{
+  "first_passing_samples_per_chain": {
+    "UK": 2000,
+    "Canada": 4000
+  },
+  "thresholds": {
+    "rhat_strictly_below": 1.01,
+    "ess_bulk_min": 400,
+    "ess_tail_min": 400
+  },
+  "prefix_step": 1000,
+  "summary": [
+    {
+      "dataset": "UK",
+      "samples_per_chain": 1000,
+      "group": "key_parameters",
+      "parameters": 5,
+      "failed": 1,
+      "max_rhat": 1.010899686057776,
+      "min_bulk_ess": 426.24906786704804,
+      "min_tail_ess": 600.8367638530874,
+      "passed": false
+    },
+    {
+      "dataset": "UK",
+      "samples_per_chain": 1000,
+      "group": "all_sampler_parameters",
+      "parameters": 2685,
+      "failed": 2,
+      "max_rhat": 1.010899686057776,
+      "min_bulk_ess": 426.24906786704804,
+      "min_tail_ess": 600.8367638530874,
+      "passed": false
+    },
+    {
+      "dataset": "UK",
+      "samples_per_chain": 1000,
+      "group": "physical_fields",
+      "parameters": 2674,
+      "failed": 0,
+      "max_rhat": 1.0034394792584416,
+      "min_bulk_ess": 2698.910405262012,
+      "min_tail_ess": 2671.878953520884,
+      "passed": true
+    },
+    {
+      "dataset": "UK",
+      "samples_per_chain": 2000,
+      "group": "key_parameters",
+      "parameters": 5,
+      "failed": 0,
+      "max_rhat": 1.0033541429164796,
+      "min_bulk_ess": 944.7820099671636,
+      "min_tail_ess": 1389.1208718962337,
+      "passed": true
+    },
+    {
+      "dataset": "UK",
+      "samples_per_chain": 2000,
+      "group": "all_sampler_parameters",
+      "parameters": 2685,
+      "failed": 0,
+      "max_rhat": 1.0038124003551456,
+      "min_bulk_ess": 944.7820099671636,
+      "min_tail_ess": 1389.1208718962337,
+      "passed": true
+    },
+    {
+      "dataset": "UK",
+      "samples_per_chain": 2000,
+      "group": "physical_fields",
+      "parameters": 2674,
+      "failed": 0,
+      "max_rhat": 1.001882399968758,
+      "min_bulk_ess": 5142.65619572831,
+      "min_tail_ess": 5967.791089851302,
+      "passed": true
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 1000,
+      "group": "key_parameters",
+      "parameters": 5,
+      "failed": 2,
+      "max_rhat": 1.0265228250221894,
+      "min_bulk_ess": 155.99037153277698,
+      "min_tail_ess": 298.72431077473414,
+      "passed": false
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 1000,
+      "group": "all_sampler_parameters",
+      "parameters": 3875,
+      "failed": 4,
+      "max_rhat": 1.0265228250221894,
+      "min_bulk_ess": 155.99037153277698,
+      "min_tail_ess": 298.72431077473414,
+      "passed": false
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 1000,
+      "group": "physical_fields",
+      "parameters": 3864,
+      "failed": 0,
+      "max_rhat": 1.0053753463323991,
+      "min_bulk_ess": 1310.454738761135,
+      "min_tail_ess": 1174.3645060483657,
+      "passed": true
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 2000,
+      "group": "key_parameters",
+      "parameters": 5,
+      "failed": 2,
+      "max_rhat": 1.0186572594022232,
+      "min_bulk_ess": 320.9071684774403,
+      "min_tail_ess": 596.9363416734445,
+      "passed": false
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 2000,
+      "group": "all_sampler_parameters",
+      "parameters": 3875,
+      "failed": 4,
+      "max_rhat": 1.0186572594022232,
+      "min_bulk_ess": 320.9071684774403,
+      "min_tail_ess": 596.9363416734445,
+      "passed": false
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 2000,
+      "group": "physical_fields",
+      "parameters": 3864,
+      "failed": 0,
+      "max_rhat": 1.0024406106580637,
+      "min_bulk_ess": 2174.217645526107,
+      "min_tail_ess": 2621.9216438555586,
+      "passed": true
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 3000,
+      "group": "key_parameters",
+      "parameters": 5,
+      "failed": 1,
+      "max_rhat": 1.0128304317920596,
+      "min_bulk_ess": 455.3501639885202,
+      "min_tail_ess": 909.7737187091261,
+      "passed": false
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 3000,
+      "group": "all_sampler_parameters",
+      "parameters": 3875,
+      "failed": 2,
+      "max_rhat": 1.0128304317920596,
+      "min_bulk_ess": 455.3501639885202,
+      "min_tail_ess": 909.7737187091261,
+      "passed": false
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 3000,
+      "group": "physical_fields",
+      "parameters": 3864,
+      "failed": 0,
+      "max_rhat": 1.002215630344119,
+      "min_bulk_ess": 3291.3718144707677,
+      "min_tail_ess": 3542.4721146979086,
+      "passed": true
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 4000,
+      "group": "key_parameters",
+      "parameters": 5,
+      "failed": 0,
+      "max_rhat": 1.0060191506475065,
+      "min_bulk_ess": 612.2461823554783,
+      "min_tail_ess": 1155.2232346741102,
+      "passed": true
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 4000,
+      "group": "all_sampler_parameters",
+      "parameters": 3875,
+      "failed": 0,
+      "max_rhat": 1.0060191506475065,
+      "min_bulk_ess": 612.2461823554783,
+      "min_tail_ess": 1155.2232346741102,
+      "passed": true
+    },
+    {
+      "dataset": "Canada",
+      "samples_per_chain": 4000,
+      "group": "physical_fields",
+      "parameters": 3864,
+      "failed": 0,
+      "max_rhat": 1.0016118152548918,
+      "min_bulk_ess": 4176.719957327042,
+      "min_tail_ess": 5021.32751860795,
+      "passed": true
+    }
+  ],
+  "provenance": {
+    "UK": {
+      "posterior_directory": "Experiments/UK_MCMC/posterior",
+      "chains": 5,
+      "available_samples_per_chain": 5000,
+      "discarded_burnin": 3000,
+      "model_fingerprint": "9c8efdb77656c4d8b5c022c0eea179bed3027f95470ca4e194f84a8378a48ab6",
+      "metadata_sha256": "a53aae48be1bc4a82521790afac207e3ef14e5abce4014739a577618600f5e35"
+    },
+    "Canada": {
+      "posterior_directory": "Experiments/Canada_MCMC/posterior",
+      "chains": 5,
+      "available_samples_per_chain": 5000,
+      "discarded_burnin": 3000,
+      "model_fingerprint": "21dfecc19174494b2eab3a104d1c5f2c57863f1c758bc4cfa952bfa2c41e0d2a",
+      "metadata_sha256": "3c98981e1cf81736a709d6b4876e99aa73a840f6767afa3b2d73cf0c0c7c48af"
+    }
+  },
+  "interpretation": "Diagnostic screens do not prove convergence. First pass refers to the tested grid."
+}

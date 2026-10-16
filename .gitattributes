@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.npz binary
+*.npy binary
+*.png binary
+*.pdf binary
+# Preserve finalized CSV bytes, including the original UK CRLF endings.
+Experiments/finalized_data/*.csv -text whitespace=cr-at-eol

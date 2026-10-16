@@ -1,0 +1,218 @@
+{
+  "UK": {
+    "dataset": "UK",
+    "sampler": "blocked_asis_median_fields",
+    "implementation_package": "lrsol_asis_gev",
+    "chains": 5,
+    "burnin_iterations": 3000,
+    "samples_per_chain": 5000,
+    "total_retained_draws": 25000,
+    "timing": {
+      "initialization_s": 12.31794587476179,
+      "input_and_model_setup_s": 0.8489106658380479,
+      "sampler_initialization_s": 11.469035208923742,
+      "laplace_reference_s": 11.238435999955982,
+      "burnin_s": 316.2586011248641,
+      "sampling_s": 486.1754864579998,
+      "mcmc_compilation_s": 1.5373279580380768,
+      "sampling_compilation_s": 0.0,
+      "reference_adaptation_s": 20.13570895884186,
+      "other_run_overhead_s": 3.266835833201185,
+      "analysis_s": 67.93410591594875
+    },
+    "key_parameters": {
+      "parameters": 5,
+      "failed": 0,
+      "max_rhat": 1.0011526280003238,
+      "min_bulk_ess": 2128.6731163209724,
+      "median_bulk_ess": 6141.477716211904,
+      "min_tail_ess": 3874.798936733676,
+      "min_bulk_ess_per_second": 4.3784048674055605,
+      "median_bulk_ess_per_second": 12.632224139796199
+    },
+    "all_sampler_parameters": {
+      "parameters": 2685,
+      "failed": 0,
+      "max_rhat": 1.0011526280003238,
+      "min_bulk_ess": 2128.6731163209724,
+      "median_bulk_ess": 20658.98707620219,
+      "min_tail_ess": 3874.798936733676,
+      "min_bulk_ess_per_second": 4.3784048674055605,
+      "median_bulk_ess_per_second": 42.492860400494294
+    },
+    "physical_fields": {
+      "parameters": 2674,
+      "failed": 0,
+      "max_rhat": 1.0006660867478143,
+      "min_bulk_ess": 12186.902592469929,
+      "median_bulk_ess": 19964.973285924567,
+      "min_tail_ess": 15940.54269125611,
+      "min_bulk_ess_per_second": 25.06688002979505,
+      "median_bulk_ess_per_second": 41.06536393140283
+    },
+    "reference_update_iterations": [
+      1000,
+      2000
+    ],
+    "reference_fit_success": [
+      true,
+      true
+    ],
+    "frozen_angles": [
+      [
+        1.5707963267948968,
+        1.5707963267948968
+      ],
+      [
+        1.5707963267948968,
+        1.5707963267948968
+      ],
+      [
+        1.5707963267948968,
+        1.5707963267948968
+      ],
+      [
+        1.5707963267948968,
+        1.5707963267948968
+      ],
+      [
+        1.5707963267948968,
+        1.5707963267948968
+      ]
+    ],
+    "angle_freeze_iteration": 2500,
+    "chain_seeds": [
+      3568076354,
+      2150659036,
+      2415949621,
+      1128784162,
+      883813830
+    ],
+    "ess_definition": "Rank-normalized bulk and tail ESS",
+    "tail_ess_quantiles": [
+      0.05,
+      0.95
+    ],
+    "ess_per_second_denominator": "Five-chain sampling wall time",
+    "sampling_time_includes_file_io": true,
+    "burnin_samples_saved": false,
+    "sampling_time_excludes_analysis": true,
+    "independent_chain_random_streams": true,
+    "burnin_adaptation": "Shared reference and block angles",
+    "diagnostic_thresholds": {
+      "rhat": 1.01,
+      "ess_bulk": 400,
+      "ess_tail": 400
+    },
+    "model_fingerprint": "9c8efdb77656c4d8b5c022c0eea179bed3027f95470ca4e194f84a8378a48ab6",
+    "complete": true
+  },
+  "Canada": {
+    "dataset": "Canada",
+    "sampler": "blocked_asis_median_fields",
+    "implementation_package": "lrsol_asis_gev",
+    "chains": 5,
+    "burnin_iterations": 3000,
+    "samples_per_chain": 5000,
+    "total_retained_draws": 25000,
+    "timing": {
+      "initialization_s": 24.322453625733033,
+      "input_and_model_setup_s": 1.1032264588866383,
+      "sampler_initialization_s": 23.219227166846395,
+      "laplace_reference_s": 22.990303167141974,
+      "burnin_s": 475.8887594998814,
+      "sampling_s": 716.6629528331105,
+      "mcmc_compilation_s": 2.1293378330301493,
+      "sampling_compilation_s": 0.0,
+      "reference_adaptation_s": 44.617362833814695,
+      "other_run_overhead_s": 6.888697708025575,
+      "analysis_s": 100.93830612488091
+    },
+    "key_parameters": {
+      "parameters": 5,
+      "failed": 0,
+      "max_rhat": 1.0070174281709046,
+      "min_bulk_ess": 765.3973011202062,
+      "median_bulk_ess": 5450.841511814179,
+      "min_tail_ess": 1656.9341528868777,
+      "min_bulk_ess_per_second": 1.0680017686060639,
+      "median_bulk_ess_per_second": 7.605864779623286
+    },
+    "all_sampler_parameters": {
+      "parameters": 3875,
+      "failed": 0,
+      "max_rhat": 1.0070174281709046,
+      "min_bulk_ess": 765.3973011202062,
+      "median_bulk_ess": 18152.731920074817,
+      "min_tail_ess": 1656.9341528868777,
+      "min_bulk_ess_per_second": 1.0680017686060639,
+      "median_bulk_ess_per_second": 25.32952463680936
+    },
+    "physical_fields": {
+      "parameters": 3864,
+      "failed": 0,
+      "max_rhat": 1.0013853585042678,
+      "min_bulk_ess": 5144.865523127514,
+      "median_bulk_ess": 17088.27400667357,
+      "min_tail_ess": 6691.631763312629,
+      "min_bulk_ess_per_second": 7.1789193271241984,
+      "median_bulk_ess_per_second": 23.844226828134822
+    },
+    "reference_update_iterations": [
+      1000,
+      2000
+    ],
+    "reference_fit_success": [
+      true,
+      true
+    ],
+    "frozen_angles": [
+      [
+        1.5707963267948968,
+        1.482952869702713
+      ],
+      [
+        1.5707963267948968,
+        1.482952869702713
+      ],
+      [
+        1.5707963267948968,
+        1.482952869702713
+      ],
+      [
+        1.5707963267948968,
+        1.482952869702713
+      ],
+      [
+        1.5707963267948968,
+        1.482952869702713
+      ]
+    ],
+    "angle_freeze_iteration": 2500,
+    "chain_seeds": [
+      3483871200,
+      2231686292,
+      652608695,
+      1846568130,
+      1395196914
+    ],
+    "ess_definition": "Rank-normalized bulk and tail ESS",
+    "tail_ess_quantiles": [
+      0.05,
+      0.95
+    ],
+    "ess_per_second_denominator": "Five-chain sampling wall time",
+    "sampling_time_includes_file_io": true,
+    "burnin_samples_saved": false,
+    "sampling_time_excludes_analysis": true,
+    "independent_chain_random_streams": true,
+    "burnin_adaptation": "Shared reference and block angles",
+    "diagnostic_thresholds": {
+      "rhat": 1.01,
+      "ess_bulk": 400,
+      "ess_tail": 400
+    },
+    "model_fingerprint": "21dfecc19174494b2eab3a104d1c5f2c57863f1c758bc4cfa952bfa2c41e0d2a",
+    "complete": true
+  }
+}

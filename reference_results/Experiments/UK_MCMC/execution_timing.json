@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-10-15T13:19:31.078363+00:00",
+  "cooldown": {
+    "dataset": "UK",
+    "seconds_required": 300,
+    "started_at": "2026-10-15T13:14:31.066548+00:00",
+    "finished_at": "2026-10-15T13:19:31.078091+00:00",
+    "elapsed_s": 300.00969416694716
+  },
+  "dataset": "UK",
+  "method": "MCMC",
+  "finished_at": "2026-10-15T13:34:19.844145+00:00",
+  "fit_and_analysis_wall_s": 888.7519995418843
+}

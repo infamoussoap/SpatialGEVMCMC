@@ -1,0 +1,49 @@
+{
+  "prepared_date": "2026-10-16",
+  "python": "3.12.13",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "direct_packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "jax": "0.10.1",
+    "jaxlib": "0.10.1",
+    "numba": "0.65.1",
+    "llvmlite": "0.47.0",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "arviz": "1.2.0",
+    "xarray": "2026.4.0",
+    "scikit-learn": "1.8.0",
+    "pyproj": "3.7.2",
+    "shapely": "2.1.2"
+  },
+  "original_run_environments": {
+    "Canada_original": {
+      "python": "3.12.13",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "jax": "0.10.1",
+      "jax_backend": "cpu",
+      "x64": true,
+      "platform": "macOS-26.6.2-arm64-arm-64bit"
+    },
+    "UK_original": {
+      "python": "3.12.13",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "jax": "0.10.1",
+      "jax_backend": "cpu",
+      "x64": true,
+      "platform": "macOS-26.6.2-arm64-arm-64bit"
+    },
+    "Canada_high_resolution": {
+      "python": "3.12.13",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "jax": "0.10.1",
+      "jax_backend": "cpu",
+      "x64": true,
+      "platform": "macOS-27.0.1-arm64-arm-64bit"
+    }
+  }
+}

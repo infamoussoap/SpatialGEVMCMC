@@ -1,0 +1,8 @@
+{
+  "started_at": "2026-10-15T13:34:19.844826+00:00",
+  "cooldown": null,
+  "dataset": "Canada",
+  "method": "SpatialGEV",
+  "finished_at": "2026-10-15T13:35:06.192484+00:00",
+  "fit_and_analysis_wall_s": 46.34725570795126
+}

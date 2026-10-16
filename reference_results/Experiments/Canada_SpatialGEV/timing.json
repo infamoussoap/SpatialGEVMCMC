@@ -1,0 +1,9 @@
+{
+  "input_and_model_setup_s": 1.526456749998033,
+  "fit_s": 26.543884999817237,
+  "setup_and_fit_s": 28.099992249859497,
+  "optimization_s": 16.660723874811083,
+  "gaussian_sampling_and_io_s": 15.234893249813467,
+  "analysis_s": 0.7279681670479476,
+  "total_wall_s": 44.13619216601364
+}

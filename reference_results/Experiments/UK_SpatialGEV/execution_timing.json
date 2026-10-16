@@ -1,0 +1,8 @@
+{
+  "started_at": "2026-10-15T13:35:06.192978+00:00",
+  "cooldown": null,
+  "dataset": "UK",
+  "method": "SpatialGEV",
+  "finished_at": "2026-10-15T13:35:35.817182+00:00",
+  "fit_and_analysis_wall_s": 29.62394691701047
+}

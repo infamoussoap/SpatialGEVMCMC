@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "metric_identical_to_original": true,
+  "known_ratio_case": {
+    "expected": 3.0,
+    "observed": 2.9999999999999996
+  },
+  "quartile_counts_verified": true
+}

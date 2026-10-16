@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "sampling_run": false,
+  "mesh_type": "single_fixed_P1_FEM_mesh",
+  "units": "km",
+  "projected_crs": "EPSG:3347",
+  "source_mesh": "finalized_meshes/Canada/mesh.npz",
+  "design": {
+    "lattice_spacing_km": 77.78174593052022,
+    "target_nodal_density_ratio": 2,
+    "boundary_clearance_spacing_ratio": 0.52,
+    "outer_boundary_unchanged": true,
+    "minimum_accepted_angle_deg": 20
+  },
+  "previous_coefficients_per_field": 1932,
+  "actual_nodal_density_ratio": 2.0450310559006213,
+  "data_unchanged": true,
+  "validation": {
+    "vertices": 3951,
+    "triangles": 7584,
+    "coefficients_per_field": 3951,
+    "field_coefficients": 7902,
+    "free_parameters_per_chain": 7907,
+    "stations": 2498,
+    "stations_inside": 2498,
+    "unique_edges": 11534,
+    "boundary_edges": 316,
+    "minimum_edge_km": 39.10272304885368,
+    "median_edge_km": 77.78174593052029,
+    "maximum_edge_km": 124.2382874425628,
+    "minimum_angle_deg": 20.272551429802455,
+    "domain_symmetric_difference_km2": 1.9818280350136774e-09,
+    "triangle_overlap_error_km2": 1.4901161193847656e-08,
+    "partition_of_unity_error": 2.220446049250313e-16,
+    "linear_interpolation_error_km": 1.8189894035458565e-12,
+    "stiffness_constant_null_error": 1.2212453270876722e-15,
+    "connected_components": 1,
+    "holes": 0,
+    "fem_sparse_solve_checks": [
+      {
+        "range_km": 139,
+        "relative_solve_error": 8.640121238034036e-16
+      },
+      {
+        "range_km": 165,
+        "relative_solve_error": 1.256909739808664e-15
+      },
+      {
+        "range_km": 328,
+        "relative_solve_error": 5.348129093953331e-15
+      },
+      {
+        "range_km": 600,
+        "relative_solve_error": 3.504156494049452e-14
+      }
+    ]
+  }
+}

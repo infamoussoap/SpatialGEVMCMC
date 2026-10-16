@@ -1,0 +1,38 @@
+{
+  "fields": [
+    "mu",
+    "logsigma"
+  ],
+  "mesh_vertices": 3951,
+  "difference": "MCMC minus SpatialGEV",
+  "mcmc_chains": 5,
+  "mcmc_samples_per_chain": 9000,
+  "mcmc_total_draws": 45000,
+  "mcmc_estimator": "Mean over all retained mesh-field draws; no thinning.",
+  "spatialgev_estimator": "Analytic mean of fitted joint Gaussian.",
+  "plotting_domain": "Complete mesh including boundary buffer.",
+  "mean_color_scales": "Shared between methods within each field.",
+  "difference_color_scales": "Symmetric about zero; no clipping.",
+  "metric_scope": "Unweighted mesh vertices including boundary buffer.",
+  "metrics": {
+    "mu": {
+      "minimum_difference": -4.7727260863898096,
+      "maximum_difference": 1.417692457948668,
+      "mean_absolute_difference": 0.28646420922849153,
+      "root_mean_square_difference": 0.48716851684854046
+    },
+    "logsigma": {
+      "minimum_difference": -0.021803123724304818,
+      "maximum_difference": 0.3314893130705314,
+      "mean_absolute_difference": 0.04899354114609888,
+      "root_mean_square_difference": 0.0675860132291869
+    }
+  },
+  "source_sha256": {
+    "mcmc/posterior_fields.csv": "1eef314914a0ab559e95c8f2cd2f4eba6b10d125e3589fb89fa6733a7d091881",
+    "Canada_SpatialGEV/posterior_fields.csv": "697128b79e240a1d9e7090c8c13c927f750926643e0113ff7fa38694e8d3d238",
+    "mesh.npz": "f01a18a59d86f9459406116e556a2118a4f7b241534897e3d06413fb1be00709",
+    "design_geometry.geojson": "fafe745ed795d8b8964a28bcb9a096d1af71c658705639cf0bf24126720dae33",
+    "plot_posterior_comparison.py": "7d3243d56dc7129adfa6a24e08650d2218ae34e401e1204ad374ab75e19fb08c"
+  }
+}

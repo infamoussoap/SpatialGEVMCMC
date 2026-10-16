@@ -1,0 +1,9 @@
+numpy>=2.0
+scipy>=1.12
+jax>=0.4.35
+numba>=0.60
+pandas>=2.2
+matplotlib>=3.8
+arviz>=0.20
+xarray>=2024.1
+scikit-learn>=1.6

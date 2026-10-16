@@ -1,0 +1,59 @@
+# Local environments and Python/native caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+.mplconfig/
+.DS_Store
+
+# Large generated inference files; finalized mesh arrays remain tracked.
+**/posterior/
+**/segments/
+**/checkpoints/
+**/adaptation/
+**/*_z100.npy
+**/top5_draws.npz
+
+# Writable output beside the original experiment runners
+/Experiments/logs/
+/Experiments/*.csv
+/Experiments/*.png
+/Experiments/*.json
+!/Experiments/settings.json
+/Experiments/*_MCMC/*
+!/Experiments/*_MCMC/run.py
+/Experiments/*_SpatialGEV/*
+!/Experiments/*_SpatialGEV/run.py
+/Experiments/prefix_convergence/UK/
+/Experiments/prefix_convergence/Canada/
+/Experiments/mcmc_vs_laplace/**/*.csv
+/Experiments/mcmc_vs_laplace/**/*.json
+/Experiments/mcmc_vs_laplace/**/*.png
+/Experiments/mcmc_vs_laplace/**/*.pdf
+/Experiments/mcmc_vs_laplace/**/*.svg
+/Experiments/mcmc_vs_laplace/**/*.npz
+
+# Writable higher-resolution output; preserve configuration/runtime sources.
+/higher_resolution_canada_mesh/mcmc/*.csv
+/higher_resolution_canada_mesh/mcmc/*.png
+/higher_resolution_canada_mesh/mcmc/*.json
+!/higher_resolution_canada_mesh/mcmc/configuration.json
+/higher_resolution_canada_mesh/mcmc/convergence/
+/higher_resolution_canada_mesh/Canada_SpatialGEV/*.csv
+/higher_resolution_canada_mesh/Canada_SpatialGEV/*.png
+/higher_resolution_canada_mesh/Canada_SpatialGEV/*.json
+/higher_resolution_canada_mesh/funnel_diagnostics/*.csv
+/higher_resolution_canada_mesh/funnel_diagnostics/*.png
+/higher_resolution_canada_mesh/funnel_diagnostics/*.json
+/higher_resolution_canada_mesh/funnel_diagnostics/hexagon_counts/
+/higher_resolution_canada_mesh/posterior_comparison/
+
+# Transient status, locks, and logs
+*.log
+*.lock
+*.tmp

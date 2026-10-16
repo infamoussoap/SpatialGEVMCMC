@@ -1,0 +1,78 @@
+{
+  "complete": true,
+  "sampling_run": false,
+  "mesh_type": "single_fixed_P1_FEM_mesh",
+  "units": "km",
+  "projected_crs": "EPSG:3347",
+  "source_mesh": "spde_lrgev/analyses/canada_hudson_bay_coarsening_20261014/hudson_edge300",
+  "design": {
+    "lattice_spacing_km": 110,
+    "minimum_edge_constraint_km": 60,
+    "maximum_vertices": 2000,
+    "outer_boundary_unchanged": true,
+    "coastal_margin_km": 400,
+    "minimum_accepted_angle_deg": 20
+  },
+  "validation": {
+    "unique_edges": 5635,
+    "minimum_edge_km": 62.45324248170175,
+    "median_edge_km": 109.99999999999997,
+    "mode_edge_km": 110.0,
+    "mode_edge_count": 5136,
+    "mode_grouping_precision_km": 1e-06,
+    "maximum_edge_km": 203.68646814268806,
+    "vertices": 1932,
+    "coefficients_per_field": 1932,
+    "triangles": 3704,
+    "stations": 2498,
+    "stations_inside": 2498,
+    "minimum_angle_deg": 22.45634225432896,
+    "station_triangle_maximum_edge_km": 110.00000000000037,
+    "minimum_coastal_margin_km": 401.51819562565873,
+    "minimum_station_boundary_margin_km": 405.03655766128026,
+    "partition_of_unity_error": 2.220446049250313e-16,
+    "linear_interpolation_error_km": 1.8189894035458565e-12,
+    "stiffness_constant_null_error": 9.992007221626409e-16,
+    "connected_components": 1,
+    "holes": 0,
+    "fem_sparse_solve_checks": [
+      {
+        "range_km": 139,
+        "relative_solve_error": 3.18680972355335e-16
+      },
+      {
+        "range_km": 165,
+        "relative_solve_error": 3.1019333577500206e-16
+      },
+      {
+        "range_km": 328,
+        "relative_solve_error": 3.8764656702241693e-16
+      },
+      {
+        "range_km": 600,
+        "relative_solve_error": 4.649112964760698e-16
+      }
+    ],
+    "field_coefficients": 3864,
+    "free_parameters_per_chain": 3869
+  },
+  "previous_edge_statistics": {
+    "unique_edges": 7138,
+    "minimum_edge_km": 28.79853035207255,
+    "median_edge_km": 95.0,
+    "mode_edge_km": 95.0,
+    "mode_edge_count": 4926,
+    "mode_grouping_precision_km": 1e-06,
+    "maximum_edge_km": 251.34637455096535
+  },
+  "previous_coefficients_per_field": 2424,
+  "model_validation": {
+    "dimension": 3869,
+    "initial_state_support_valid": true,
+    "initial_log_posterior": -146328.1812400238
+  },
+  "data_unchanged": true,
+  "current_configuration": "spde_lrgev/analyses/canada_snowfall/current_config.json",
+  "build_script_sha256": "2395a91ec06ae965e6d40f8a290f034c84315ad1772a1ca2e75e3d9edb1eeaee",
+  "build_and_validation_s": 6.80070074996911
+}

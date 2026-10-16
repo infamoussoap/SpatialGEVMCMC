@@ -1,0 +1,9 @@
+dataset,region,stations,mu_failures,z100_failures,z100_failure_percent
+UK,Central,1647,0,0,0.0
+UK,North,1647,1,40,2.428658166363084
+UK,North10,495,1,33,6.666666666666667
+UK,South,1647,0,0,0.0
+Canada,Central,833,2,26,3.12124849939976
+Canada,North,832,74,236,28.365384615384613
+Canada,North10,250,66,172,68.8
+Canada,South,833,2,13,1.56062424969988

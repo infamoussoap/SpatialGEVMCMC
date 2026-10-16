@@ -1,0 +1,63 @@
+{
+  "complete": true,
+  "stations": 2498,
+  "model_fingerprint": "3d9c66899b82bcc5bde173f7e9c9a8007466646caca7a9ba05dd469d8d3e1db1",
+  "definition": "SD(mu | log_sigma > MCMC Q75) / SD(mu | log_sigma <= MCMC Q25)",
+  "selection": "Five largest MCMC station-level funnel scores.",
+  "interpretation": "Descriptive posterior geometry diagnostic; not a convergence test or a hypothesis-test p-value.",
+  "shared_bins": "Pooled MCMC quartile boundaries reused for both methods.",
+  "mcmc_chains": 5,
+  "mcmc_samples_per_chain": 9000,
+  "mcmc_total_draws": 45000,
+  "spatialgev_draws": 25000,
+  "thinning": false,
+  "posterior_refitting": false,
+  "score_uncertainty": "SE of five chain-specific scores using fixed pooled cuts; records between-chain variability.",
+  "plot_colors": "Percentage of each method's draws per matched hexagon; logarithmic common color scale; empty cells white.",
+  "all_draws_plotted": true,
+  "matching_grid_within_each_station": true,
+  "top_funnel_checks": [
+    {
+      "station": 667,
+      "direct_funnel_score_verified": true,
+      "matching_hexagon_grid": true,
+      "mcmc_draws": 45000,
+      "spatialgev_draws": 25000
+    },
+    {
+      "station": 649,
+      "direct_funnel_score_verified": true,
+      "matching_hexagon_grid": true,
+      "mcmc_draws": 45000,
+      "spatialgev_draws": 25000
+    },
+    {
+      "station": 552,
+      "direct_funnel_score_verified": true,
+      "matching_hexagon_grid": true,
+      "mcmc_draws": 45000,
+      "spatialgev_draws": 25000
+    },
+    {
+      "station": 626,
+      "direct_funnel_score_verified": true,
+      "matching_hexagon_grid": true,
+      "mcmc_draws": 45000,
+      "spatialgev_draws": 25000
+    },
+    {
+      "station": 578,
+      "direct_funnel_score_verified": true,
+      "matching_hexagon_grid": true,
+      "mcmc_draws": 45000,
+      "spatialgev_draws": 25000
+    }
+  ],
+  "elapsed_s": 58.25365758300177,
+  "source_sha256": {
+    "funnel_diagnostics/run.py": "71522b62283c41aba8697e5202c7984029fedbd54301f3eb9d52d3a50b783d6e",
+    "funnel_diagnostics/source_snapshot/funnel_metric.py": "7569629a3fcdd55a40fc3368e1648d7f4eaba02933f222323631475a6b39f123",
+    "mesh.npz": "f01a18a59d86f9459406116e556a2118a4f7b241534897e3d06413fb1be00709",
+    "stations.csv": "c23866760587883aba5bb717a2ab80ebd03d0981992bb012f24f4fce87e3cdea"
+  }
+}

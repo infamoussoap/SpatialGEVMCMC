@@ -1,0 +1,11 @@
+outcome,model,feature,coefficient
+y_mu,A_record_only,log1p_n,-0.6154117699448771
+y_mu,B_all_four,log1p_n,0.5519160428876773
+y_mu,B_all_four,log_eta_sd,3.3553558160965764
+y_mu,B_all_four,log1p_spatial_proxy,-0.35669639484634225
+y_mu,B_all_four,log1p_nearest_km,-0.17596520233003632
+y_z100,A_record_only,log1p_n,-0.10843556056152082
+y_z100,B_all_four,log1p_n,0.6053087283344017
+y_z100,B_all_four,log_eta_sd,2.2582776998933642
+y_z100,B_all_four,log1p_spatial_proxy,-0.6592743709597905
+y_z100,B_all_four,log1p_nearest_km,-0.17547425393493304

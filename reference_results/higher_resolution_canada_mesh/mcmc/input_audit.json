@@ -1,0 +1,32 @@
+{
+  "mesh_vertices": 3951,
+  "model_dimension": 7907,
+  "source_csv": "Experiments/finalized_data/eccc_annual_max_monthly_snowfall_1996_2025_clean_coord_fixed_nonzero.csv",
+  "source_csv_sha256": "c699a4e410efb4d223b2a9d80f526b2c188cb6b8e63b6ad5cc6102aef1fb4600",
+  "mesh_sha256": "f01a18a59d86f9459406116e556a2118a4f7b241534897e3d06413fb1be00709",
+  "stations_sha256": "c23866760587883aba5bb717a2ab80ebd03d0981992bb012f24f4fce87e3cdea",
+  "excluded_station_years": [
+    {
+      "fixed_station_id": "8101002_01",
+      "year": 2012
+    },
+    {
+      "fixed_station_id": "8204195_01",
+      "year": 2012
+    }
+  ],
+  "model_fingerprint": "3d9c66899b82bcc5bde173f7e9c9a8007466646caca7a9ba05dd469d8d3e1db1",
+  "input_and_model_setup_s": 10.13001345900193,
+  "model_setup_s": 9.955325541999628,
+  "stations": 2498,
+  "observed_maxima": 25563,
+  "zero_maxima_retained": 0,
+  "negative_maxima_retained": 0,
+  "all_zero_stations_retained": 0,
+  "constant_stations_with_multiple_blocks": 1,
+  "min_blocks_per_station": 1,
+  "max_blocks_per_station": 30,
+  "response_min": 0.1,
+  "response_max": 720.0,
+  "automatic_quality_filtering": false
+}

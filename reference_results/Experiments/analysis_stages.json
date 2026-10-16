@@ -1,0 +1,54 @@
+[
+  {
+    "script": "aggregate.py",
+    "arguments": [],
+    "return_code": 0
+  },
+  {
+    "script": "prefix_convergence/analyze.py",
+    "arguments": [],
+    "return_code": 0
+  },
+  {
+    "script": "mcmc_vs_laplace/compare.py",
+    "arguments": [],
+    "return_code": 0
+  },
+  {
+    "script": "mcmc_vs_laplace/plots.py",
+    "arguments": [],
+    "return_code": 0
+  },
+  {
+    "script": "mcmc_vs_laplace/details.py",
+    "arguments": [],
+    "return_code": 0
+  },
+  {
+    "script": "mcmc_vs_laplace/figures.py",
+    "arguments": [],
+    "return_code": 0
+  },
+  {
+    "script": "mcmc_vs_laplace/followups/analyze.py",
+    "arguments": [
+      "all"
+    ],
+    "return_code": 0
+  },
+  {
+    "script": "mcmc_vs_laplace/followups/uncertainty.py",
+    "arguments": [],
+    "return_code": 0
+  },
+  {
+    "script": "mcmc_vs_laplace/followups/plots.py",
+    "arguments": [],
+    "return_code": 0
+  },
+  {
+    "script": "mcmc_vs_laplace/followups/station_funnels/plot_funnels.py",
+    "arguments": [],
+    "return_code": 0
+  }
+]

@@ -1,0 +1,11 @@
+chain,block,acceptance,invalid_fraction
+1,field_shape,0.9218888888888889,0.0
+1,centered_hyperparameters,0.8032222222222222,0.0
+2,field_shape,0.9256666666666666,0.0
+2,centered_hyperparameters,0.8053333333333333,0.0
+3,field_shape,0.9243333333333333,0.0
+3,centered_hyperparameters,0.8181111111111111,0.0
+4,field_shape,0.9215555555555556,0.0
+4,centered_hyperparameters,0.8134444444444444,0.0
+5,field_shape,0.9228888888888889,0.0
+5,centered_hyperparameters,0.8077777777777778,0.0

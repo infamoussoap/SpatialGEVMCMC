@@ -1,0 +1,3 @@
+dataset,stations,observations,minimum,median,maximum,stations_n_le_5,stations_n_le_15,stations_n_eq_30
+UK,4941,66027,1,12.0,30,1261,3002,199
+Canada,2498,25563,1,8.0,30,925,1950,81

@@ -1,0 +1,49 @@
+{
+  "prepared_date": "2026-10-16",
+  "full_inference_rerun": false,
+  "validation_scope": "Portability, exact scientific inputs, model setup, mesh construction, launchers, and Git packaging; no posterior refit.",
+  "python_sources_parsed": 98,
+  "original_scientific_files_verified": 79,
+  "relocated_outside_development_workspace": true,
+  "input_checks": {
+    "return_code": 0,
+    "scripts": [
+      "Experiments/UK_MCMC/run.py",
+      "Experiments/Canada_MCMC/run.py",
+      "Experiments/UK_SpatialGEV/run.py",
+      "Experiments/Canada_SpatialGEV/run.py",
+      "higher_resolution_canada_mesh/mcmc/run.py",
+      "higher_resolution_canada_mesh/Canada_SpatialGEV/run.py"
+    ]
+  },
+  "mesh_reconstruction": {
+    "return_code": 0,
+    "matching_arrays": [
+      "mesh.npz",
+      "data.npz",
+      "station_matrix.npz",
+      "stiffness.npz",
+      "vertices.npy",
+      "triangles.npy",
+      "lumped_mass.npy"
+    ],
+    "topology_and_fem_checks_passed": true
+  },
+  "launchers": {
+    "cases": [
+      "mcmc",
+      "Canada_SpatialGEV",
+      "funnel_diagnostics"
+    ],
+    "without_caffeinate": true,
+    "successful_exit_verified": true,
+    "failing_exit_code_7_propagated": true
+  },
+  "original_statistical_settings_unchanged": true,
+  "gitignore_large_outputs_verified": true,
+  "limitations": [
+    "No fresh environment installation was performed.",
+    "No original or high-resolution posterior was refit.",
+    "Exact draws and modal fingerprints are platform dependent."
+  ]
+}

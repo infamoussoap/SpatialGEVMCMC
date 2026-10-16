@@ -1,0 +1,123 @@
+{
+  "selection": "Five largest MCMC funnel_mcmc values in each country",
+  "mcmc_source": {
+    "UK": "Experiments/UK_MCMC",
+    "Canada": "Experiments/Canada_MCMC"
+  },
+  "laplace_source": {
+    "UK": "Experiments/UK_SpatialGEV",
+    "Canada": "Experiments/Canada_SpatialGEV"
+  },
+  "posterior_refitting": false,
+  "gridsize": [
+    60,
+    42
+  ],
+  "shared_count_color_scale": [
+    1,
+    186
+  ],
+  "color_scale": "Logarithmic mapping of raw draw counts; empty bins white",
+  "extent": "Union of all 50,000 draws across methods plus 2.5% padding",
+  "reference_lines": "MCMC eta quartile boundaries, identical in each pair",
+  "bin_area": "Matched within each station. Physical bin areas differ between stations; colors show raw counts, not densities",
+  "individual_plots": 10,
+  "country_overviews": 2,
+  "formats": [
+    "png",
+    "svg"
+  ],
+  "validation": [
+    {
+      "dataset": "UK",
+      "station": 0,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 107
+    },
+    {
+      "dataset": "UK",
+      "station": 5,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 86
+    },
+    {
+      "dataset": "UK",
+      "station": 2966,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 86
+    },
+    {
+      "dataset": "UK",
+      "station": 4000,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 94
+    },
+    {
+      "dataset": "UK",
+      "station": 2965,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 108
+    },
+    {
+      "dataset": "Canada",
+      "station": 667,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 186
+    },
+    {
+      "dataset": "Canada",
+      "station": 649,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 163
+    },
+    {
+      "dataset": "Canada",
+      "station": 626,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 145
+    },
+    {
+      "dataset": "Canada",
+      "station": 552,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 133
+    },
+    {
+      "dataset": "Canada",
+      "station": 629,
+      "shared_grid": true,
+      "all_draws_counted": true,
+      "mcmc_count": 25000,
+      "laplace_count": 25000,
+      "max_hexagon_count": 163
+    }
+  ],
+  "all_passed": true
+}

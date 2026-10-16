@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-10-15T12:52:08.530642+00:00",
+  "cooldown": {
+    "dataset": "Canada",
+    "skipped": true,
+    "user_requested_immediate_start": true,
+    "elapsed_s": 0,
+    "started_at": "2026-10-15T12:52:08.529924+00:00",
+    "finished_at": "2026-10-15T12:52:08.530336+00:00"
+  },
+  "dataset": "Canada",
+  "method": "MCMC",
+  "finished_at": "2026-10-15T13:14:31.065824+00:00",
+  "fit_and_analysis_wall_s": 1342.5267698329408
+}

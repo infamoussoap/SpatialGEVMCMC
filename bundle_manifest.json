@@ -1,0 +1,1499 @@
+{
+  "file_count": 373,
+  "files": {
+    ".gitattributes": {
+      "sha256": "a82a5c14e8749f2ce484a6efa7c4c084e8247504eb8fca056c4b93d9700edc04",
+      "size_bytes": 203
+    },
+    ".gitignore": {
+      "sha256": "4cc9585acfa9b3ec38bedcc30ecbb77f3fd4a18a159b3dcc38582ff77898123d",
+      "size_bytes": 1723
+    },
+    "DATA_SOURCES.md": {
+      "sha256": "fe0ca7a850504cef7c1b3f59cdecf16f3f810ff06283d60320f299a5b84ce812",
+      "size_bytes": 3131
+    },
+    "Experiments/Canada_MCMC/run.py": {
+      "sha256": "b18a506185d89ba074df4cd04f0fdf0cc4e856edcb4872b6cd6ba8325f12b19d",
+      "size_bytes": 316
+    },
+    "Experiments/Canada_SpatialGEV/run.py": {
+      "sha256": "3127ebdb1a5c7cb77d92d490cba04c4af6f9aa7d8d9b2f95650c6c3f55e6e4d7",
+      "size_bytes": 345
+    },
+    "Experiments/README.txt": {
+      "sha256": "7c0234d35de0be8357f904686aa59358d8bc2417df288446d392b888617a1064",
+      "size_bytes": 9910
+    },
+    "Experiments/UK_MCMC/run.py": {
+      "sha256": "7cde336f4027346c4f8b1d9b0f500564c5a15ed0c037a54387db4e5afae4ee05",
+      "size_bytes": 308
+    },
+    "Experiments/UK_SpatialGEV/run.py": {
+      "sha256": "4f2b01ced48f6174d997c55ce26b2e3397288c0f5cd580fd70ca8205259a7c24",
+      "size_bytes": 337
+    },
+    "Experiments/aggregate.py": {
+      "sha256": "19b24b7944072622ae8292627805a16065253854c69c8fd98f6c90af45272bc1",
+      "size_bytes": 3920
+    },
+    "Experiments/analyze_all.py": {
+      "sha256": "c128717abaac62140219715cd33f06fa20c573d487420248ff599188e260e132",
+      "size_bytes": 2602
+    },
+    "Experiments/bootstrap.py": {
+      "sha256": "929e4e0adbb34fd294bcebd72089ec96adbf8ad189e67572dcb40f6059857a2e",
+      "size_bytes": 651
+    },
+    "Experiments/common.py": {
+      "sha256": "5d042d879fae64a0526c5323f2f096d01dec7ffaf0a8cbaae8cccf93b2fc4fca",
+      "size_bytes": 18623
+    },
+    "Experiments/finalized_data/eccc_annual_max_monthly_snowfall_1996_2025_clean_coord_fixed_nonzero.csv": {
+      "sha256": "c699a4e410efb4d223b2a9d80f526b2c188cb6b8e63b6ad5cc6102aef1fb4600",
+      "size_bytes": 1617252
+    },
+    "Experiments/finalized_data/midas_annual_max_daily_rainfall_1996_2025_clean.csv": {
+      "sha256": "7923032fc2a863b3c7f231c8f55c13a1daaf214c7d83f0d8c108b88be0fe2d63",
+      "size_bytes": 16314218
+    },
+    "Experiments/finalized_meshes/Canada/data.npz": {
+      "sha256": "b31b9a3e1ce9d7bc7aadefc28ae5a4e16280f7dd60f21ec1f2f35a275d404ca9",
+      "size_bytes": 107737
+    },
+    "Experiments/finalized_meshes/Canada/data_audit.json": {
+      "sha256": "eb60ac2f7d9852036c0855ff3e1d1c7b5ae320e88f199da4d601859dc305eb6c",
+      "size_bytes": 1616
+    },
+    "Experiments/finalized_meshes/Canada/design_geometry.geojson": {
+      "sha256": "fafe745ed795d8b8964a28bcb9a096d1af71c658705639cf0bf24126720dae33",
+      "size_bytes": 470859
+    },
+    "Experiments/finalized_meshes/Canada/mesh.npz": {
+      "sha256": "ba43959153ef1bfb89da93ba97a9ecd9150e207bab5e4eb66613798ea946e2ec",
+      "size_bytes": 23114
+    },
+    "Experiments/finalized_meshes/Canada/metadata.json": {
+      "sha256": "59c9e794cac179e78801c83b95b844e98eec36a9841f38241e7e9c85a4c93370",
+      "size_bytes": 2503
+    },
+    "Experiments/finalized_meshes/Canada/stations.csv": {
+      "sha256": "c23866760587883aba5bb717a2ab80ebd03d0981992bb012f24f4fce87e3cdea",
+      "size_bytes": 203970
+    },
+    "Experiments/finalized_meshes/UK/README.txt": {
+      "sha256": "39c266f9064c6bac0dc499e2f47d91270dcbc16e37006e7fd79c841234e5ba03",
+      "size_bytes": 556
+    },
+    "Experiments/finalized_meshes/UK/design_geometry.geojson": {
+      "sha256": "1c930bba1b4a363a3e476b29229013de6f6f3a6911b24a3664b5cd0f2194996d",
+      "size_bytes": 54392
+    },
+    "Experiments/finalized_meshes/UK/mesh.npz": {
+      "sha256": "7d0d4be7294ee230bd04db9947e0e91ed61549fd9d4c9658f4e4bf487d514e69",
+      "size_bytes": 21367
+    },
+    "Experiments/finalized_meshes/UK/metadata.json": {
+      "sha256": "61e38e7851e7ee19fe759dbd6e628dd06afce213b4834012fd82e224bebe76e5",
+      "size_bytes": 3665
+    },
+    "Experiments/finalized_meshes/UK/stations.csv": {
+      "sha256": "29c8ae79f75e96cdab5c14994cb7a042ffd7b707cec21592613d497aa8325078",
+      "size_bytes": 368658
+    },
+    "Experiments/mcmc_vs_laplace/compare.py": {
+      "sha256": "26ca6f9baa4c90bb8a8081f5cc84e4e82d4de0f35f422adacbf763c79bbd4971",
+      "size_bytes": 16890
+    },
+    "Experiments/mcmc_vs_laplace/details.py": {
+      "sha256": "46bcce95b1e09916c182db6d09afde23db3b98d7e652dd72d74a879c24577b5c",
+      "size_bytes": 13605
+    },
+    "Experiments/mcmc_vs_laplace/figures.py": {
+      "sha256": "be7a746c26b5397b88fbdfe8c003e9d969b4f57d8f1712ed26f77f8b9056c6a7",
+      "size_bytes": 8973
+    },
+    "Experiments/mcmc_vs_laplace/followups/analyze.py": {
+      "sha256": "d2567979d35dd731357db7268e539f482b5fe1cbc345ce6841935c331940f3a4",
+      "size_bytes": 38495
+    },
+    "Experiments/mcmc_vs_laplace/followups/plots.py": {
+      "sha256": "83af3d4f16b4c5d4477bb152dfd5b0541f3b7276e06232b30f5d817cd42e5b98",
+      "size_bytes": 14811
+    },
+    "Experiments/mcmc_vs_laplace/followups/station_funnels/plot_funnels.py": {
+      "sha256": "2d978c6f89663838759c81e7848718ee66171854139b14434c425427a824aaa5",
+      "size_bytes": 9624
+    },
+    "Experiments/mcmc_vs_laplace/followups/uncertainty.py": {
+      "sha256": "73c2b659b63e68803e642449ce9da30572d69dc46800ab4a0039e8c6d05aeb2c",
+      "size_bytes": 14112
+    },
+    "Experiments/mcmc_vs_laplace/plots.py": {
+      "sha256": "34fa91d6777718091759a9ebfd057de20a2115e91879d67cd147345b561b0df0",
+      "size_bytes": 10691
+    },
+    "Experiments/paths.py": {
+      "sha256": "d1bee3a0eb15bfbbbc92fcb65e96c792f13cd0f0f6194ef5bdc12a2191e936b3",
+      "size_bytes": 589
+    },
+    "Experiments/prefix_convergence/analyze.py": {
+      "sha256": "539bda12a30c701b3bda95b54a67104e415c8e33f9cb1661be5d4732735b65d9",
+      "size_bytes": 8553
+    },
+    "Experiments/requirements.txt": {
+      "sha256": "1997d9f1cb2d3032607f4d47c402af4579b2027fb0b35c1c8486d229bc84432c",
+      "size_bytes": 120
+    },
+    "Experiments/run_all.py": {
+      "sha256": "a6230b71d889da8b3b1e1c15d19f0190dc9e02d6d98a2a9cc15b8b84bad5c6c6",
+      "size_bytes": 6474
+    },
+    "Experiments/run_mcmc.py": {
+      "sha256": "3eef1d71e7e55a7acffc421a2ad2c0badfd0f90dfc370e3782492c070dbfb67a",
+      "size_bytes": 4448
+    },
+    "Experiments/settings.json": {
+      "sha256": "5528a4202c0eec96d5f1acd590f975fd59ac34e0a111a97e418add223e78d828",
+      "size_bytes": 1723
+    },
+    "Experiments/spatialgev.py": {
+      "sha256": "d0999ebe19045442310283973e3504538c082b14512038a9dcf91acb0276b3ac",
+      "size_bytes": 11156
+    },
+    "Experiments/vendor/JAXSpatialGEV/__init__.py": {
+      "sha256": "8258c380cfebbb7b6bd018b8da8d47a9d125e3ef227dcfaf6bc964a4a0a7ec0f",
+      "size_bytes": 235
+    },
+    "Experiments/vendor/JAXSpatialGEV/laplace.py": {
+      "sha256": "24a8dac7547fd93ec5f3d26116223f589a1f095dfa5e152ebef35802be0f849a",
+      "size_bytes": 15465
+    },
+    "Experiments/vendor/JAXSpatialGEV/model.py": {
+      "sha256": "604226c5a1819cc57255a691628d4fd1a0392cceec1a98efa62e17c54207f3fd",
+      "size_bytes": 7489
+    },
+    "Experiments/vendor/JAXSpatialGEV/sparse.py": {
+      "sha256": "c5e91a5e982cc3f8899ff9ce506dfca14510fd61f060316e4dd90f7da9bfa6ef",
+      "size_bytes": 3902
+    },
+    "Experiments/vendor/README.txt": {
+      "sha256": "d6ddb3d95a1773e3632f6862cace3bb533b5d3696a1435731d9d88e3a7f7113e",
+      "size_bytes": 625
+    },
+    "Experiments/vendor/lrsol_asis_gev/__init__.py": {
+      "sha256": "d1dd39e2c0a13288302ba3d4f97d80afb3141b07d43e16883c9915c4819c81fd",
+      "size_bytes": 818
+    },
+    "Experiments/vendor/lrsol_asis_gev/__main__.py": {
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48
+    },
+    "Experiments/vendor/lrsol_asis_gev/_sampling.py": {
+      "sha256": "fbe57ff817138a4378d490ff712249d275109fc7ab2e3086e167a98a0db2872e",
+      "size_bytes": 23172
+    },
+    "Experiments/vendor/lrsol_asis_gev/blocked.py": {
+      "sha256": "941de7027dec9bf0806e3e45f3e6eb34d0998fb943652adb40b8f4a1aaf64f80",
+      "size_bytes": 18809
+    },
+    "Experiments/vendor/lrsol_asis_gev/cli.py": {
+      "sha256": "1b0b84263fb836a8f1acd373d343420ff0cbe768d45541618ff1094cf6bb18d9",
+      "size_bytes": 5118
+    },
+    "Experiments/vendor/lrsol_asis_gev/config.py": {
+      "sha256": "c37b9934eff5770e09e1822e1af635839b43e54ad6e6ee104cc06b141337b36e",
+      "size_bytes": 4841
+    },
+    "Experiments/vendor/lrsol_asis_gev/data.py": {
+      "sha256": "664d7739685bd7e1af7d09390061c5ec60971f8fa25d5a9d24ab1a1f458ccdf9",
+      "size_bytes": 6550
+    },
+    "Experiments/vendor/lrsol_asis_gev/diagnostics.py": {
+      "sha256": "26341136501adfa101c85fe3acd3d3acb60bade2b3a138f96e8b6212ab782728",
+      "size_bytes": 7123
+    },
+    "Experiments/vendor/lrsol_asis_gev/kernel.py": {
+      "sha256": "67a579dee057be8b45871370cb8ea64511cc8e8a48b87e8622cc1c944bce1292",
+      "size_bytes": 3183
+    },
+    "Experiments/vendor/lrsol_asis_gev/likelihood.py": {
+      "sha256": "2cc82c726efc79eed3d0c045934bba795ede25a56edd48aa3220b4a359d71a76",
+      "size_bytes": 5252
+    },
+    "Experiments/vendor/lrsol_asis_gev/mesh.py": {
+      "sha256": "6942a8bdb10e9c14cbc994caa6548bef3f9974fd49694755888308fff255bd9f",
+      "size_bytes": 7631
+    },
+    "Experiments/vendor/lrsol_asis_gev/model.py": {
+      "sha256": "d3e2f9811706deb556d28301f4316faa9c71c894e1dbe17e5d89a60b709d916d",
+      "size_bytes": 18650
+    },
+    "Experiments/vendor/lrsol_asis_gev/priors.py": {
+      "sha256": "45ef949c6cb875785f71cd1e53be4e98bc713755ed5e129fda67af6a2409ef10",
+      "size_bytes": 3222
+    },
+    "Experiments/vendor/lrsol_asis_gev/reference.py": {
+      "sha256": "f4f63d2a99a1f38806f03780edb473a50088cfb6c5adbc584eb84e412172de30",
+      "size_bytes": 10358
+    },
+    "Experiments/vendor/lrsol_asis_gev/result.py": {
+      "sha256": "b0e64103ced5186156b04a10c9391ab7237ce5c93ba836b4df984adfb9d70827",
+      "size_bytes": 7301
+    },
+    "Experiments/vendor/lrsol_asis_gev/sampling.py": {
+      "sha256": "5bac52e587d9100c1cb9f9257e22036f311828446dae0ded71746ebba11682fb",
+      "size_bytes": 2755
+    },
+    "Experiments/vendor/lrsol_asis_gev/spde.py": {
+      "sha256": "3402e9bc1ac9aa8149c3f5d97fa81c7638c9d1f870bb3fb86111a43ece8e7b3d",
+      "size_bytes": 5208
+    },
+    "README.md": {
+      "sha256": "d314e7ab19dc92cb2cc638bcdcabb9872a6779afd89210352ce0b9ce0830d882",
+      "size_bytes": 6992
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/launch.py": {
+      "sha256": "71ddbc84f33203e545d6eb37fcd95fdea7172a6c050360be6abf5592302221d7",
+      "size_bytes": 2706
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/run.py": {
+      "sha256": "a1409001b24ad7e496146d8dc3d00ff09a9f5b97f1a694e3443133db4ede3cd9",
+      "size_bytes": 1429
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/bootstrap.py": {
+      "sha256": "929e4e0adbb34fd294bcebd72089ec96adbf8ad189e67572dcb40f6059857a2e",
+      "size_bytes": 651
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/common.py": {
+      "sha256": "dd9459f47661fc0386a99f7f920b0993863f6bfa8fa418029ffacbf2e37e27b5",
+      "size_bytes": 18766
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/paths.py": {
+      "sha256": "d1bee3a0eb15bfbbbc92fcb65e96c792f13cd0f0f6194ef5bdc12a2191e936b3",
+      "size_bytes": 589
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/settings.json": {
+      "sha256": "5528a4202c0eec96d5f1acd590f975fd59ac34e0a111a97e418add223e78d828",
+      "size_bytes": 1723
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/spatialgev.py": {
+      "sha256": "f85f976c3a47243d4d5321f370224cd9aa03f3bc5381cfa52acbcba9ebc1abff",
+      "size_bytes": 11132
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/JAXSpatialGEV/__init__.py": {
+      "sha256": "8258c380cfebbb7b6bd018b8da8d47a9d125e3ef227dcfaf6bc964a4a0a7ec0f",
+      "size_bytes": 235
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/JAXSpatialGEV/laplace.py": {
+      "sha256": "24a8dac7547fd93ec5f3d26116223f589a1f095dfa5e152ebef35802be0f849a",
+      "size_bytes": 15465
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/JAXSpatialGEV/model.py": {
+      "sha256": "604226c5a1819cc57255a691628d4fd1a0392cceec1a98efa62e17c54207f3fd",
+      "size_bytes": 7489
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/JAXSpatialGEV/sparse.py": {
+      "sha256": "c5e91a5e982cc3f8899ff9ce506dfca14510fd61f060316e4dd90f7da9bfa6ef",
+      "size_bytes": 3902
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/__init__.py": {
+      "sha256": "d1dd39e2c0a13288302ba3d4f97d80afb3141b07d43e16883c9915c4819c81fd",
+      "size_bytes": 818
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/__main__.py": {
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/_sampling.py": {
+      "sha256": "fbe57ff817138a4378d490ff712249d275109fc7ab2e3086e167a98a0db2872e",
+      "size_bytes": 23172
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/blocked.py": {
+      "sha256": "941de7027dec9bf0806e3e45f3e6eb34d0998fb943652adb40b8f4a1aaf64f80",
+      "size_bytes": 18809
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/cli.py": {
+      "sha256": "1b0b84263fb836a8f1acd373d343420ff0cbe768d45541618ff1094cf6bb18d9",
+      "size_bytes": 5118
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/config.py": {
+      "sha256": "c37b9934eff5770e09e1822e1af635839b43e54ad6e6ee104cc06b141337b36e",
+      "size_bytes": 4841
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/data.py": {
+      "sha256": "664d7739685bd7e1af7d09390061c5ec60971f8fa25d5a9d24ab1a1f458ccdf9",
+      "size_bytes": 6550
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/diagnostics.py": {
+      "sha256": "26341136501adfa101c85fe3acd3d3acb60bade2b3a138f96e8b6212ab782728",
+      "size_bytes": 7123
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/kernel.py": {
+      "sha256": "67a579dee057be8b45871370cb8ea64511cc8e8a48b87e8622cc1c944bce1292",
+      "size_bytes": 3183
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/likelihood.py": {
+      "sha256": "2cc82c726efc79eed3d0c045934bba795ede25a56edd48aa3220b4a359d71a76",
+      "size_bytes": 5252
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/mesh.py": {
+      "sha256": "6942a8bdb10e9c14cbc994caa6548bef3f9974fd49694755888308fff255bd9f",
+      "size_bytes": 7631
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/model.py": {
+      "sha256": "d3e2f9811706deb556d28301f4316faa9c71c894e1dbe17e5d89a60b709d916d",
+      "size_bytes": 18650
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/priors.py": {
+      "sha256": "45ef949c6cb875785f71cd1e53be4e98bc713755ed5e129fda67af6a2409ef10",
+      "size_bytes": 3222
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/reference.py": {
+      "sha256": "f4f63d2a99a1f38806f03780edb473a50088cfb6c5adbc584eb84e412172de30",
+      "size_bytes": 10358
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/result.py": {
+      "sha256": "b0e64103ced5186156b04a10c9391ab7237ce5c93ba836b4df984adfb9d70827",
+      "size_bytes": 7301
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/sampling.py": {
+      "sha256": "5bac52e587d9100c1cb9f9257e22036f311828446dae0ded71746ebba11682fb",
+      "size_bytes": 2755
+    },
+    "higher_resolution_canada_mesh/Canada_SpatialGEV/source_snapshot/vendor/lrsol_asis_gev/spde.py": {
+      "sha256": "3402e9bc1ac9aa8149c3f5d97fa81c7638c9d1f870bb3fb86111a43ece8e7b3d",
+      "size_bytes": 5208
+    },
+    "higher_resolution_canada_mesh/README.md": {
+      "sha256": "1069f415c744cc29a93a3c1d38d572ff4cc7cd114098753dff8e951441c250bb",
+      "size_bytes": 3781
+    },
+    "higher_resolution_canada_mesh/build_mesh.py": {
+      "sha256": "6154362d8294ab7a3c84a299f696e157c1e7706c88d336668b2f7358f3e259f7",
+      "size_bytes": 11759
+    },
+    "higher_resolution_canada_mesh/data.npz": {
+      "sha256": "b31b9a3e1ce9d7bc7aadefc28ae5a4e16280f7dd60f21ec1f2f35a275d404ca9",
+      "size_bytes": 107737
+    },
+    "higher_resolution_canada_mesh/data_audit.json": {
+      "sha256": "eb60ac2f7d9852036c0855ff3e1d1c7b5ae320e88f199da4d601859dc305eb6c",
+      "size_bytes": 1616
+    },
+    "higher_resolution_canada_mesh/design_geometry.geojson": {
+      "sha256": "fafe745ed795d8b8964a28bcb9a096d1af71c658705639cf0bf24126720dae33",
+      "size_bytes": 470859
+    },
+    "higher_resolution_canada_mesh/funnel_diagnostics/launch.py": {
+      "sha256": "e9ad42229bba13e1b74a885bfb167d7cc8d5912601fb07f5b7baca0f8fc2f7b7",
+      "size_bytes": 2694
+    },
+    "higher_resolution_canada_mesh/funnel_diagnostics/run.py": {
+      "sha256": "9150185d7458492f8a1a362a6ac3e34ec16638b7d89fbe3463e10ce194415586",
+      "size_bytes": 15755
+    },
+    "higher_resolution_canada_mesh/funnel_diagnostics/source_snapshot/funnel_metric.py": {
+      "sha256": "7569629a3fcdd55a40fc3368e1648d7f4eaba02933f222323631475a6b39f123",
+      "size_bytes": 518
+    },
+    "higher_resolution_canada_mesh/lumped_mass.npy": {
+      "sha256": "0b7925de04ec2e17d7dfab8ba68e6570b432623394f9ed2dc8523525e47ae92b",
+      "size_bytes": 31736
+    },
+    "higher_resolution_canada_mesh/mcmc/configuration.json": {
+      "sha256": "17ac3b05e207498a3a5befca586e81bf432fb511d3bbf6d7492abe029d3095a2",
+      "size_bytes": 1638
+    },
+    "higher_resolution_canada_mesh/mcmc/launch.py": {
+      "sha256": "a32ddd09b852ff75476edea6d1cac28d66839ca15c3d24ce4ad61f19d925585f",
+      "size_bytes": 2679
+    },
+    "higher_resolution_canada_mesh/mcmc/run.py": {
+      "sha256": "2ce23f7763fb89272c5977ad00ed918472e7cf92272912909bc1d697ba40308c",
+      "size_bytes": 17205
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/bootstrap.py": {
+      "sha256": "929e4e0adbb34fd294bcebd72089ec96adbf8ad189e67572dcb40f6059857a2e",
+      "size_bytes": 651
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/common.py": {
+      "sha256": "5d042d879fae64a0526c5323f2f096d01dec7ffaf0a8cbaae8cccf93b2fc4fca",
+      "size_bytes": 18623
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/paths.py": {
+      "sha256": "d1bee3a0eb15bfbbbc92fcb65e96c792f13cd0f0f6194ef5bdc12a2191e936b3",
+      "size_bytes": 589
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/settings.json": {
+      "sha256": "5528a4202c0eec96d5f1acd590f975fd59ac34e0a111a97e418add223e78d828",
+      "size_bytes": 1723
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/__init__.py": {
+      "sha256": "d1dd39e2c0a13288302ba3d4f97d80afb3141b07d43e16883c9915c4819c81fd",
+      "size_bytes": 818
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/__main__.py": {
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/_sampling.py": {
+      "sha256": "fbe57ff817138a4378d490ff712249d275109fc7ab2e3086e167a98a0db2872e",
+      "size_bytes": 23172
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/blocked.py": {
+      "sha256": "941de7027dec9bf0806e3e45f3e6eb34d0998fb943652adb40b8f4a1aaf64f80",
+      "size_bytes": 18809
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/cli.py": {
+      "sha256": "1b0b84263fb836a8f1acd373d343420ff0cbe768d45541618ff1094cf6bb18d9",
+      "size_bytes": 5118
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/config.py": {
+      "sha256": "c37b9934eff5770e09e1822e1af635839b43e54ad6e6ee104cc06b141337b36e",
+      "size_bytes": 4841
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/data.py": {
+      "sha256": "664d7739685bd7e1af7d09390061c5ec60971f8fa25d5a9d24ab1a1f458ccdf9",
+      "size_bytes": 6550
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/diagnostics.py": {
+      "sha256": "26341136501adfa101c85fe3acd3d3acb60bade2b3a138f96e8b6212ab782728",
+      "size_bytes": 7123
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/kernel.py": {
+      "sha256": "67a579dee057be8b45871370cb8ea64511cc8e8a48b87e8622cc1c944bce1292",
+      "size_bytes": 3183
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/likelihood.py": {
+      "sha256": "2cc82c726efc79eed3d0c045934bba795ede25a56edd48aa3220b4a359d71a76",
+      "size_bytes": 5252
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/mesh.py": {
+      "sha256": "6942a8bdb10e9c14cbc994caa6548bef3f9974fd49694755888308fff255bd9f",
+      "size_bytes": 7631
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/model.py": {
+      "sha256": "d3e2f9811706deb556d28301f4316faa9c71c894e1dbe17e5d89a60b709d916d",
+      "size_bytes": 18650
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/priors.py": {
+      "sha256": "45ef949c6cb875785f71cd1e53be4e98bc713755ed5e129fda67af6a2409ef10",
+      "size_bytes": 3222
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/reference.py": {
+      "sha256": "f4f63d2a99a1f38806f03780edb473a50088cfb6c5adbc584eb84e412172de30",
+      "size_bytes": 10358
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/result.py": {
+      "sha256": "b0e64103ced5186156b04a10c9391ab7237ce5c93ba836b4df984adfb9d70827",
+      "size_bytes": 7301
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/sampling.py": {
+      "sha256": "5bac52e587d9100c1cb9f9257e22036f311828446dae0ded71746ebba11682fb",
+      "size_bytes": 2755
+    },
+    "higher_resolution_canada_mesh/mcmc/source_snapshot/vendor/lrsol_asis_gev/spde.py": {
+      "sha256": "3402e9bc1ac9aa8149c3f5d97fa81c7638c9d1f870bb3fb86111a43ece8e7b3d",
+      "size_bytes": 5208
+    },
+    "higher_resolution_canada_mesh/mesh.npz": {
+      "sha256": "f01a18a59d86f9459406116e556a2118a4f7b241534897e3d06413fb1be00709",
+      "size_bytes": 50643
+    },
+    "higher_resolution_canada_mesh/mesh_stations.png": {
+      "sha256": "4dcc792f255e95fc69e458175b8e2c9a799687f9a923fdae0e20b1d298b0b2cc",
+      "size_bytes": 1494196
+    },
+    "higher_resolution_canada_mesh/metadata.json": {
+      "sha256": "42f8a8c4dbf71a6cb7ab2878dc50806aa344ed6d6b87b8a1225ce993625d710e",
+      "size_bytes": 1753
+    },
+    "higher_resolution_canada_mesh/plot_posterior_comparison.py": {
+      "sha256": "7d3243d56dc7129adfa6a24e08650d2218ae34e401e1204ad374ab75e19fb08c",
+      "size_bytes": 8143
+    },
+    "higher_resolution_canada_mesh/station_matrix.npz": {
+      "sha256": "fd7eba8b7a6f0323cf0a5df78f86a72c74007783856edd86fd1c77030c269875",
+      "size_bytes": 66795
+    },
+    "higher_resolution_canada_mesh/stations.csv": {
+      "sha256": "c23866760587883aba5bb717a2ab80ebd03d0981992bb012f24f4fce87e3cdea",
+      "size_bytes": 203970
+    },
+    "higher_resolution_canada_mesh/stiffness.npz": {
+      "sha256": "2bb485beba9ed308bba8b1eb41b6db7bbff6e19ff12efe69a9a8e686666321e7",
+      "size_bytes": 56676
+    },
+    "higher_resolution_canada_mesh/triangles.npy": {
+      "sha256": "4087f1008d3c7c98562965222ab07a810f2aff5adcb690cd889a1e7539395611",
+      "size_bytes": 182144
+    },
+    "higher_resolution_canada_mesh/vertices.csv": {
+      "sha256": "6863330ecafe56ab3bb4e85bb7b4b5fe55c8425926a25a735bcf1a0bbed76124",
+      "size_bytes": 291889
+    },
+    "higher_resolution_canada_mesh/vertices.npy": {
+      "sha256": "92ea2af86f0132196535c9c2c4938bbb2ed47fc4be59c7fb5e2ea945d85b1a46",
+      "size_bytes": 63344
+    },
+    "provenance/CURATION.md": {
+      "sha256": "b6e6af980b25d1e0ae6c17960f0c839ad0b089ea17b52403d14d084fc0e9d9f1",
+      "size_bytes": 3432
+    },
+    "provenance/environment.json": {
+      "sha256": "6bc8a590a2ce18bb4fb32a95702cc605147793f67a385f413b98b7defd6c5b64",
+      "size_bytes": 1167
+    },
+    "provenance/source_files.json": {
+      "sha256": "ca87b03991666be57ae15f4157a809c11aeca4a4b233ec26672721dafaf7a06b",
+      "size_bytes": 89718
+    },
+    "provenance/validation.json": {
+      "sha256": "b0f08fcf7497637ede59f2efe47853606341a5bffb3af8e514a0687c1a66181f",
+      "size_bytes": 1497
+    },
+    "reference_results/Experiments/Canada_MCMC/acceptance.csv": {
+      "sha256": "3cc9c72ea53f5e5e77582ab3b92b74dc6235a60c6a74754dd32d9c29fe485afa",
+      "size_bytes": 842
+    },
+    "reference_results/Experiments/Canada_MCMC/configuration.json": {
+      "sha256": "44342fcbd64c6d723017ecb3421a991889a2f9a48f1751aa5318349d13de79c5",
+      "size_bytes": 1256
+    },
+    "reference_results/Experiments/Canada_MCMC/diagnostics/diagnostics.csv": {
+      "sha256": "89d04a408909a14fcd4e238feea851791866eac8bd7463b83141242c4739354b",
+      "size_bytes": 787812
+    },
+    "reference_results/Experiments/Canada_MCMC/diagnostics/diagnostics.json": {
+      "sha256": "3ea073d128db9fe010c6b9853e7397ce5a4be3e2462636b1ec58559cecff5897",
+      "size_bytes": 548
+    },
+    "reference_results/Experiments/Canada_MCMC/execution_timing.json": {
+      "sha256": "f9de23bf6c54dc9de60030df0fa8ec43232081f1d72677b9de276bb776e224e2",
+      "size_bytes": 439
+    },
+    "reference_results/Experiments/Canada_MCMC/field_diagnostics.csv": {
+      "sha256": "68cd6a1863b58c2de2de309474288132d7911936875c2215ea4b8229eeb9fdb1",
+      "size_bytes": 687463
+    },
+    "reference_results/Experiments/Canada_MCMC/input_audit.json": {
+      "sha256": "3a1a2b3b5164fab3631370f8542d5e888bcac77ba524771aef2b62cb3b69c125",
+      "size_bytes": 1243
+    },
+    "reference_results/Experiments/Canada_MCMC/key_parameter_diagnostics.csv": {
+      "sha256": "8ceb3eabfba768c6343d1f8b9ceb466ca100cbded24e4bbf559256ed782bbfb6",
+      "size_bytes": 1115
+    },
+    "reference_results/Experiments/Canada_MCMC/posterior_fields.csv": {
+      "sha256": "89ebed42771845045f36335b6cf1ebd8fb3a5f9f6242fab79c95f86e6a088591",
+      "size_bytes": 216003
+    },
+    "reference_results/Experiments/Canada_MCMC/protocol_checks.json": {
+      "sha256": "1620b63882227b019f3a72ae04a3d577c7accd04f594fe2e9fd9625ee46e52fb",
+      "size_bytes": 1058
+    },
+    "reference_results/Experiments/Canada_MCMC/source_hashes.json": {
+      "sha256": "e48a79840fcae2cfa8553d4eb3c9d6205cb4329d3f853b179d776931cfdb7ece",
+      "size_bytes": 4042
+    },
+    "reference_results/Experiments/Canada_MCMC/station_posterior_means.csv": {
+      "sha256": "9a2e856971321cb12a0a5af618f36817bed8738df6cb75c2092fad0493af437e",
+      "size_bytes": 296019
+    },
+    "reference_results/Experiments/Canada_MCMC/summary.json": {
+      "sha256": "67b319803cdb4c32586221d9e8699dfa7cb92d9c793384c8744c700dd342048e",
+      "size_bytes": 2898
+    },
+    "reference_results/Experiments/Canada_MCMC/timing.csv": {
+      "sha256": "a7632d5da9cce9ede52c3e236cf82212e06402940da645b2a4dacd29716ca97e",
+      "size_bytes": 394
+    },
+    "reference_results/Experiments/Canada_MCMC/timing.json": {
+      "sha256": "8e833cd6399511152cfd50591bd59dd58e65f6a8c08dcae5c6a7cc90e35ba1e5",
+      "size_bytes": 463
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/configuration.json": {
+      "sha256": "fb553efdd23825e203c11bcab2d426e99e24db79d725c54c050e195886f07046",
+      "size_bytes": 706
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/execution_timing.json": {
+      "sha256": "7f9e5d1119bc728f7126ea2e9ba06c64c8fc3ed4ed93db1152008b7d6933311b",
+      "size_bytes": 225
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/fit_report.json": {
+      "sha256": "e88b5082184d594c21ed2fa5affeff47784f7255177d99a409992ec83e071da9",
+      "size_bytes": 1392
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/input_audit.json": {
+      "sha256": "cc5fcdebd0649ebd790471d97ee1635a07098bfa1c54357d4e96b3bab5382355",
+      "size_bytes": 1197
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/key_parameter_summary.csv": {
+      "sha256": "1be38a85ff94b4b165324a4c9049e6f77ade806ac7d14b53e531087836620909",
+      "size_bytes": 564
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/optimization_history.json": {
+      "sha256": "96d4a80f74041099853b5a897dfc287c0b9d4e31d2e842d86504dfc22f405a44",
+      "size_bytes": 26068
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/posterior_fields.csv": {
+      "sha256": "e958ba74f29733ef6f46bf0651c1c06c268016fefb4b0e30ca5eff9fb249a1a0",
+      "size_bytes": 359096
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/source_hashes.json": {
+      "sha256": "86786705e6edde4c31c54045cdf83013e8fac4f0d59b010c5998649c8e657a96",
+      "size_bytes": 4048
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/station_posterior_means.csv": {
+      "sha256": "da657b443ecbacb528185bf8ca90b88bc675f18b7581bb69d2939d8ba531d7c5",
+      "size_bytes": 627031
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/summary.json": {
+      "sha256": "7be39a66b30f637993a300676da2a26266dd132344c372bd1c5ce79affc371c5",
+      "size_bytes": 2254
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/timing.csv": {
+      "sha256": "dc02fc3a923864c47102db63c9733d86e58bbfa3d3c4debdad3413072551247f",
+      "size_bytes": 243
+    },
+    "reference_results/Experiments/Canada_SpatialGEV/timing.json": {
+      "sha256": "8993aefd282d56c01d47ea3124b3ffabfd51f1f821fe3e78f8de313a13219cac",
+      "size_bytes": 288
+    },
+    "reference_results/Experiments/UK_MCMC/acceptance.csv": {
+      "sha256": "4313017ce8222110fb0524bc9793ff37c9a16aa8dcd5b33fe95882be68512b96",
+      "size_bytes": 759
+    },
+    "reference_results/Experiments/UK_MCMC/configuration.json": {
+      "sha256": "86dc15a9fab06127c9a42f2f084bad8b5e869fe424d809dd8d52341193f63d1e",
+      "size_bytes": 1253
+    },
+    "reference_results/Experiments/UK_MCMC/diagnostics/diagnostics.csv": {
+      "sha256": "873d0da018698e36700dacd31691588ece5c90523c400c2ebfc830289dcb6bbb",
+      "size_bytes": 543383
+    },
+    "reference_results/Experiments/UK_MCMC/diagnostics/diagnostics.json": {
+      "sha256": "6f17d66105a5ca514c3bc953abff8f23a16fda8a219a0bd4c07a7b7dab8a2e20",
+      "size_bytes": 548
+    },
+    "reference_results/Experiments/UK_MCMC/execution_timing.json": {
+      "sha256": "cb3c2e1c607973578b064e0cd9dc1811426d8fbd4f279d1c7b386f9f72be1d96",
+      "size_bytes": 411
+    },
+    "reference_results/Experiments/UK_MCMC/field_diagnostics.csv": {
+      "sha256": "80834fee0ef9fb09b3e5e86a801e1e25b32a5f926b4f8344a8f53482a74da8e5",
+      "size_bytes": 474176
+    },
+    "reference_results/Experiments/UK_MCMC/input_audit.json": {
+      "sha256": "b3bdbe173c8a5b8fc10efd7a4f6e597f86cfca1469cb98cf4664fa97cecbe47b",
+      "size_bytes": 1073
+    },
+    "reference_results/Experiments/UK_MCMC/key_parameter_diagnostics.csv": {
+      "sha256": "5117735bc816df3fac1ec0bfd0e19a7d61e3f47fa15111eac3a009296c33e279",
+      "size_bytes": 1111
+    },
+    "reference_results/Experiments/UK_MCMC/posterior_fields.csv": {
+      "sha256": "468b40e58319a729b329077222f1f0cf6dd27a4af844ebabf449b0600de79551",
+      "size_bytes": 142941
+    },
+    "reference_results/Experiments/UK_MCMC/protocol_checks.json": {
+      "sha256": "75900030a328bcb8f2fc96a05ec85d9aad13e3debd4075b0f37d262a356b77de",
+      "size_bytes": 1058
+    },
+    "reference_results/Experiments/UK_MCMC/source_hashes.json": {
+      "sha256": "7147295b907749b87b196b7c3e67e8d017dc758cb1a007aae7755fbf9731a4e7",
+      "size_bytes": 4038
+    },
+    "reference_results/Experiments/UK_MCMC/station_posterior_means.csv": {
+      "sha256": "50161260f35b2c861f4d39335b3854e94930fed5a696ae8822e3c6d6923c8e7a",
+      "size_bytes": 551136
+    },
+    "reference_results/Experiments/UK_MCMC/summary.json": {
+      "sha256": "dfb0cc9a5fa32fe1b8b2c155df69d73c243023de4908d4ce313def49a9c4c559",
+      "size_bytes": 2897
+    },
+    "reference_results/Experiments/UK_MCMC/timing.csv": {
+      "sha256": "3347f1f34a83cb6da139e10187b354374c4fc8349a6640a08e39ce9acc5749bd",
+      "size_bytes": 391
+    },
+    "reference_results/Experiments/UK_MCMC/timing.json": {
+      "sha256": "c83e35ba961750167a73370d5d2859b0881d34fb3298065ca19b67229b8345ad",
+      "size_bytes": 460
+    },
+    "reference_results/Experiments/UK_SpatialGEV/configuration.json": {
+      "sha256": "09ba5794e0be6761efe9725361dea1b339178c7db069dcdf14ae46111ca47071",
+      "size_bytes": 703
+    },
+    "reference_results/Experiments/UK_SpatialGEV/execution_timing.json": {
+      "sha256": "70a1b0485412ba6316d2130d5b30401bc6049882c7224ef610b25bbb06d9c4e0",
+      "size_bytes": 221
+    },
+    "reference_results/Experiments/UK_SpatialGEV/fit_report.json": {
+      "sha256": "ca8a60189b6361978c0e9e9b2ab6518090badf516f2edfca70d153659fcbddea",
+      "size_bytes": 1389
+    },
+    "reference_results/Experiments/UK_SpatialGEV/input_audit.json": {
+      "sha256": "ac4c83482625de5d115868b5216a00a65d22d6f0752d90ef6223846066e7b7be",
+      "size_bytes": 1027
+    },
+    "reference_results/Experiments/UK_SpatialGEV/key_parameter_summary.csv": {
+      "sha256": "8ca9beafbc1e063426e70d8ea984e7500845b531ae8fa2bbc454fb7978654ca6",
+      "size_bytes": 555
+    },
+    "reference_results/Experiments/UK_SpatialGEV/optimization_history.json": {
+      "sha256": "58033783ace2966daf549f0dd619c2016849126cd4f1dfc2ebc077a61ba28bd9",
+      "size_bytes": 27426
+    },
+    "reference_results/Experiments/UK_SpatialGEV/posterior_fields.csv": {
+      "sha256": "a58e49c644f2f3095468d726f86c8bca5f5d4489ea4f229b8d85ac1da52ac58b",
+      "size_bytes": 241883
+    },
+    "reference_results/Experiments/UK_SpatialGEV/source_hashes.json": {
+      "sha256": "4424ad0236b551176ef2c457d403aada389088e9fe9755299ad2f61dc2c965e0",
+      "size_bytes": 4044
+    },
+    "reference_results/Experiments/UK_SpatialGEV/station_posterior_means.csv": {
+      "sha256": "4db1d136cff2f51ba50eab2d4419dad0a5fd685c2454d31f275e056969d1037a",
+      "size_bytes": 1211521
+    },
+    "reference_results/Experiments/UK_SpatialGEV/summary.json": {
+      "sha256": "69b7f30ae05c47fba22ef185f103b5c44d310f19b82d905ec23c9f04d42b9d47",
+      "size_bytes": 2248
+    },
+    "reference_results/Experiments/UK_SpatialGEV/timing.csv": {
+      "sha256": "2cb5c892719edd5f15169620a239df6a921a7769249e981e68e0bf8fe5bc3b6d",
+      "size_bytes": 244
+    },
+    "reference_results/Experiments/UK_SpatialGEV/timing.json": {
+      "sha256": "ba7a01e16f694380931933683b66d3560e41f95014fe8ef3446fcbac1fc61c8b",
+      "size_bytes": 289
+    },
+    "reference_results/Experiments/analysis_stages.json": {
+      "sha256": "85a13163e1290f20e7441e2cc5d2e4a84761355fa3d418012a087ed77d8f31c8",
+      "size_bytes": 1020
+    },
+    "reference_results/Experiments/comparison.csv": {
+      "sha256": "a0ff9cb636643ffcbbf42d7b5484bf6a3cd0fad8e933fe004dd2db60cfe6ebc5",
+      "size_bytes": 977
+    },
+    "reference_results/Experiments/key_parameter_comparison.csv": {
+      "sha256": "33efb94edae184a1045ffb12caa7ad515c8fd69cebd855fd3d4aedd095c4aa18",
+      "size_bytes": 2116
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/Canada/comparison.json": {
+      "sha256": "9b45a361fd20843b0db0b8556cbca3ae035d8c01df25e5ac52f0c17164e0f8a9",
+      "size_bytes": 9072
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/Canada/field_comparison.csv": {
+      "sha256": "32d7dfe755db077ab744d60465d79b5e5cb960a8a3dcc232d3de7c822977fecc",
+      "size_bytes": 799864
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/Canada/joint_hyper_diagnostics.csv": {
+      "sha256": "8d7398e9171a0734d74e8d70ffad4ef39af4c17f131e832bd3954df960677653",
+      "size_bytes": 459
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/Canada/key_parameter_comparison.csv": {
+      "sha256": "203584cbcae630bc36fac6f6aa8afeb77c25047b196224660396c6ff4e63d5e7",
+      "size_bytes": 1854
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/Canada/return_level_comparison.csv": {
+      "sha256": "0b564e4b64d61ab760994bf47c32ed2b0008f3693c59c9052f23e481b813bdfd",
+      "size_bytes": 1111799
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/Canada/station_comparison.csv": {
+      "sha256": "e65cf4884838be4b60f4fdef3e4a68139d9b03106026dc1a205c1848dbe684c2",
+      "size_bytes": 1031046
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/Canada/station_details.csv": {
+      "sha256": "9cfcb92521d57468f57cabe73c1c3c2cd0b92feb12050dd1102b17f5c6a91040",
+      "size_bytes": 2801417
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/UK/comparison.json": {
+      "sha256": "a0beb929c42952811e6d1bc3ed6f57187dfbd3bfb5899536b76227333e69e84c",
+      "size_bytes": 9078
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/UK/field_comparison.csv": {
+      "sha256": "5feef0171d3c1e23f8baa04506605dd4ffb49f086ee9729bb42fa39e67f2d223",
+      "size_bytes": 554296
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/UK/joint_hyper_diagnostics.csv": {
+      "sha256": "34fa45c58e498b36caccdf267d424c79937bb3c4172e944e24d710db28e5b1ce",
+      "size_bytes": 466
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/UK/key_parameter_comparison.csv": {
+      "sha256": "d78d1caa27fb7a5109bf7b3937ad47f7851f9fdec3e99196ee74b17a3ea79aa9",
+      "size_bytes": 1856
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/UK/return_level_comparison.csv": {
+      "sha256": "6f754d972bdadd7e92c4b4e31b8009ecf6927c4862fdfffd4811069620f03a3b",
+      "size_bytes": 2194118
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/UK/station_comparison.csv": {
+      "sha256": "bfdca49961a0f933c5498e7b35e859a6c33781ca95e3042f973d8826c2578a37",
+      "size_bytes": 2049586
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/UK/station_details.csv": {
+      "sha256": "5f67c6cb553cdc4b80625f5b4ec0f299cd18a7dff5012ee03eab8a144cc0aceb",
+      "size_bytes": 5521402
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/conditional_spread.csv": {
+      "sha256": "931538b17b62bd200181ada086030a87201b76df585fda691086d139616196a6",
+      "size_bytes": 2235
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/conditional_sd.csv": {
+      "sha256": "7ab3198d99f7426a5453c7f564aa7733ba6080efc6f926c2442b6f4aacc93a3f",
+      "size_bytes": 1332005
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/draw_processing.json": {
+      "sha256": "d451c506332e1507e516b6c1b4916ce9bf66f7d93613f76afe846954ff380047",
+      "size_bytes": 272
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/endpoint_uncertainty.csv": {
+      "sha256": "562daf7cf2bdc52324d6dbfef705aabb35be10ee52a8573a7027d22c3adc6595",
+      "size_bytes": 228737
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/geometry.csv": {
+      "sha256": "999d32e84c3cee515d27f42a561e6a81b541821bfc261f8fbcc35c73b03ec125",
+      "size_bytes": 940986
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/intervals.csv": {
+      "sha256": "95afbb4e7d9b9ec58d2dc713011ac8450305d0aad692ffbd71ce23e190d88ffa",
+      "size_bytes": 5913217
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/predictors.csv": {
+      "sha256": "76fbc1f9b75784f2281890dc271b8b9a76f7b0b45bc7b9e64a16b3699bdabb20",
+      "size_bytes": 1148098
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/region_members.csv": {
+      "sha256": "e89ef4625553527c3ce2dabd5aeed4504309b5e4329286467eb352767a128b9b",
+      "size_bytes": 31132
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/regional_decomposition.csv": {
+      "sha256": "cfd5b37b6396b3c23c4f743ef7efca034b169d42a457608bd046c8daa3d02ad6",
+      "size_bytes": 1492
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/regional_diagnostics.csv": {
+      "sha256": "ddd8383c9121095ec126c8e63b4c8c7f724af8415501a21683cedf0d5cc20dd1",
+      "size_bytes": 1727
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/regional_summary.csv": {
+      "sha256": "6ab7d8832af88a55d7fc6f15cbe970ae24fde37376fa79807b03137e619e2f22",
+      "size_bytes": 4875
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/regional_tails.csv": {
+      "sha256": "3b72a3697d8deed98d703e1bcbd82cd6b64a28fa17c3fa89267a48452c4b854a",
+      "size_bytes": 1106
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/spatial_pair_summary.csv": {
+      "sha256": "c42e1998ef7043da64a4f2432c956a05f41d2726535e4280d168a77374fe58f8",
+      "size_bytes": 1186
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/Canada/spatial_pairs.csv": {
+      "sha256": "5e6e8f9448aff5e6edee934b562f74ba9f8e849f10006c657759fd6b045e6cc9",
+      "size_bytes": 518699
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/conditional_sd.csv": {
+      "sha256": "0b87f35aff79287a94d5d5df0ff408a14115d408c9590c25a0569251102d3df8",
+      "size_bytes": 2659381
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/draw_processing.json": {
+      "sha256": "de49cb12a9b663e04b97a4dedf0ae5c5cb56b543a25d836ae4dee7a10421f521",
+      "size_bytes": 274
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/endpoint_uncertainty.csv": {
+      "sha256": "d9803df3d836f0d19eab580e360634af059193fecafd365d26540f32feefa05d",
+      "size_bytes": 457846
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/external_predictions.csv": {
+      "sha256": "233d519a85fb9b47ec29b464fa7df36a7d00482b3bcb33b4d6c0e48bdd36302f",
+      "size_bytes": 2650174
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/geometry.csv": {
+      "sha256": "3bff8f3cef8cf2a12fc66e901c42a93ae66fd1b0f98d52520e3184db00fe1004",
+      "size_bytes": 1828255
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/intervals.csv": {
+      "sha256": "a1e27bc912ca76c9bde11e40ace7f367b7c742239deefc5f88210cc1d33400e2",
+      "size_bytes": 11569227
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/predictors.csv": {
+      "sha256": "0675817609c6399af00cecb7b339a93d12a09e871ca970409ddc7bef4a0ab434",
+      "size_bytes": 2233519
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/region_members.csv": {
+      "sha256": "8fbbc5a2b38c15ca37025b21231c943ead00eb93fe6415bde26c19792b67bbfa",
+      "size_bytes": 62821
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/regional_decomposition.csv": {
+      "sha256": "5c455a9ad5ba6fb9066cc28cf342c3535fe87d749ee199a2821c0d8a9f397fdf",
+      "size_bytes": 1498
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/regional_diagnostics.csv": {
+      "sha256": "0cb4b0463e3c877c4b3de83fa280adcaf2adbb9abcafcee18117bea220e0833a",
+      "size_bytes": 1683
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/regional_summary.csv": {
+      "sha256": "554d96a8286626edcd9fcd8555e03b6e22255fbae2bee88d1c75071d28902dc9",
+      "size_bytes": 4828
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/regional_tails.csv": {
+      "sha256": "f01d488314e59476e579ad81261f68e949a4c20ad86dc154a52873c9bd8c5e69",
+      "size_bytes": 1079
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/spatial_pair_summary.csv": {
+      "sha256": "254f12455c73072e8e176ffc032141fab2199d340d256c9faeaf28f71588be96",
+      "size_bytes": 1194
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/UK/spatial_pairs.csv": {
+      "sha256": "dd6d254f55adbf525348283e3f4b1789e19df5fab46dcbe8b34d6623ff20e672",
+      "size_bytes": 519210
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/analysis_checks.json": {
+      "sha256": "46fd981634def86ce880006856e804c5a353b6305ee61d798fa71e82383675eb",
+      "size_bytes": 1537
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/classifier_coefficients.csv": {
+      "sha256": "fe25aecbe2269b543a0cba048c2910a6274e9927b37249647a07de770191453f",
+      "size_bytes": 538
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/cv_folds.csv": {
+      "sha256": "dfc68465d98fe95f82e55b402b41c1286e86e7c9efdcaaaf6ea2a0768f8fb2be",
+      "size_bytes": 146352
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/eta_only_screening.csv": {
+      "sha256": "cfb0f36d0dd701f65ef6d7dc77054130ebbc8d656d84e12ac0ea40ab985e0d34",
+      "size_bytes": 789
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/failure_heatmap.csv": {
+      "sha256": "a68901e13988e75cd5324f4712d1becbbdf14a1b378e2b97609842c776c79a26",
+      "size_bytes": 961
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/flag_mc_sensitivity.csv": {
+      "sha256": "8588acb3d227cfef144a788000a08df8654526cb0ca1f00d4d65051b4b0b358e",
+      "size_bytes": 1073
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/funnel_cohorts.csv": {
+      "sha256": "2bcf9a8107ea7302833664f1993f77ffca920be3def60563d86a2b3d6dfcec4b",
+      "size_bytes": 365
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/geographic_failures.csv": {
+      "sha256": "ffbb5614bda395d5c714c204f37725cf349c8e07e9114e3b2316d06e54bae75d",
+      "size_bytes": 346
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/geometry_summary.csv": {
+      "sha256": "736006738403d3b5b53c59d29098504a63c67c74b1522968a7d9628433494e99",
+      "size_bytes": 635
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/input_manifest.json": {
+      "sha256": "b5ea97a8a1cc158e7d856d3ff013d0ceb50a4aa09763bf3d5203143d62165a0b",
+      "size_bytes": 4832
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/interval_flags.csv": {
+      "sha256": "ec2db92e355f30fb9089d20996fc27d51eaf23a802168f9ffa8e3f3d7153a1cf",
+      "size_bytes": 1225
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/oof_predictions.csv": {
+      "sha256": "0664d86ea0c51521f71963e7ab3625f1d7e08562650fd3832eaf3fe5b48ede50",
+      "size_bytes": 1679926
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/precision_recall.csv": {
+      "sha256": "239ffc166adb7d6362a99ce7262e8c56d7cb3d9ccb38a0a74df2495cfc5930ba",
+      "size_bytes": 244439
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/prediction_metrics.csv": {
+      "sha256": "b625be04e669b214c93d330e654a40ac262182b3afbe863868a22db272d1caa0",
+      "size_bytes": 17212
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/protocol.json": {
+      "sha256": "e8714525c36b664bc9cd860717f327d9fa34c5d1ec06567d17a0883deda6eff3",
+      "size_bytes": 1884
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/selected_bin_uncertainty.csv": {
+      "sha256": "293e67d9622d842a0667cdb04d2c80ce1ac10b020a9894c45ab9c9cb02ee6551",
+      "size_bytes": 839
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/selected_indicator_diagnostics.csv": {
+      "sha256": "a1f1895423f76e4658026e656fa0a1425a5903e0c72f9d07954f23d233f88108",
+      "size_bytes": 5097
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/selected_intervals.csv": {
+      "sha256": "baf4ae456e8e44c21807ad4da5535f1fdd4f6e9eb6f7f0b98ca9b52e21b9d7bb",
+      "size_bytes": 7458
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/selected_quantile_curves.csv": {
+      "sha256": "5d2dfe25d50a1ebe420a1f7559a1f06a76a995ce674fbda926cf9789a4e0c6c4",
+      "size_bytes": 53283
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/selected_stations.json": {
+      "sha256": "8dafd7a94979fc50c19b873627d72a12e8eae025b499bd1677e4730ad812eb8b",
+      "size_bytes": 958
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/canada_01_stefansson_island.csv": {
+      "sha256": "cc7664c1c6a929cc450a426686f360f9ecd40cad659dafe92d32e67a14f499d7",
+      "size_bytes": 214381
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/canada_02_eureka_a.csv": {
+      "sha256": "f7a1ef5f2d82fc053dda34044caa715191b5dc5647303d3f886bf8252c12e0ab",
+      "size_bytes": 213257
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/canada_03_back_river_aut.csv": {
+      "sha256": "d1600194fa208ae68f0731f4f0e65aecac219a528e45daf62acf2ae804a70146",
+      "size_bytes": 214770
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/canada_04_margaret_lake.csv": {
+      "sha256": "eac95b72e516af9b50419ca23b505f737c5e7bd1728ac44239995ff55143beef",
+      "size_bytes": 213596
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/canada_05_ennadai_lake_aut.csv": {
+      "sha256": "93332ec1d482d90546edb782e938f36e908b0a5690a3ef06890fe1d6980dbde0",
+      "size_bytes": 213873
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/uk_01_foula.csv": {
+      "sha256": "fd0c19feba23a8f254d8a90fd4ad5a508bcc13828731c247c625eb71969065c6",
+      "size_bytes": 213015
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/uk_02_north_ronaldsay_gerbo.csv": {
+      "sha256": "9fc0564d8c9ba8b535c46e641c9145d8922b91fb6cd594c3eeba3f0630760717",
+      "size_bytes": 212843
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/uk_03_shetland_sumburgh_no_2.csv": {
+      "sha256": "a99c229cf04c077c96ac08b964aff68ea205ad2ecd9df8390a3bc39dccc1f249",
+      "size_bytes": 213018
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/uk_04_yell_west_sandwick.csv": {
+      "sha256": "d908f6bfb44eae5fc203e00a0641dba84a4662122a5958e8590e55b85090b77a",
+      "size_bytes": 212709
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/hexagon_counts/uk_05_shetland_sandness.csv": {
+      "sha256": "dc7058a0d0052eafae3b4abc0ffb7053dbe4e51fb182ef8ae7b0b6125d275e10",
+      "size_bytes": 213034
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/top_stations.csv": {
+      "sha256": "d445e19c0a5625d0f6701d86b5adbd8644f95f032186cb766b7d2bd6c864cae7",
+      "size_bytes": 2107
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/station_funnels/validation.json": {
+      "sha256": "863640eedd61fcbbf1989f52c7db543f0d105cfa59628c04ea017cd55c0a16fc",
+      "size_bytes": 2972
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/followups/uk_external_metrics.csv": {
+      "sha256": "e101f30ffa8fa81b5cf41d03e99fcfe4dcad7c1c7733ff648e856bb86bd61270",
+      "size_bytes": 799
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/input_hashes.json": {
+      "sha256": "2b2d63ea087b414f55a255bea9934ad572d2ccf1cb8934f7a4390787ea8e508a",
+      "size_bytes": 3725
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/joint_hyper_summary.csv": {
+      "sha256": "a1b6708a6555188979d539d36c90b6d16ed76d2b3b17d56ba34270f9d7a1c477",
+      "size_bytes": 375
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/record_counts.csv": {
+      "sha256": "cb6810a57bb83f025162017a07723c35a121c6e32df6d213b7799e7153e10af8",
+      "size_bytes": 180
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/record_length_comparison.csv": {
+      "sha256": "8ecc7dfe62e70d7668c871ff25bb974054afece8476a134db49895b3f153bbe0",
+      "size_bytes": 1183
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/results.json": {
+      "sha256": "a1f6b149e518a874a46336c14b1119be09bb9fd785930f2aa461631fc01f8923",
+      "size_bytes": 19111
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/selected_correlations.csv": {
+      "sha256": "8c640033636c04d262ba3e0437cb94f26d95717ebe629729986721487759a4e7",
+      "size_bytes": 472
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/selected_details.csv": {
+      "sha256": "9a8a741f4b8e056a40ea9696eab1dcee646b36c2999b72f20718f406357ffba8",
+      "size_bytes": 5661
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/selected_station_diagnostics.csv": {
+      "sha256": "456732b373eb442344ca653e10852cb504824af08e45504d7263c7123f40c9da",
+      "size_bytes": 2702
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/station_metric_summary.csv": {
+      "sha256": "02212bc1a17073f643e8a16ac1e4d4749d73a055f3caa735c0ce949d80dbdfb1",
+      "size_bytes": 7992
+    },
+    "reference_results/Experiments/mcmc_vs_laplace/worst_stations.csv": {
+      "sha256": "4349a9b9df704f7d66435a31f26952f2d28bf615096ed97286a087809b86eab1",
+      "size_bytes": 20649
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/1000/all_sampler_parameters.csv": {
+      "sha256": "b80cbce11dc6183ba2e17b6d551654c464422cee511d704d2e96583c5ce4f896",
+      "size_bytes": 665251
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/1000/key_parameters.csv": {
+      "sha256": "44323fac37ed791d494c2426d44682388c52c728ddcb3f1d68f87d9bac22f919",
+      "size_bytes": 1043
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/1000/physical_fields.csv": {
+      "sha256": "02ac23a075752e6a77a371dc36e8b971df4e282ffc797d3c6cc975f71bdabdcb",
+      "size_bytes": 564384
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/2000/all_sampler_parameters.csv": {
+      "sha256": "2bbb40abb687513f0def54f6b8d5ad249837be1df4ea5992d5d4799682f0b15b",
+      "size_bytes": 661355
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/2000/key_parameters.csv": {
+      "sha256": "7389863e8da446d80c16bebb44f8d2e0342c6bbfe608d832c3910ab2bcb3c0da",
+      "size_bytes": 995
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/2000/physical_fields.csv": {
+      "sha256": "3f9b528a94ee34f7c5344206c42704909bd0b87af32d7ce28bcb934b0f989dee",
+      "size_bytes": 561087
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/3000/all_sampler_parameters.csv": {
+      "sha256": "85e1787e3499e2eee356036c621e663938fe81d8ed5398abd6e61125a8c1b292",
+      "size_bytes": 667247
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/3000/key_parameters.csv": {
+      "sha256": "09878cc1cd9b17436049c3ce4ccc1fb614b76b0c0800fddbe13f07255a44ee1e",
+      "size_bytes": 964
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/3000/physical_fields.csv": {
+      "sha256": "f1cce4c454b8cfe173dc281a99f875b8746fb983917348880dd9c1b67845a8bb",
+      "size_bytes": 565692
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/4000/all_sampler_parameters.csv": {
+      "sha256": "ec9430d4763d9334a172447a63cc6bd1e331c1d3d3184ffd011e13e8fab4031b",
+      "size_bytes": 668138
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/4000/key_parameters.csv": {
+      "sha256": "3b7d3148574adbc0cf15e0a24e20f6cc34821b93667e90eab69c8733abbf637e",
+      "size_bytes": 952
+    },
+    "reference_results/Experiments/prefix_convergence/Canada/4000/physical_fields.csv": {
+      "sha256": "d275e696ce88a9b5d7a542da76d867111e62017857ac7358ad8b9ff326753fb0",
+      "size_bytes": 567713
+    },
+    "reference_results/Experiments/prefix_convergence/UK/1000/all_sampler_parameters.csv": {
+      "sha256": "2da9f21e6be3167d628b41f84ab40cbce83de5638283f10870c7861481901f05",
+      "size_bytes": 459238
+    },
+    "reference_results/Experiments/prefix_convergence/UK/1000/key_parameters.csv": {
+      "sha256": "ea69614ff0450f37fa4ea8e583b1ecee0ab24af84c141a91f064a10f6eab5147",
+      "size_bytes": 967
+    },
+    "reference_results/Experiments/prefix_convergence/UK/1000/physical_fields.csv": {
+      "sha256": "59413d9d5fff8aaf8952e23c7ef380bc229735dcc67310eb26b3d75265b3968c",
+      "size_bytes": 390659
+    },
+    "reference_results/Experiments/prefix_convergence/UK/2000/all_sampler_parameters.csv": {
+      "sha256": "f6c7df231fe125e723dd4f5d0fede7bdbc5ba53b34082fab359827370aebe383",
+      "size_bytes": 457397
+    },
+    "reference_results/Experiments/prefix_convergence/UK/2000/key_parameters.csv": {
+      "sha256": "8f945207bc670b9933a20867c3d6190299598ac0bce2a75cfd238187832f1791",
+      "size_bytes": 955
+    },
+    "reference_results/Experiments/prefix_convergence/UK/2000/physical_fields.csv": {
+      "sha256": "6b66f395e80d2cb5592702312b5c5f2f41882bd9ec641f136c2c6d3f5ad73aa5",
+      "size_bytes": 388742
+    },
+    "reference_results/Experiments/prefix_convergence/failed_parameters.csv": {
+      "sha256": "2246c713189b4559bab52574000bcaa8604fb83a9e74fd6de1a766590ba5df6f",
+      "size_bytes": 2910
+    },
+    "reference_results/Experiments/prefix_convergence/results.json": {
+      "sha256": "07a73b05522fda746cca6672df4930b91bf56bdea490ee3cf4dab0969a8efc90",
+      "size_bytes": 6373
+    },
+    "reference_results/Experiments/prefix_convergence/summary.csv": {
+      "sha256": "980f87ab1a0a5343355e199bd770cf6a6d3445bdcbb161ab7ec022732cdec558",
+      "size_bytes": 1812
+    },
+    "reference_results/Experiments/results.json": {
+      "sha256": "6a92083cb7d24854e8941eb6c46f5832484096dfc5111a989156b560d665ead7",
+      "size_bytes": 6248
+    },
+    "reference_results/Experiments/settings.json": {
+      "sha256": "5528a4202c0eec96d5f1acd590f975fd59ac34e0a111a97e418add223e78d828",
+      "size_bytes": 1723
+    },
+    "reference_results/Experiments/timing.csv": {
+      "sha256": "42c517d8d460727c681786b8bbb37b300d01cc27ae44aced179c6fe6ad34118a",
+      "size_bytes": 1017
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/completion_verification.json": {
+      "sha256": "ed38f762ee4450e097d58178bf0b2b992695a24ca1a2c3590668789bc646ce20",
+      "size_bytes": 688
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/configuration.json": {
+      "sha256": "fb553efdd23825e203c11bcab2d426e99e24db79d725c54c050e195886f07046",
+      "size_bytes": 706
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/fit_report.json": {
+      "sha256": "5b67f0db761831d967682287bc60020efafdf0efc6e3f97ed851c3af3c791115",
+      "size_bytes": 1394
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/input_audit.json": {
+      "sha256": "e5537e4acb55f4adab7f9b27d9587cf489fcea9c1f40fe2c09ca54b694d19b67",
+      "size_bytes": 1236
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/key_parameter_summary.csv": {
+      "sha256": "9ee590fb568614e089f19fc53848e73ad05d8a43b3d24c8c7e8e897a368fac14",
+      "size_bytes": 570
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/optimization_history.json": {
+      "sha256": "f5c43cfd98d2db793907f12ed7471093850b42d5a6a75a68b8fbef60071eef10",
+      "size_bytes": 24640
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/package_verification.json": {
+      "sha256": "3e5b66d0780368913710fcc3184d8c33aafd22787e486b51cdf65c0d231277c7",
+      "size_bytes": 1853
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/posterior_fields.csv": {
+      "sha256": "697128b79e240a1d9e7090c8c13c927f750926643e0113ff7fa38694e8d3d238",
+      "size_bytes": 730946
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/source_hashes.json": {
+      "sha256": "b91c397c300db3763480fd4196efa4b15979beca3812c5c2bfb50c11293a4712",
+      "size_bytes": 2935
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/station_posterior_means.csv": {
+      "sha256": "4b0dbf2f3ca84399d7c5f5cbaba7931d1ce719e6118f192a19c502e02b0582f1",
+      "size_bytes": 626296
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/summary.json": {
+      "sha256": "134c814dec16512f4406a3b497627219dab10b28173cccf339a6f04beb5106c9",
+      "size_bytes": 2253
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/timing.csv": {
+      "sha256": "b5c3116a3bd5a01e16b3d9243f3be383b8a344679ce9adb6dbd608d29774175f",
+      "size_bytes": 240
+    },
+    "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/timing.json": {
+      "sha256": "18254369f1edc5606497847cc1ee505f89b84dfc7b9e336254c5b3eeda82e81b",
+      "size_bytes": 285
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/conditional_mu_spread.csv": {
+      "sha256": "3c0f2af27bd9591195cdd72770ec652ebe87ecae41290f661df05af4e6b464a3",
+      "size_bytes": 770860
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/hexagon_counts/01_stefansson_island.csv": {
+      "sha256": "7540994217a6b0479558c291f5e37026a9e7809193550cd128db24392cc7e6e3",
+      "size_bytes": 277165
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/hexagon_counts/02_eureka_a.csv": {
+      "sha256": "51efe3b3d9ac776a9cf481dfe96d463335d8cab91f9973c9463c9788d0fbd221",
+      "size_bytes": 278281
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/hexagon_counts/03_margaret_lake.csv": {
+      "sha256": "8f2603b782e81b1ed7f9add002ddfb3949eaf43b8b49645010f38ac5cd725aa8",
+      "size_bytes": 277480
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/hexagon_counts/04_back_river_aut.csv": {
+      "sha256": "3e8d6e9d068a561bc104bbbb9430faf1c76cbf676c2d38199382ca816981e651",
+      "size_bytes": 278221
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/hexagon_counts/05_clut_lake_aut.csv": {
+      "sha256": "0f2609f3f91d8afde23add22853473872574e651205335af84eb41fe3c5b3d07",
+      "size_bytes": 275160
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/metric_verification.json": {
+      "sha256": "7692c64e418528ad74654e7d87bab4327c44de6f89cca62766630508366e4caf",
+      "size_bytes": 182
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/spatialgev_funnel_ranking.csv": {
+      "sha256": "d2787b426f28ef4873fdfafdf81cda7fd78ee8c89468b3dbab9c045b50acd1f9",
+      "size_bytes": 926292
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/station_funnel_ranking.csv": {
+      "sha256": "80e74adf1c8ac364da4ab9e337286833663e5c054fb9ece57280aa2d1807658e",
+      "size_bytes": 937680
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/summary.json": {
+      "sha256": "8cd5f9feefa948c409f55f3fe4dcfb7b5918fe89e8926b923fbe1f968ed47f39",
+      "size_bytes": 2324
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/top5_conditional_spread.png": {
+      "sha256": "45253a4f7a368948202bd6d4fed705114fac9aa9604bf6150639c8aa27f62b6c",
+      "size_bytes": 178915
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/top5_funnel_comparison.png": {
+      "sha256": "4d389c1aff70db71284a008d807375891b57f85c72b8a3c9dfb5b775fc818525",
+      "size_bytes": 1500866
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/top5_mcmc.csv": {
+      "sha256": "33263aa39ea9d9c0b9f33890dc4dc6adb68ee464731b1bafcb8b3b2979281468",
+      "size_bytes": 2238
+    },
+    "reference_results/higher_resolution_canada_mesh/funnel_diagnostics/validation.json": {
+      "sha256": "9051834ef8e3fba108c8080ee7371b4c58001ec7bdf684123189653c18f88c1a",
+      "size_bytes": 1467
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/acceptance.csv": {
+      "sha256": "22b6ec4f8bbca6a78186bc86219d146882c737668eab6ffa340f5c1376257f40",
+      "size_bytes": 475
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/completion_verification.json": {
+      "sha256": "919c0ef898d284b644fae647b2fd9614415ed0ce38dffa89016b39e903fd62a4",
+      "size_bytes": 1678
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/configuration.json": {
+      "sha256": "17ac3b05e207498a3a5befca586e81bf432fb511d3bbf6d7492abe029d3095a2",
+      "size_bytes": 1638
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/5000/field_diagnostics.csv": {
+      "sha256": "883e3a9f6f7e37f98774873ef2daeb22cc171ef2f86c12f954850d6504d7c39d",
+      "size_bytes": 1439914
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/5000/key_parameter_diagnostics.csv": {
+      "sha256": "4b513b54012764a71ecc9fdba65c0ba1fbe604ad04629e97b34675485ed98d77",
+      "size_bytes": 1124
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/5000/sampler/diagnostics.csv": {
+      "sha256": "8075b29a0260d8bb4eba8b863572984c19579b9138d778be28180acf4546a152",
+      "size_bytes": 1603598
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/5000/sampler/diagnostics.json": {
+      "sha256": "26959900bfbb643e01ae177db449333c87c3a5f36a27a5340d98609e16e741cf",
+      "size_bytes": 548
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/5000/summary.json": {
+      "sha256": "0191a3871ffd7b6bd1d273fe7f4c583764d07106597b812752ee2b060b679883",
+      "size_bytes": 1215
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/6000/field_diagnostics.csv": {
+      "sha256": "980d78ba13e41ce9256bacf531bd5dcb192af7f9358a6770e47aa76be2dc4f97",
+      "size_bytes": 1439849
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/6000/key_parameter_diagnostics.csv": {
+      "sha256": "3fbee6256e228d9409659d4a8dfc13a3949c201881744f4b10ccf0f0e55fa171",
+      "size_bytes": 1128
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/6000/sampler/diagnostics.csv": {
+      "sha256": "c86da196f98eeaed036689d2cb85729d8d84764c6a9534a8c2dcde007d3fbfab",
+      "size_bytes": 1603724
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/6000/sampler/diagnostics.json": {
+      "sha256": "b6e9255dbcbb9e36c8199c7b08ad552710a63337f53895aa1c1848f3e2eee4e1",
+      "size_bytes": 548
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/6000/summary.json": {
+      "sha256": "f3f5b706395937a31691aa0c9a728ef0b5d0b3839529c00d0839c2d1a40cd328",
+      "size_bytes": 1216
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/7000/field_diagnostics.csv": {
+      "sha256": "2b17e7297302aefeca30e209457139e0cdc9fc11b05e732753f9c6c3f2d71640",
+      "size_bytes": 1440383
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/7000/key_parameter_diagnostics.csv": {
+      "sha256": "81675d272510d56df291e1d66b3c2d3719a3963d0d1aaadf1af9b6151f1abf25",
+      "size_bytes": 1127
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/7000/sampler/diagnostics.csv": {
+      "sha256": "d8f14ffa731823c35e49662c973923da569e63677a26d9a70e3faf1937cc2b54",
+      "size_bytes": 1603464
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/7000/sampler/diagnostics.json": {
+      "sha256": "d614393d89e63cb064fe3e12f0dd637ace541179297d435c00cf23595f743251",
+      "size_bytes": 547
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/7000/summary.json": {
+      "sha256": "5f8fbb2f070ade24fa3a92f40e1f72cf63328789cbcc13c739e771f6895a61cc",
+      "size_bytes": 1214
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/8000/field_diagnostics.csv": {
+      "sha256": "a8beda6ef28ab5dddf2941468f629a6da41d28a3eec850801394637c5d72dc57",
+      "size_bytes": 1438223
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/8000/key_parameter_diagnostics.csv": {
+      "sha256": "73b683ccc6e1759caccb582bba0635f2a7a6eaa32d7e7884fb8fccfdd89ce5ff",
+      "size_bytes": 1124
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/8000/sampler/diagnostics.csv": {
+      "sha256": "01c680a779741786f1df203e0cd57159f83ddbbfed0ac92f2392da13a3191273",
+      "size_bytes": 1598238
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/8000/sampler/diagnostics.json": {
+      "sha256": "ff06424b8920c1b02db3f7d371cb9e783f5f92a07a230ab6e204f1d9523806b8",
+      "size_bytes": 548
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/8000/summary.json": {
+      "sha256": "7445c1f9aff4b722be9855ec907e0c3561d1ee53f4bea4e772c196a2b7589649",
+      "size_bytes": 1215
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/9000/field_diagnostics.csv": {
+      "sha256": "4e94a06c3f1cce4310ffcd1b3b4c4e44e698842e04b257f71ebdb7c32c4c3d23",
+      "size_bytes": 1435320
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/9000/key_parameter_diagnostics.csv": {
+      "sha256": "663d72d3506cc6b9f99038c24da5725cec1cdee130c440807817e28b459e4e96",
+      "size_bytes": 1128
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/9000/sampler/diagnostics.csv": {
+      "sha256": "f8828849dff5a3f65a6adec8829d26fd7f1dee4d86d69520ebb403405b56e81f",
+      "size_bytes": 1597425
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/9000/sampler/diagnostics.json": {
+      "sha256": "212b55e8d13a6a284cc041c938594a5365f363479a6a08f47f57f27b02af7154",
+      "size_bytes": 548
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence/9000/summary.json": {
+      "sha256": "2b7cbf231a8f64697f753056527b9dbf71aff431a83642c6d3fdacbd2da772e1",
+      "size_bytes": 1217
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/convergence_history.json": {
+      "sha256": "7567be5bec355d8401d3304ab9dfcd6267f88529e7d349be60a679e957a8b74a",
+      "size_bytes": 6485
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/field_diagnostics.csv": {
+      "sha256": "4e94a06c3f1cce4310ffcd1b3b4c4e44e698842e04b257f71ebdb7c32c4c3d23",
+      "size_bytes": 1435320
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/input_audit.json": {
+      "sha256": "55eb9bd34cec8999b91fdf48994cd7e60f0b3c9d305eecb2de35334945cf59f6",
+      "size_bytes": 1137
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/key_parameter_diagnostics.csv": {
+      "sha256": "663d72d3506cc6b9f99038c24da5725cec1cdee130c440807817e28b459e4e96",
+      "size_bytes": 1128
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/posterior_fields.csv": {
+      "sha256": "1eef314914a0ab559e95c8f2cd2f4eba6b10d125e3589fb89fa6733a7d091881",
+      "size_bytes": 289720
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/protocol_checks.json": {
+      "sha256": "810229a3d7a96c1b68f32edd68922bc89107a1c50b5c2cb5869233afa48a6a61",
+      "size_bytes": 788
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/source_hashes.json": {
+      "sha256": "081000d2cc48e2fa9aed52e0bda7b11a2dddd69b75701af1492848bc6c01850e",
+      "size_bytes": 2393
+    },
+    "reference_results/higher_resolution_canada_mesh/mcmc/summary.json": {
+      "sha256": "d396bf9bc765458cf74c4179438b0a0f78614e4b0146952e6174a982d2bef133",
+      "size_bytes": 2749
+    },
+    "reference_results/higher_resolution_canada_mesh/posterior_comparison/manifest.json": {
+      "sha256": "9985f2e3feeec65ab01adf40c84663f4e892e28370abdb57b6d9d2767521eb08",
+      "size_bytes": 1623
+    },
+    "reference_results/higher_resolution_canada_mesh/posterior_comparison/posterior_mean_combined.png": {
+      "sha256": "56e8cea84a3426db5cb72b9b067f182ecab0c528e9a97040c90e97d4cd48e639",
+      "size_bytes": 2902585
+    },
+    "reference_results/higher_resolution_canada_mesh/posterior_comparison/posterior_mean_comparison.csv": {
+      "sha256": "4937129ec228c9f023580e646a2fc136a95fe60c5c043e1e09da73a90cb3e4f1",
+      "size_bytes": 615174
+    },
+    "requirements-reproduction.txt": {
+      "sha256": "f094adb62aa7a84ecc477a3913543806ec81183b762e77c900a2da382a7c5d2c",
+      "size_bytes": 269
+    },
+    "scripts/check_inputs.py": {
+      "sha256": "319b5fc4d8eb8b71f66e48e855b9851e710a4da004b187c754b5c6e633f7ddd2",
+      "size_bytes": 915
+    },
+    "scripts/verify_bundle.py": {
+      "sha256": "df28e5afc5fee28002a00c254502ae2470592967d56d90ba45dc38be3adc2b3c",
+      "size_bytes": 2116
+    }
+  },
+  "prepared_date": "2026-10-16",
+  "total_bytes": 116132142
+}

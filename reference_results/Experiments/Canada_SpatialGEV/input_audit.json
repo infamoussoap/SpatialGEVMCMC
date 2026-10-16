@@ -1,0 +1,34 @@
+{
+  "dataset": "Canada",
+  "mesh_vertices": 1932,
+  "model_dimension": 3869,
+  "station_set": "finalized mesh",
+  "excluded_station_years": [
+    {
+      "fixed_station_id": "8101002_01",
+      "year": 2012
+    },
+    {
+      "fixed_station_id": "8204195_01",
+      "year": 2012
+    }
+  ],
+  "source_csv": "Experiments/finalized_data/eccc_annual_max_monthly_snowfall_1996_2025_clean_coord_fixed_nonzero.csv",
+  "source_csv_sha256": "c699a4e410efb4d223b2a9d80f526b2c188cb6b8e63b6ad5cc6102aef1fb4600",
+  "mesh_sha256": "ba43959153ef1bfb89da93ba97a9ecd9150e207bab5e4eb66613798ea946e2ec",
+  "stations_sha256": "c23866760587883aba5bb717a2ab80ebd03d0981992bb012f24f4fce87e3cdea",
+  "model_fingerprint": "21dfecc19174494b2eab3a104d1c5f2c57863f1c758bc4cfa952bfa2c41e0d2a",
+  "input_and_model_setup_s": 1.0906944999005646,
+  "model_setup_s": 1.0239792501088232,
+  "stations": 2498,
+  "observed_maxima": 25563,
+  "zero_maxima_retained": 0,
+  "negative_maxima_retained": 0,
+  "all_zero_stations_retained": 0,
+  "constant_stations_with_multiple_blocks": 1,
+  "min_blocks_per_station": 1,
+  "max_blocks_per_station": 30,
+  "response_min": 0.1,
+  "response_max": 720.0,
+  "automatic_quality_filtering": false
+}

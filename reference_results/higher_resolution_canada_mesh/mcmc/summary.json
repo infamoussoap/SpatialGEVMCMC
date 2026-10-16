@@ -1,0 +1,93 @@
+{
+  "complete": true,
+  "samples_per_chain": 9000,
+  "chains": 5,
+  "burnin_iterations": 5000,
+  "diagnostic_screen_passed": true,
+  "stopping_reason": "diagnostic_screens_passed",
+  "convergence": {
+    "samples_per_chain": 9000,
+    "key_parameters": {
+      "parameters": 5,
+      "failed": 0,
+      "max_rhat": 1.0092624573659876,
+      "min_bulk_ess": 739.4290081924578,
+      "median_bulk_ess": 10296.349345738043,
+      "min_tail_ess": 1260.2559004309878,
+      "min_bulk_ess_per_second": 0.11499157215421904,
+      "median_bulk_ess_per_second": 1.6012266026859927
+    },
+    "all_sampler_parameters": {
+      "parameters": 7913,
+      "failed": 0,
+      "max_rhat": 1.0092624573659876,
+      "min_bulk_ess": 739.4290081924578,
+      "median_bulk_ess": 37874.50996322691,
+      "min_tail_ess": 1260.2559004309878,
+      "min_bulk_ess_per_second": 0.11499157215421904,
+      "median_bulk_ess_per_second": 5.890017022578746
+    },
+    "physical_fields": {
+      "parameters": 7902,
+      "failed": 0,
+      "max_rhat": 1.0009169821349042,
+      "min_bulk_ess": 4423.869982040242,
+      "median_bulk_ess": 36287.57648255197,
+      "min_tail_ess": 10530.886089456135,
+      "min_bulk_ess_per_second": 0.6879737724710122,
+      "median_bulk_ess_per_second": 5.643226629146573
+    },
+    "thresholds": {
+      "rhat_strictly_below": 1.01,
+      "ess_bulk_min": 400,
+      "ess_tail_min": 400
+    },
+    "passed": true,
+    "interpretation": "Diagnostic screens do not prove convergence."
+  },
+  "timing": {
+    "model_setup_s": 9.955325541999628,
+    "sampler_setup_s": 130.82759270799943,
+    "warmup_wall_s": 4293.389856875001,
+    "warmup_phases": [
+      {
+        "phase": "reference window 1/4",
+        "iterations": 1000,
+        "wall_s": 767.3219982499977
+      },
+      {
+        "phase": "reference window 2/4",
+        "iterations": 1000,
+        "wall_s": 728.6364892089987
+      },
+      {
+        "phase": "reference window 3/4",
+        "iterations": 1000,
+        "wall_s": 738.5252035840022
+      },
+      {
+        "phase": "reference window 4/4",
+        "iterations": 1000,
+        "wall_s": 726.9453979170066
+      },
+      {
+        "phase": "final angle tuning",
+        "iterations": 500,
+        "wall_s": 350.27136895900185
+      },
+      {
+        "phase": "fixed settling",
+        "iterations": 500,
+        "wall_s": 352.7813610000012
+      }
+    ],
+    "reference_adaptation_s": 578.9372901680035,
+    "mcmc_compilation_s": 4.739355791996786,
+    "sampling_compilation_s": 0.0,
+    "sampling_wall_s": 6430.288710208995,
+    "sampler_total_s": 11031.58265375,
+    "model_and_sampler_total_s": 8028.862389417001,
+    "file_io_included_in_sampling_wall": true,
+    "laplace_jit_included_in_initialization": true
+  }
+}

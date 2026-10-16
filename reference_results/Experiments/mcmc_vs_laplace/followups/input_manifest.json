@@ -1,0 +1,152 @@
+[
+  {
+    "path": "finalized_meshes/UK/mesh.npz",
+    "bytes": 21367,
+    "sha256": "7d0d4be7294ee230bd04db9947e0e91ed61549fd9d4c9658f4e4bf487d514e69"
+  },
+  {
+    "path": "finalized_meshes/UK/stations.csv",
+    "bytes": 368658,
+    "sha256": "29c8ae79f75e96cdab5c14994cb7a042ffd7b707cec21592613d497aa8325078"
+  },
+  {
+    "path": "UK_MCMC/input_audit.json",
+    "bytes": 1114,
+    "sha256": "426ffe69b658647b85696cc129031036c25f53ba8ec5fd2c9a2ef64a12e5e9f9"
+  },
+  {
+    "path": "UK_MCMC/summary.json",
+    "bytes": 2897,
+    "sha256": "dfb0cc9a5fa32fe1b8b2c155df69d73c243023de4908d4ce313def49a9c4c559"
+  },
+  {
+    "path": "UK_MCMC/posterior/metadata.json",
+    "bytes": 88898,
+    "sha256": "a53aae48be1bc4a82521790afac207e3ef14e5abce4014739a577618600f5e35"
+  },
+  {
+    "path": "UK_MCMC/posterior/mesh_mu.npy",
+    "bytes": 267400128,
+    "sha256": "1970b3d69f71b339bbc238c4caef71115c12e536fa4b5603710f693edc775153"
+  },
+  {
+    "path": "UK_MCMC/posterior/mesh_logsigma.npy",
+    "bytes": 267400128,
+    "sha256": "68ee81eced74b7353e48bf1b887dfad719c81e4ba1ba0457eaf7392d022033c7"
+  },
+  {
+    "path": "UK_MCMC/posterior/xi_samples.npy",
+    "bytes": 200128,
+    "sha256": "8ff613c54c30692118eedab7bd7d08136ec8ab78d5e1eab4731574316856ca03"
+  },
+  {
+    "path": "UK_MCMC/posterior/hyper_samples.npy",
+    "bytes": 800128,
+    "sha256": "97ea5c9fa1c8839beeb9cd83e2ff4007b4550eb81783ab252cc380968e380211"
+  },
+  {
+    "path": "UK_SpatialGEV/input_audit.json",
+    "bytes": 1068,
+    "sha256": "184abc044e09ea94c6ff32e1dec6eec4def3694f2dd4ca08cd5059e94ee383f4"
+  },
+  {
+    "path": "UK_SpatialGEV/summary.json",
+    "bytes": 2248,
+    "sha256": "69b7f30ae05c47fba22ef185f103b5c44d310f19b82d905ec23c9f04d42b9d47"
+  },
+  {
+    "path": "UK_SpatialGEV/posterior/mesh_mu.npy",
+    "bytes": 267400128,
+    "sha256": "1289f0bfdd6772f5961c43f99293d3f12402125e68b4f38e0a218d5b6aca5f7f"
+  },
+  {
+    "path": "UK_SpatialGEV/posterior/mesh_logsigma.npy",
+    "bytes": 267400128,
+    "sha256": "0304b672acf82427cf7724b9568b8e55abe5ee8cd9cc37c7a63705116f851ccf"
+  },
+  {
+    "path": "UK_SpatialGEV/posterior/xi_samples.npy",
+    "bytes": 200128,
+    "sha256": "f48c284edf79eb9fd5823a6cc334db83a51efeb2c9ee91aa1bb3c260b27829e9"
+  },
+  {
+    "path": "UK_SpatialGEV/posterior/hyper_samples.npy",
+    "bytes": 800128,
+    "sha256": "597bf3a27ee621f412f9b61411aa748d5e939d7fb896f8c5ba57df314d1e18fe"
+  },
+  {
+    "path": "finalized_meshes/Canada/mesh.npz",
+    "bytes": 23114,
+    "sha256": "ba43959153ef1bfb89da93ba97a9ecd9150e207bab5e4eb66613798ea946e2ec"
+  },
+  {
+    "path": "finalized_meshes/Canada/stations.csv",
+    "bytes": 203970,
+    "sha256": "c23866760587883aba5bb717a2ab80ebd03d0981992bb012f24f4fce87e3cdea"
+  },
+  {
+    "path": "Canada_MCMC/input_audit.json",
+    "bytes": 1284,
+    "sha256": "c455f6470f3642b8c9058429cfcb8a487a5eba9542bb58b07c730b337286da60"
+  },
+  {
+    "path": "Canada_MCMC/summary.json",
+    "bytes": 2898,
+    "sha256": "67b319803cdb4c32586221d9e8699dfa7cb92d9c793384c8744c700dd342048e"
+  },
+  {
+    "path": "Canada_MCMC/posterior/metadata.json",
+    "bytes": 116356,
+    "sha256": "3c98981e1cf81736a709d6b4876e99aa73a840f6767afa3b2d73cf0c0c7c48af"
+  },
+  {
+    "path": "Canada_MCMC/posterior/mesh_mu.npy",
+    "bytes": 386400128,
+    "sha256": "4e37f12aafce462aac423073d47847ffc6007beb24b2c184f733627e2fd01a0b"
+  },
+  {
+    "path": "Canada_MCMC/posterior/mesh_logsigma.npy",
+    "bytes": 386400128,
+    "sha256": "67b99b71518bf1266626505e8125cdedc12d63f3a775ce63fac533a1363fd59e"
+  },
+  {
+    "path": "Canada_MCMC/posterior/xi_samples.npy",
+    "bytes": 200128,
+    "sha256": "89c2cb31558093c0ee6c49f0af02a7a6818b9a0936c76d78908f4a57b4c4f499"
+  },
+  {
+    "path": "Canada_MCMC/posterior/hyper_samples.npy",
+    "bytes": 800128,
+    "sha256": "bfc2e7e9fa1d8e11d839e3f675456393dcf82172da1c5ddf54378a69aab6b064"
+  },
+  {
+    "path": "Canada_SpatialGEV/input_audit.json",
+    "bytes": 1238,
+    "sha256": "17b0e62838868a4c0e72a18048c7b4bc18859093e48812ba7aed9f7ecff9e201"
+  },
+  {
+    "path": "Canada_SpatialGEV/summary.json",
+    "bytes": 2254,
+    "sha256": "7be39a66b30f637993a300676da2a26266dd132344c372bd1c5ce79affc371c5"
+  },
+  {
+    "path": "Canada_SpatialGEV/posterior/mesh_mu.npy",
+    "bytes": 386400128,
+    "sha256": "cd14385b4a1afe8b14e138cc0c8acc6ad7266181b061237bde560f3cde4c9346"
+  },
+  {
+    "path": "Canada_SpatialGEV/posterior/mesh_logsigma.npy",
+    "bytes": 386400128,
+    "sha256": "135341d29a3fea05ea6f0288c2be69394226615be629ae7013911753ca5f06e4"
+  },
+  {
+    "path": "Canada_SpatialGEV/posterior/xi_samples.npy",
+    "bytes": 200128,
+    "sha256": "d17de084b97422fbc8604618e1bd2b68b9f74271fc924dda99e6dd3c68bf9fcd"
+  },
+  {
+    "path": "Canada_SpatialGEV/posterior/hyper_samples.npy",
+    "bytes": 800128,
+    "sha256": "ccc1be7ce35313d3c2bc3564cc972d24f1420119995e4c3ffd4045c701c58afc"
+  }
+]

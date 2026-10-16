@@ -1,0 +1,50 @@
+{
+  "source_data": "spde_lrgev/analyses/canada_snowfall/inputs/data.npz",
+  "source_data_sha256": "1901ffcf4c152f92feb411ba990cac3952485dd34b09238ef0cfa7a523215338",
+  "source_csv": "eccc_annual_max_monthly_snowfall_1996_2025_clean_coord_fixed_nonzero.csv",
+  "source_csv_sha256": "c699a4e410efb4d223b2a9d80f526b2c188cb6b8e63b6ad5cc6102aef1fb4600",
+  "excluded_station_ids": [
+    "8101002_01",
+    "8204195_01"
+  ],
+  "excluded_stations": [
+    {
+      "fixed_station_id": "8101002_01",
+      "station_name": "MIRAMICHI SNOW",
+      "latitude": 40.0,
+      "longitude": -50.0,
+      "province": "NB",
+      "easting_km": 9671.440629092258,
+      "northing_km": 1593.7622217837386,
+      "n_observations": 1
+    },
+    {
+      "fixed_station_id": "8204195_01",
+      "station_name": "UPPER STEWIACKE SNOW",
+      "latitude": 40.0,
+      "longitude": -50.0,
+      "province": "NS",
+      "easting_km": 9671.440629092258,
+      "northing_km": 1593.7622217837386,
+      "n_observations": 1
+    }
+  ],
+  "exclusion_reason": "User removed the plotted offshore location",
+  "removed_maxima": 2,
+  "remaining_observations_and_coordinates_unchanged": true,
+  "station_indices_remapped": true,
+  "coordinate_crs": "EPSG:3347",
+  "coordinate_units": "km",
+  "response_units": "cm",
+  "stations": 2498,
+  "observed_maxima": 25563,
+  "zero_maxima_retained": 0,
+  "negative_maxima_retained": 0,
+  "all_zero_stations_retained": 0,
+  "constant_stations_with_multiple_blocks": 1,
+  "min_blocks_per_station": 1,
+  "max_blocks_per_station": 30,
+  "response_min": 0.1,
+  "response_max": 720.0,
+  "automatic_quality_filtering": false
+}

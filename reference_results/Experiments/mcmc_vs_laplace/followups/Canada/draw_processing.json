@@ -1,0 +1,19 @@
+{
+  "elapsed_s": 30.051178167108446,
+  "stations": 2498,
+  "mcmc_shape": [
+    5,
+    5000
+  ],
+  "laplace_shape": [
+    1,
+    25000
+  ],
+  "regions": {
+    "South": 833,
+    "Central": 833,
+    "North": 832,
+    "North10": 250
+  },
+  "minimum_laplace_bin_count": 2267
+}

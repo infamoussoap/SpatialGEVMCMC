@@ -1,0 +1,16 @@
+{
+  "pass": false,
+  "parameters_screened": 7913,
+  "failed_parameters": 2,
+  "rhat_threshold_strict": 1.01,
+  "minimum_bulk_and_tail_ess": 400,
+  "max_rhat": 1.013509635859531,
+  "min_bulk_ess": 558.7884194467345,
+  "min_tail_ess": 985.5746588283782,
+  "all_sampler_coordinates_included": true,
+  "probe_points": [],
+  "return_periods_at_probes": [],
+  "physical_fields_screened_everywhere": false,
+  "interpretation": "Diagnostic screen; does not establish convergence",
+  "timing_scope": "pooled-chain ESS / common batched sampling wall time"
+}

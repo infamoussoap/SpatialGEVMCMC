@@ -1,0 +1,99 @@
+{
+  "verified_utc": "2026-10-16T03:40:57.639494+00:00",
+  "passed": true,
+  "completed": true,
+  "samples_per_chain": 9000,
+  "total_retained_draws": 45000,
+  "chains": 5,
+  "burnin_iterations": 5000,
+  "array_shapes": {
+    "theta": [
+      5,
+      9000,
+      7907
+    ],
+    "log_posterior": [
+      5,
+      9000
+    ],
+    "accepted": [
+      5,
+      9000,
+      2
+    ],
+    "accept_probability": [
+      5,
+      9000,
+      2
+    ],
+    "log_acceptance_ratio": [
+      5,
+      9000,
+      2
+    ],
+    "invalid_proposal": [
+      5,
+      9000,
+      2
+    ],
+    "hyper_samples": [
+      5,
+      9000,
+      4
+    ],
+    "xi_samples": [
+      5,
+      9000
+    ],
+    "mesh_mu": [
+      5,
+      9000,
+      3951
+    ],
+    "mesh_logsigma": [
+      5,
+      9000,
+      3951
+    ]
+  },
+  "standard_checkpoint_loadable": true,
+  "final_state_matches_last_draw": true,
+  "all_saved_arrays_match_original_segments": true,
+  "all_retained_fields_finite": true,
+  "all_sampler_and_field_screens_pass": true,
+  "reference_updates": [
+    1000,
+    2000,
+    3000,
+    4000
+  ],
+  "angle_freeze_iteration": 4500,
+  "fixed_settling_iterations": 500,
+  "frozen_angles_degrees": [
+    [
+      90.00000000000001,
+      81.28986207249713
+    ],
+    [
+      90.00000000000001,
+      81.28986207249713
+    ],
+    [
+      90.00000000000001,
+      81.28986207249713
+    ],
+    [
+      90.00000000000001,
+      81.28986207249713
+    ],
+    [
+      90.00000000000001,
+      81.28986207249713
+    ]
+  ],
+  "maximum_rhat": 1.0092624573659876,
+  "minimum_bulk_ess": 739.4290081924578,
+  "minimum_tail_ess": 1260.2559004309878,
+  "return_code": 0,
+  "free_disk_gib": 134.6588134765625
+}

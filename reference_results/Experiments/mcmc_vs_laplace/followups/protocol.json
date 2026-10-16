@@ -1,0 +1,23 @@
+{
+  "seed": 4317,
+  "posterior_refitting": false,
+  "mcmc": "LR-SOL ASIS, five chains x 5000 retained draws",
+  "laplace": "Saved JAXSpatialGEV, 25000 independent joint draws",
+  "geometry": "MCMC eta quartiles; same boundaries for both methods",
+  "sd_ratio": "Analytic Laplace location SD / empirical MCMC location SD, matching original report; empirical sensitivity saved",
+  "intervals": "Empirical .025 and .975 quantiles for both methods",
+  "mcse": "Maximum of five-chain mean SE and within-chain nonoverlapping batch-250 SE; batch100/500 sensitivity saved. Endpoint-conditional MCMC MCSE. Laplace order-statistic endpoint uncertainty separately saved. 2.776*MCSE bands use t(4) conservatively, not exact confidence guarantees.",
+  "flags": {
+    "content": 0.9,
+    "upper_probability": 0.05,
+    "upper_endpoint_relative_error": -0.15
+  },
+  "spatial_bootstrap": "1000 occupied-tile resamples; 600km Canada (47 tiles), 200km UK (19 tiles; 600km gives only 3). Descriptive intervals, no iid p values",
+  "classifier": "L2 logistic C=1, unweighted classes, train-fold standardization; fixed log transforms; no tuning",
+  "cv": "5-fold seeded shuffled GroupKFold on 600km tiles; primary excludes training stations within 100km of held-out stations; sensitivities remove buffer or shift grid by 300km",
+  "predictors": "log1p(record count), log(Laplace eta SD), log1p(proximity count), log1p(nearest km)",
+  "distance": "Euclidean km in the finalized projection; spatial proxy uses analytic Laplace mean rho_mu",
+  "regions": "Stable latitude sort into equal-count thirds; northernmost ceil(10%); station weighted and overlapping",
+  "pairs": "3000 unique pairs per country, equal allocation across d/rho_mu bins 0,.25,.5,1,2,4,8,infinity; uniform within bin",
+  "correlation_bands": "5th-95th percentiles across sampled pairs; descriptive heterogeneity, not confidence bands"
+}

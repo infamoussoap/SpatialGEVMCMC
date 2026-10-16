@@ -1,0 +1,52 @@
+{
+  "verified_utc": "2026-10-16T10:30:11.546858+00:00",
+  "passed": true,
+  "stations_tested_each_fit": 2498,
+  "mcmc_draws_per_station": 45000,
+  "spatialgev_draws_per_station": 25000,
+  "all_mcmc_scores_valid": true,
+  "spatialgev_valid_scores": 2498,
+  "ranking_and_saved_bin_ratios_verified": true,
+  "all_draws_counted_in_every_station_bin": true,
+  "all_top5_draws_counted_in_hexagons": true,
+  "normalized_hexagon_percentages_sum_to_100": true,
+  "cached_top5_draw_shapes_verified": true,
+  "plot_layout_visually_checked": true,
+  "top5": [
+    {
+      "rank": 1,
+      "station_name": "STEFANSSON ISLAND",
+      "n_observations": 3,
+      "funnel_mcmc": 3.9670985420801967,
+      "funnel_spatialgev": 1.003087987454272
+    },
+    {
+      "rank": 2,
+      "station_name": "EUREKA A",
+      "n_observations": 3,
+      "funnel_mcmc": 3.1993540601242993,
+      "funnel_spatialgev": 0.9869392309572982
+    },
+    {
+      "rank": 3,
+      "station_name": "MARGARET LAKE",
+      "n_observations": 2,
+      "funnel_mcmc": 2.617113044387805,
+      "funnel_spatialgev": 0.9693956829346104
+    },
+    {
+      "rank": 4,
+      "station_name": "BACK RIVER (AUT)",
+      "n_observations": 2,
+      "funnel_mcmc": 2.542380730618927,
+      "funnel_spatialgev": 1.0066406336699203
+    },
+    {
+      "rank": 5,
+      "station_name": "CLUT LAKE (AUT)",
+      "n_observations": 3,
+      "funnel_mcmc": 2.5162933981057085,
+      "funnel_spatialgev": 0.96655650888676
+    }
+  ]
+}

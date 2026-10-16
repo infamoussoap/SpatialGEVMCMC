@@ -1,0 +1,1055 @@
+[
+  {
+    "evaluation": 1,
+    "theta": [
+      5.703782474656201,
+      2.70805020110221,
+      5.703782474656201,
+      -0.6931471805599453,
+      0.0
+    ],
+    "negative_logposterior": 254442.15465002673,
+    "gradient": [
+      645.4527039861575,
+      -644.8968663303285,
+      208.61350429551464,
+      -196.5612482402213,
+      -5508.607796821106
+    ],
+    "conditional": {
+      "iterations": 10,
+      "newton_decrement": 1.927484043178517e-08,
+      "gradient_inf": 6.200268698464129e-08,
+      "minimum_support": 1.0,
+      "temporary_damping_steps": 4,
+      "factor_relative_error": 3.284702967927097e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 2,
+    "theta": [
+      5.587468621167968,
+      2.7371036232825343,
+      5.666189262288443,
+      -0.6842918468971989,
+      0.022335279433409717
+    ],
+    "negative_logposterior": 254240.5362105245,
+    "gradient": [
+      488.2693085513886,
+      -482.59383987072727,
+      182.9854460343962,
+      -169.6257693244786,
+      -4401.475930902621
+    ],
+    "conditional": {
+      "iterations": 3,
+      "newton_decrement": 1.2374220333761499e-09,
+      "gradient_inf": 1.1917776987502293e-08,
+      "minimum_support": 0.9740369201908329,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 5.765719192731658e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 3,
+    "theta": [
+      6.224128925041056,
+      2.5135379703425405,
+      4.635273119413938,
+      -0.47569305312169197,
+      0.1591066646261299
+    ],
+    "negative_logposterior": 254887.53457365904,
+    "gradient": [
+      1351.693805454127,
+      -1361.2339799828044,
+      -203.04137846594176,
+      319.13595992454304,
+      374.61340146400676
+    ],
+    "conditional": {
+      "iterations": 5,
+      "newton_decrement": 3.4194723647036643e-11,
+      "gradient_inf": 3.2157476681504704e-10,
+      "minimum_support": 0.8354364361468445,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 1.7710385399939278e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 4,
+    "theta": [
+      5.69455023918584,
+      2.699501511600056,
+      5.492796688653522,
+      -0.6492070517275124,
+      0.04533922853450137
+    ],
+    "negative_logposterior": 254204.8485658432,
+    "gradient": [
+      645.4937059409792,
+      -645.1689784495463,
+      94.4012751769626,
+      -74.71535447935491,
+      -3367.435114349277
+    ],
+    "conditional": {
+      "iterations": 5,
+      "newton_decrement": 4.095311909532985e-10,
+      "gradient_inf": 3.7041303357909783e-09,
+      "minimum_support": 0.9485777026265975,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 5.258621224483922e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 5,
+    "theta": [
+      5.59981525013389,
+      2.7022425222209807,
+      5.309247244244063,
+      -0.6249385406716581,
+      0.04237829725912009
+    ],
+    "negative_logposterior": 254144.73740101213,
+    "gradient": [
+      549.2057201239763,
+      -546.4839888223082,
+      25.61317866869024,
+      2.439709221749581,
+      -3384.4423429179924
+    ],
+    "conditional": {
+      "iterations": 3,
+      "newton_decrement": 8.754550248175475e-10,
+      "gradient_inf": 2.7596041007882377e-09,
+      "minimum_support": 0.9524512727520111,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.184435755307977e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 6,
+    "theta": [
+      5.491375787643672,
+      2.6841099066475533,
+      5.325984835429639,
+      -0.6886021429253619,
+      0.06366734251204806
+    ],
+    "negative_logposterior": 254037.40093088895,
+    "gradient": [
+      450.73631700760734,
+      -445.34955007968176,
+      52.017093757097314,
+      -27.990427131576325,
+      -2600.025100173876
+    ],
+    "conditional": {
+      "iterations": 3,
+      "newton_decrement": 9.72214258465336e-10,
+      "gradient_inf": 1.0048893273051362e-08,
+      "minimum_support": 0.9287079518674335,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.2199378274548813e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 7,
+    "theta": [
+      5.135481517619481,
+      2.573625423456473,
+      5.029841973746331,
+      -0.8940209215702656,
+      0.10057263252673328
+    ],
+    "negative_logposterior": 253873.88957031615,
+    "gradient": [
+      230.63564418379934,
+      -216.91979344050378,
+      31.161137250644174,
+      -8.077111649838798,
+      -1296.8317528363136
+    ],
+    "conditional": {
+      "iterations": 3,
+      "newton_decrement": 1.140335542033953e-07,
+      "gradient_inf": 4.2169723424301253e-07,
+      "minimum_support": 0.8894758024042672,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.154899016754728e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 8,
+    "theta": [
+      4.5516603952645776,
+      2.2693699131030565,
+      4.485502142475738,
+      -1.30092122345515,
+      0.13993451196748902
+    ],
+    "negative_logposterior": 253795.7642563574,
+    "gradient": [
+      75.95484905300151,
+      -65.70187410381789,
+      13.750148557276702,
+      -34.058186757338376,
+      -92.58141677327333
+    ],
+    "conditional": {
+      "iterations": 3,
+      "newton_decrement": 5.3530089600456073e-08,
+      "gradient_inf": 2.2978797176165244e-07,
+      "minimum_support": 0.8493017824726032,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1503512297377764e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 9,
+    "theta": [
+      4.275715171530021,
+      2.107341430221129,
+      4.524212271622116,
+      -1.1941855536500587,
+      0.14565575274855136
+    ],
+    "negative_logposterior": 253788.57101231097,
+    "gradient": [
+      44.74490204764237,
+      -72.02097177503958,
+      -4.243074323504288,
+      9.838529692846237,
+      71.51005011956502
+    ],
+    "conditional": {
+      "iterations": 3,
+      "newton_decrement": 2.1237945963433618e-11,
+      "gradient_inf": 2.5222934851854006e-11,
+      "minimum_support": 0.843939722970626,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 4.338933391673255e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 10,
+    "theta": [
+      4.299542794894532,
+      2.2227397577377377,
+      4.5013865179337245,
+      -1.1839069699547013,
+      0.14561712865069068
+    ],
+    "negative_logposterior": 253786.419361292,
+    "gradient": [
+      4.9208643974527035,
+      17.568089660170017,
+      -9.381240861829951,
+      17.640341950079915,
+      87.86829087517424
+    ],
+    "conditional": {
+      "iterations": 3,
+      "newton_decrement": 4.0879686686289353e-10,
+      "gradient_inf": 1.7233605653643735e-09,
+      "minimum_support": 0.8444895857862701,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 4.3511824559797666e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 11,
+    "theta": [
+      4.202176867340025,
+      2.153871447484858,
+      4.448822426353938,
+      -1.2477038770988722,
+      0.1445994697223915
+    ],
+    "negative_logposterior": 253785.16324254315,
+    "gradient": [
+      3.699027639818496,
+      -2.4039007048638723,
+      -4.178562374990747,
+      -1.2683985179251067,
+      58.052888680740494
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 1.2543617752958535e-06,
+      "gradient_inf": 2.746709511391998e-06,
+      "minimum_support": 0.8451583557992611,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1698500092191545e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 12,
+    "theta": [
+      4.185056628132085,
+      2.143607874085973,
+      4.492076371357452,
+      -1.2188011147675426,
+      0.14296612545368295
+    ],
+    "negative_logposterior": 253784.97582552524,
+    "gradient": [
+      2.712370025134362,
+      -5.522930276651664,
+      -2.2355201862459353,
+      2.6870044562372186,
+      12.015866514058644
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 2.6904356275440528e-08,
+      "gradient_inf": 4.6618566118539206e-08,
+      "minimum_support": 0.8467142252602187,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1697131091770542e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 13,
+    "theta": [
+      4.184236670759978,
+      2.148944617961461,
+      4.500420937294129,
+      -1.217986628771056,
+      0.1424271751543497
+    ],
+    "negative_logposterior": 253784.9453930707,
+    "gradient": [
+      0.650759218495466,
+      -0.615916787777337,
+      -0.5333390663834052,
+      0.7745580620123746,
+      -2.6221048786555627
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 6.413382136155057e-10,
+      "gradient_inf": 2.1851036535736057e-09,
+      "minimum_support": 0.8472171501601427,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.252536148321267e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 14,
+    "theta": [
+      4.180798843523788,
+      2.1481702764794175,
+      4.501423757822524,
+      -1.2188958624255908,
+      0.14246178264190365
+    ],
+    "negative_logposterior": 253784.94379832488,
+    "gradient": [
+      -0.0022376016695488943,
+      -0.0790477312737039,
+      -0.07200466551989848,
+      0.039087027735490665,
+      -1.7907678335895696
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 1.189058750922523e-12,
+      "gradient_inf": 8.512301974406e-12,
+      "minimum_support": 0.8471668900507303,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1678400212296818e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 15,
+    "theta": [
+      4.181043567996991,
+      2.1483896744735587,
+      4.501925027131598,
+      -1.218715661990647,
+      0.14251484689642893
+    ],
+    "negative_logposterior": 253784.94371517954,
+    "gradient": [
+      -0.01927934578696977,
+      0.03834140350807047,
+      -0.017818522968013895,
+      0.006061818470811886,
+      -0.38824927626342287
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 1.271774860974201e-07,
+      "gradient_inf": 4.7254141222197177e-07,
+      "minimum_support": 0.8471126808761478,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.167748060293335e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 16,
+    "theta": [
+      4.1810750936094,
+      2.1483592666232525,
+      4.50210613688795,
+      -1.218640366448224,
+      0.14253019614797463
+    ],
+    "negative_logposterior": 253784.94370953031,
+    "gradient": [
+      -0.0031828836845306796,
+      0.005453328428643545,
+      -0.0018341083555242221,
+      0.0011038415779012212,
+      0.005669095324293494
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 1.509802249310067e-08,
+      "gradient_inf": 3.8708925842456665e-08,
+      "minimum_support": 0.8470967130696934,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1677211309358e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 17,
+    "theta": [
+      4.181083090933893,
+      2.1483563289172376,
+      4.502121696076756,
+      -1.2186345823858598,
+      0.14253015258347895
+    ],
+    "negative_logposterior": 253784.94370947097,
+    "gradient": [
+      -0.00026454732153524674,
+      0.00043510073635388835,
+      -0.00019906873296804406,
+      0.0002806305491276362,
+      0.002378188539438497
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 1.7920702556822252e-10,
+      "gradient_inf": 4.358553518102326e-10,
+      "minimum_support": 0.8470966928917061,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 4.3354389603356287e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 18,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94370947033,
+    "gradient": [
+      -3.8223476508392196e-06,
+      -1.1988610140178935e-06,
+      -6.496076480289048e-06,
+      2.2790149273532734e-05,
+      8.379733984043014e-05
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 1.5510001862001964e-12,
+      "gradient_inf": 2.909006369122835e-12,
+      "minimum_support": 0.8470967640692232,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.251578987202671e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 19,
+    "theta": [
+      4.182083835302356,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94383873788,
+    "gradient": [
+      0.2559421339450978,
+      -0.3323051646523254,
+      -0.012502817830636559,
+      0.01577243273197837,
+      -0.06346387602752657
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 8.55488776678378e-07,
+      "gradient_inf": 2.7986541972779833e-06,
+      "minimum_support": 0.8470966658532318,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.2515913203786093e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 20,
+    "theta": [
+      4.180083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.943837139,
+    "gradient": [
+      -0.2552108101083377,
+      0.33144795579096353,
+      0.012466835305644963,
+      -0.015694764259933436,
+      0.06350039379378813
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 4.942819239805126e-13,
+      "gradient_inf": 1.4845902285287593e-12,
+      "minimum_support": 0.8470968616497252,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 4.335422244268575e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 21,
+    "theta": [
+      4.181083835302355,
+      2.149356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.9441360413,
+    "gradient": [
+      -0.33174016575981113,
+      0.8508074526663449,
+      0.019997036149334235,
+      -0.029167946726715854,
+      0.1325199296562971
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 7.938326643390849e-07,
+      "gradient_inf": 2.5668427181546605e-06,
+      "minimum_support": 0.8470993619839206,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1677047806744065e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 22,
+    "theta": [
+      4.181083835302355,
+      2.147356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.9441352855,
+    "gradient": [
+      0.33200648138648603,
+      -0.8517923013041582,
+      -0.0200364961140167,
+      0.02925329106665231,
+      -0.13247481476670941
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 7.823957486856265e-12,
+      "gradient_inf": 2.617550620698239e-11,
+      "minimum_support": 0.8470941731180037,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1677338972308012e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 23,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.503122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94381386085,
+    "gradient": [
+      -0.0124923029681554,
+      0.020024027018962443,
+      0.20883716722153167,
+      -0.2522724108373495,
+      -0.11859429021998835
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 5.260550088662313e-13,
+      "gradient_inf": 1.7581491817963979e-12,
+      "minimum_support": 0.8470901536227626,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1674983383730206e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 24,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.50112245846324,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.9438173975,
+    "gradient": [
+      0.012479194536808791,
+      -0.020013348860970837,
+      -0.20855236524243992,
+      0.25208697091113663,
+      0.11862379795962852
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 1.8975507770607142e-06,
+      "gradient_inf": 1.141888471423158e-05,
+      "minimum_support": 0.8471033657139043,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.2519098702187026e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 25,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2176347336110083,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94396039195,
+    "gradient": [
+      0.01573038143425265,
+      -0.02921087068432371,
+      -0.2522404976098187,
+      0.5002319471707324,
+      0.10793132781716963
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 6.290583446352753e-07,
+      "gradient_inf": 1.1881997499241237e-06,
+      "minimum_support": 0.8471049863491467,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1680043779279723e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 26,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.219634733611008,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94395959593,
+    "gradient": [
+      -0.015737106759559083,
+      0.02921102172592782,
+      0.25211983415761097,
+      -0.5002909360296144,
+      -0.10789706294980306
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 2.7491496422679943e-13,
+      "gradient_inf": 1.5774048733874224e-12,
+      "minimum_support": 0.8470885374433423,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.25115069854148e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 27,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14353007423960915
+    ],
+    "negative_logposterior": 253784.95715689746,
+    "gradient": [
+      -0.06346375401335536,
+      0.13243936571893755,
+      -0.11824904858076479,
+      0.10758722449497782,
+      26.879157234350885
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 3.2820088430889648e-12,
+      "gradient_inf": 2.9257485323341825e-11,
+      "minimum_support": 0.8461000076444287,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1671229303120454e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 28,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14153007423960914
+    ],
+    "negative_logposterior": 253784.95718800902,
+    "gradient": [
+      0.06349967883090812,
+      -0.13255639567125854,
+      0.11899048503255472,
+      -0.10824644986485055,
+      -26.972827004446685
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 3.906555245742447e-11,
+      "gradient_inf": 3.06910941105798e-10,
+      "minimum_support": 0.848094705305876,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 4.336624780744671e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 29,
+    "theta": [
+      4.181583835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94374143067,
+    "gradient": [
+      0.1278757870084064,
+      -0.1660446594599989,
+      -0.006251761348380569,
+      0.007893663123923034,
+      -0.03167335331536947
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 2.5336275204335888e-12,
+      "gradient_inf": 1.9811707829830993e-11,
+      "minimum_support": 0.8470967150520806,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.2515851501682883e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 30,
+    "theta": [
+      4.180583835302356,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94374276337,
+    "gradient": [
+      -0.1276968385712962,
+      0.16582523124350246,
+      0.006232981028119866,
+      -0.007840190001843439,
+      0.03180757762686426
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 8.545487350432979e-07,
+      "gradient_inf": 2.793692758018551e-06,
+      "minimum_support": 0.8470968129039554,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 4.3354304419682786e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 31,
+    "theta": [
+      4.181083835302355,
+      2.1488560956726253,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94381613296,
+    "gradient": [
+      -0.16590649305913985,
+      0.42552638769313944,
+      0.009998654938272011,
+      -0.01457758589651803,
+      0.06631730508897249
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 1.9829563412486244e-07,
+      "gradient_inf": 6.412075097550485e-07,
+      "minimum_support": 0.8470980621698658,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.167712049206917e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 32,
+    "theta": [
+      4.181083835302355,
+      2.147856095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94381590406,
+    "gradient": [
+      0.16596733791112683,
+      -0.42577439720946586,
+      -0.010018264021823597,
+      0.01463310717940658,
+      -0.06618033087323738
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 4.921144120240867e-13,
+      "gradient_inf": 1.6402434965812063e-12,
+      "minimum_support": 0.8470954677094822,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 4.3354532149441003e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 33,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.50262245846324,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94373708815,
+    "gradient": [
+      -0.006244860745198366,
+      0.010004575320863296,
+      0.10437716852413814,
+      -0.1260952539896607,
+      -0.059236825206738786
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 9.612439458453654e-07,
+      "gradient_inf": 4.291206231243905e-06,
+      "minimum_support": 0.8470934596482368,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.2514133216568075e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 34,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.501622458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94373645994,
+    "gradient": [
+      0.006238131639179301,
+      -0.010008505735299877,
+      -0.10431661123629965,
+      0.12608388783303326,
+      0.059373490483778824
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 4.744103535919188e-07,
+      "gradient_inf": 2.8557365396864043e-06,
+      "minimum_support": 0.847100066185781,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.25174450337432e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 35,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2181347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94377220853,
+    "gradient": [
+      0.007863148909393658,
+      -0.014606309305804643,
+      -0.12611004696168493,
+      0.25014078823039654,
+      0.05402458089682227
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 1.5722272434925957e-07,
+      "gradient_inf": 2.969783530204495e-07,
+      "minimum_support": 0.8471008757557704,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.2517928656119756e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 36,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.219134733611008,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.9437741346,
+    "gradient": [
+      -0.007869602963921807,
+      0.014602761954733978,
+      0.1260705058854228,
+      -0.2501244439832817,
+      -0.05390070331847596
+    ],
+    "conditional": {
+      "iterations": 1,
+      "newton_decrement": 1.0438169359018582e-06,
+      "gradient_inf": 5.624020708694388e-06,
+      "minimum_support": 0.8470926506850314,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.2513649311436915e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 37,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14303007423960915
+    ],
+    "negative_logposterior": 253784.94707330057,
+    "gradient": [
+      -0.03173924075809964,
+      0.06623342022101042,
+      -0.059221707690198855,
+      0.05389264790630932,
+      13.451330428062676
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 2.1037586208078936e-13,
+      "gradient_inf": 1.84474657771716e-12,
+      "minimum_support": 0.8465982376352504,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.1674215426284728e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 38,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14203007423960914
+    ],
+    "negative_logposterior": 253784.94707712662,
+    "gradient": [
+      0.031742488428903926,
+      -0.0662644759787554,
+      0.059397321518986246,
+      -0.05402326742796504,
+      -13.474622129077318
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 2.441510070898223e-12,
+      "gradient_inf": 1.921307557495311e-11,
+      "minimum_support": 0.8475955867065124,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 3.252024412119076e-16,
+      "final_regularization": 0.0
+    }
+  },
+  {
+    "evaluation": 39,
+    "theta": [
+      4.181083835302355,
+      2.148356095672625,
+      4.502122458463241,
+      -1.2186347336110082,
+      0.14253007423960914
+    ],
+    "negative_logposterior": 253784.94370947033,
+    "gradient": [
+      -3.822352823590336e-06,
+      -1.198852260131389e-06,
+      -6.496079208773153e-06,
+      2.2790153707319405e-05,
+      8.379735638186503e-05
+    ],
+    "conditional": {
+      "iterations": 2,
+      "newton_decrement": 1.5922503766786365e-13,
+      "gradient_inf": 1.213251721310371e-12,
+      "minimum_support": 0.8470967640692233,
+      "temporary_damping_steps": 0,
+      "factor_relative_error": 2.167719324801781e-16,
+      "final_regularization": 0.0
+    }
+  }
+]

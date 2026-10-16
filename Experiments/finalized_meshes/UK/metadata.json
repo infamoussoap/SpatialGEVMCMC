@@ -1,0 +1,104 @@
+{
+  "complete": true,
+  "sampling_run": false,
+  "units": "km",
+  "projected_crs": "EPSG:27700",
+  "mesh_type": "single_fixed_P1_FEM_mesh",
+  "design": {
+    "coastal_margin_km": 100,
+    "protected_edge_km": 26,
+    "offshore_edge_cap_km": 100,
+    "size_growth_km_per_km": 0.75,
+    "size_distance": "Minimum distance to land",
+    "minimum_angle_target_deg": 28,
+    "minimum_angle_acceptance_deg": 20,
+    "protected_region": "Original triangles touching land or containing a station"
+  },
+  "validation": {
+    "vertices": 1337,
+    "triangles": 2541,
+    "stations": 4941,
+    "stations_inside": 4941,
+    "coefficients_per_field": 1337,
+    "total_field_coefficients": 2674,
+    "total_model_parameters_fixed_intercepts": 2679,
+    "preserved_triangles": 1192,
+    "preserved_vertices": 722,
+    "preserved_triangles_exact": true,
+    "station_interpolation_weight_error": 0.0,
+    "linear_coordinate_interpolation_error_km": 2.2737367544323206e-13,
+    "maximum_protected_edge_km": 24.700000000454164,
+    "maximum_offshore_edge_km": 84.94840793258918,
+    "minimum_protected_angle_deg": 29.999999999438444,
+    "minimum_offshore_angle_deg": 23.485553030865876,
+    "minimum_coastal_margin_km": 100.31271957691065,
+    "minimum_station_boundary_margin_km": 100.13817712916985,
+    "domain_area_km2": 728876.9539002941,
+    "domain_symmetric_difference_relative_area": 1.4037781466671385e-18,
+    "connected_components": 1,
+    "holes": 0,
+    "stiffness_constant_null_error": 1.3322676295501878e-15,
+    "fem_sparse_solve_checks": [
+      {
+        "range_km": 65,
+        "relative_residual": 3.6695975110446487e-16
+      },
+      {
+        "range_km": 90,
+        "relative_residual": 3.8837115049968365e-16
+      },
+      {
+        "range_km": 99,
+        "relative_residual": 3.92188582051208e-16
+      }
+    ]
+  },
+  "sources_sha256": {
+    "spde_lrgev/analyses/fixed_meshes_uk_100km_border_20261014/uk/mesh.npz": "392268ffac800dd2d8d88134793b20db04b6f0b7fb90603dad5d5ea4687a6cf5",
+    "spde_lrgev/analyses/fixed_meshes_uk_100km_border_20261014/uk/design_geometry.geojson": "84f02f35093519337e209fa6b112cc80fbb11a2e272274875788164f44f591db",
+    "spde_lrgev/analyses/fixed_meshes_uk_100km_border_20261014/uk/stations.csv": "29c8ae79f75e96cdab5c14994cb7a042ffd7b707cec21592613d497aa8325078",
+    "spde_lrgev/analyses/fixed_meshes_uk_100km_graded_20261014/build_fixed_mesh.py": "5fe07d35176ce08d5240be3eea3cb8678e12faf5d2223998e548bae3418c08a6",
+    "spde_lrgev/analyses/fixed_meshes_uk_100km_graded_20261014/mesh_design.py": "d3402c4f883c73bc7dac891b5513cb3cbb98383c1f07259cf5b91257ca6fff2e"
+  },
+  "previous_coefficients_per_field": 1872,
+  "coefficient_reduction_percent": 28.579059829059826,
+  "candidates": [
+    {
+      "offshore_edge_cap_km": 60,
+      "coefficients_per_field": 1351,
+      "minimum_offshore_angle_deg": 22.406420385319358,
+      "maximum_offshore_edge_km": 59.90674288112363
+    },
+    {
+      "offshore_edge_cap_km": 80,
+      "coefficients_per_field": 1346,
+      "minimum_offshore_angle_deg": 21.370448650594284,
+      "maximum_offshore_edge_km": 63.71023309348744
+    },
+    {
+      "offshore_edge_cap_km": 100,
+      "coefficients_per_field": 1337,
+      "minimum_offshore_angle_deg": 23.485553030865876,
+      "maximum_offshore_edge_km": 84.94840793258918
+    }
+  ],
+  "refinement_history": [
+    {
+      "iteration": 0,
+      "vertices": 1145,
+      "violations": 213
+    },
+    {
+      "iteration": 1,
+      "vertices": 1334,
+      "violations": 3
+    },
+    {
+      "iteration": 2,
+      "vertices": 1337,
+      "violations": 0
+    }
+  ],
+  "triangle_options": "pq28YYC",
+  "build_and_validation_s": 4.005071416962892
+}

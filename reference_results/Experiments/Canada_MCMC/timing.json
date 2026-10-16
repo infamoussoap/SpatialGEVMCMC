@@ -1,0 +1,13 @@
+{
+  "initialization_s": 24.322453625733033,
+  "input_and_model_setup_s": 1.1032264588866383,
+  "sampler_initialization_s": 23.219227166846395,
+  "laplace_reference_s": 22.990303167141974,
+  "burnin_s": 475.8887594998814,
+  "sampling_s": 716.6629528331105,
+  "mcmc_compilation_s": 2.1293378330301493,
+  "sampling_compilation_s": 0.0,
+  "reference_adaptation_s": 44.617362833814695,
+  "other_run_overhead_s": 6.888697708025575,
+  "analysis_s": 100.93830612488091
+}

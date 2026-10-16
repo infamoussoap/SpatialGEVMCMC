@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "chains": 5,
+  "vectorized": true,
+  "burnin_iterations": 5000,
+  "samples_per_chain": 9000,
+  "integration_steps": 8,
+  "maximum_rotation_degrees": 90,
+  "reference_updates": [
+    1000,
+    2000,
+    3000,
+    4000
+  ],
+  "angle_freeze_iteration": 4500,
+  "fixed_settling_iterations": 500,
+  "angle_adaptation_iterations": 4500,
+  "frozen_angles_degrees": [
+    [
+      90.00000000000001,
+      81.28986207249713
+    ],
+    [
+      90.00000000000001,
+      81.28986207249713
+    ],
+    [
+      90.00000000000001,
+      81.28986207249713
+    ],
+    [
+      90.00000000000001,
+      81.28986207249713
+    ],
+    [
+      90.00000000000001,
+      81.28986207249713
+    ]
+  ],
+  "model_fingerprint": "3d9c66899b82bcc5bde173f7e9c9a8007466646caca7a9ba05dd469d8d3e1db1"
+}

@@ -1,0 +1,40 @@
+{
+  "samples_per_chain": 5000,
+  "key_parameters": {
+    "parameters": 5,
+    "failed": 1,
+    "max_rhat": 1.016437965981132,
+    "min_bulk_ess": 383.10141647516963,
+    "median_bulk_ess": 5907.219536827671,
+    "min_tail_ess": 670.3371649829531,
+    "min_bulk_ess_per_second": 0.10742459621438062,
+    "median_bulk_ess_per_second": 1.656429984864185
+  },
+  "all_sampler_parameters": {
+    "parameters": 7913,
+    "failed": 2,
+    "max_rhat": 1.016437965981132,
+    "min_bulk_ess": 383.10141647516963,
+    "median_bulk_ess": 20991.868274144417,
+    "min_tail_ess": 670.3371649829531,
+    "min_bulk_ess_per_second": 0.10742459621438062,
+    "median_bulk_ess_per_second": 5.886282003036106
+  },
+  "physical_fields": {
+    "parameters": 7902,
+    "failed": 0,
+    "max_rhat": 1.0025270378028759,
+    "min_bulk_ess": 2561.2840805960527,
+    "median_bulk_ess": 20091.85667774685,
+    "min_tail_ess": 5428.611875680152,
+    "min_bulk_ess_per_second": 0.7182038392859488,
+    "median_bulk_ess_per_second": 5.633911799812035
+  },
+  "thresholds": {
+    "rhat_strictly_below": 1.01,
+    "ess_bulk_min": 400,
+    "ess_tail_min": 400
+  },
+  "passed": false,
+  "interpretation": "Diagnostic screens do not prove convergence."
+}

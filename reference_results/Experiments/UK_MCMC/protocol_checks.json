@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "model_fingerprint": "9c8efdb77656c4d8b5c022c0eea179bed3027f95470ca4e194f84a8378a48ab6",
+  "implementation_package": "lrsol_asis_gev",
+  "fresh_initial_laplace_fit": true,
+  "burnin_iterations": 3000,
+  "chains": 5,
+  "retained_draws_per_chain": 5000,
+  "max_total_rotation_degrees": {
+    "field": 90,
+    "centered": 90
+  },
+  "integration_steps": {
+    "field": 6,
+    "centered": 6
+  },
+  "reference_updates": [
+    1000,
+    2000
+  ],
+  "reference_fixed_from_iteration": 2000,
+  "angles_fixed_from_iteration": 2500,
+  "fixed_settling_iterations": 500,
+  "median_field_conditioning_fixed": true,
+  "centered_geometry_preserved_at_each_update": true,
+  "frozen_angles_degrees": [
+    [
+      90.00000000000001,
+      90.00000000000001
+    ],
+    [
+      90.00000000000001,
+      90.00000000000001
+    ],
+    [
+      90.00000000000001,
+      90.00000000000001
+    ],
+    [
+      90.00000000000001,
+      90.00000000000001
+    ],
+    [
+      90.00000000000001,
+      90.00000000000001
+    ]
+  ],
+  "elapsed_fit_s": 818.1026243751403
+}

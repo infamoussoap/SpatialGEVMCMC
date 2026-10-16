@@ -1,0 +1,37 @@
+{
+  "method": "Laplace marginal plus joint Gaussian (SpatialGEV MQ)",
+  "optimization_s": 16.660723874811083,
+  "fit_s": 26.543884999817237,
+  "marginal_optimizer_success": true,
+  "marginal_optimizer_message": "Optimization terminated successfully.",
+  "marginal_iterations": 13,
+  "marginal_evaluations": 37,
+  "field_iterations": 101,
+  "marginal_gradient_norm": 1.8322470103352013e-05,
+  "marginal_negative_logposterior": 117479.6789144105,
+  "marginal_precision_eigenvalues": [
+    79.08469739863482,
+    93.31665695086387,
+    559.4345095712825,
+    588.1178590116068,
+    17656.088279029223
+  ],
+  "curvature_step": 0.001,
+  "curvature_relative_step_difference": 1.3165628182682845e-05,
+  "curvature_relative_asymmetry": 4.145561387744809e-07,
+  "fine_curvature_relative_asymmetry": 7.583464823259464e-07,
+  "temporary_damping_steps": 18,
+  "final_regularization": 0.0,
+  "conditional": {
+    "iterations": 2,
+    "newton_decrement": 2.41296958872156e-12,
+    "gradient_inf": 1.6538770353236032e-11,
+    "minimum_support": 0.9386370892274132,
+    "temporary_damping_steps": 0,
+    "factor_relative_error": 2.1121783104966163e-16,
+    "final_regularization": 0.0
+  },
+  "sparse_backend": "SuperLU symmetric LDL with positive-pivot checks",
+  "trace_method": "exact Takahashi selected inverse",
+  "model_fingerprint": "21dfecc19174494b2eab3a104d1c5f2c57863f1c758bc4cfa952bfa2c41e0d2a"
+}
