@@ -1,0 +1,114 @@
+Mesh: 25 x 25 vertices
+Stations: 100 randomly chosen vertices
+GEV observations per station: 30
+Dataset seeds: [28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+Status: completed
+
+Seed  Aligned  Native  Max mode error  Covariance error  Native max SD difference
+  28  True     False      1.87058e-07       4.44815e-08                    2.059%
+  29  True     False      5.19054e-08       5.76581e-08                    1.217%
+  30  True     False      7.09245e-08       1.35387e-06                    1.800%
+  31  True     False      1.23532e-07       3.59101e-08                    1.167%
+  32  True     False      2.61617e-08       5.38591e-08                    0.901%
+  33  True     False      6.83721e-08       1.71513e-07                    1.879%
+  34  True     False      4.67645e-09        8.8107e-07                    1.553%
+  35  True     False      5.28542e-09       3.07327e-07                    1.698%
+  36  True     False      8.22402e-09       1.86112e-07                    1.065%
+  37  True     False      4.15383e-08       7.83364e-08                    0.989%
+
+Mode errors include all mesh coefficients and the
+five marginal coordinates. Covariance errors compare the
+joint covariance of 200 station predictors and five
+marginal coordinates. Native results use the unmodified
+SpatialGEV model; aligned results use matching scaling
+and shape priors. No production source was modified.
+
+Runtime for seed 28:
+  data_and_model_setup_s: 0.253 seconds
+  jax_fit_s: 3.801 seconds
+  reference_wall_s: 89.601 seconds
+  r_aligned_fit_s: 32.698 seconds
+  r_native_fit_s: 36.800 seconds
+  r_compilation_s: 7.062 seconds
+  total_s: 94.495 seconds
+
+Runtime for seed 29:
+  data_and_model_setup_s: 0.258 seconds
+  jax_fit_s: 3.796 seconds
+  reference_wall_s: 83.604 seconds
+  r_aligned_fit_s: 32.763 seconds
+  r_native_fit_s: 38.086 seconds
+  r_compilation_s: 0.097 seconds
+  total_s: 88.474 seconds
+
+Runtime for seed 30:
+  data_and_model_setup_s: 0.139 seconds
+  jax_fit_s: 3.876 seconds
+  reference_wall_s: 76.269 seconds
+  r_aligned_fit_s: 28.938 seconds
+  r_native_fit_s: 34.640 seconds
+  r_compilation_s: 0.072 seconds
+  total_s: 80.972 seconds
+
+Runtime for seed 31:
+  data_and_model_setup_s: 0.141 seconds
+  jax_fit_s: 3.715 seconds
+  reference_wall_s: 88.634 seconds
+  r_aligned_fit_s: 35.725 seconds
+  r_native_fit_s: 39.295 seconds
+  r_compilation_s: 0.072 seconds
+  total_s: 93.205 seconds
+
+Runtime for seed 32:
+  data_and_model_setup_s: 0.156 seconds
+  jax_fit_s: 3.839 seconds
+  reference_wall_s: 84.872 seconds
+  r_aligned_fit_s: 35.938 seconds
+  r_native_fit_s: 35.784 seconds
+  r_compilation_s: 0.074 seconds
+  total_s: 89.830 seconds
+
+Runtime for seed 33:
+  data_and_model_setup_s: 0.149 seconds
+  jax_fit_s: 3.614 seconds
+  reference_wall_s: 83.955 seconds
+  r_aligned_fit_s: 30.469 seconds
+  r_native_fit_s: 41.114 seconds
+  r_compilation_s: 0.072 seconds
+  total_s: 88.401 seconds
+
+Runtime for seed 34:
+  data_and_model_setup_s: 0.148 seconds
+  jax_fit_s: 3.735 seconds
+  reference_wall_s: 77.463 seconds
+  r_aligned_fit_s: 31.314 seconds
+  r_native_fit_s: 33.655 seconds
+  r_compilation_s: 0.074 seconds
+  total_s: 82.121 seconds
+
+Runtime for seed 35:
+  data_and_model_setup_s: 0.158 seconds
+  jax_fit_s: 3.843 seconds
+  reference_wall_s: 79.867 seconds
+  r_aligned_fit_s: 29.090 seconds
+  r_native_fit_s: 37.738 seconds
+  r_compilation_s: 0.070 seconds
+  total_s: 84.716 seconds
+
+Runtime for seed 36:
+  data_and_model_setup_s: 0.213 seconds
+  jax_fit_s: 3.758 seconds
+  reference_wall_s: 79.674 seconds
+  r_aligned_fit_s: 27.973 seconds
+  r_native_fit_s: 39.066 seconds
+  r_compilation_s: 0.091 seconds
+  total_s: 84.446 seconds
+
+Runtime for seed 37:
+  data_and_model_setup_s: 0.207 seconds
+  jax_fit_s: 3.732 seconds
+  reference_wall_s: 81.116 seconds
+  r_aligned_fit_s: 27.920 seconds
+  r_native_fit_s: 39.984 seconds
+  r_compilation_s: 0.088 seconds
+  total_s: 85.933 seconds

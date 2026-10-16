@@ -1,0 +1,25 @@
+{
+  "package": "SpatialGEV",
+  "version": "1.0.2",
+  "license": "GPL-3",
+  "source_url": "https://github.com/meixichen/SpatialGEV",
+  "source_kind": "local source snapshot; commit not recorded",
+  "files": {
+    "src/TMB/model_ab_spde.hpp": {
+      "sha256": "49efb6120f91dd1066470f54d5d154e639e0f241fac2e28fc65f5a20293fbd02",
+      "original_path": "INLA_SpatialGEV/SpatialGEV-master/src/TMB/model_ab_spde.hpp"
+    },
+    "inst/include/SpatialGEV/utils.hpp": {
+      "sha256": "49744ba0d138aa9c7068ad60675003739cb8080dd0ceea8d4254fd7668777c69",
+      "original_path": "INLA_SpatialGEV/SpatialGEV-master/inst/include/SpatialGEV/utils.hpp"
+    },
+    "LICENSE.txt": {
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+      "original_path": "INLA_SpatialGEV/SpatialGEV-master/LICENSE.txt"
+    },
+    "DESCRIPTION": {
+      "sha256": "181b53051f65ff17983d3e886378fa9278f2b68fa48e6e4f9675b35e8054f992",
+      "original_path": "INLA_SpatialGEV/SpatialGEV-master/DESCRIPTION"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "R": "R version 4.4.1 (2024-06-14)",
+  "platform": "aarch64-apple-darwin20",
+  "packages": {
+    "TMB": "1.9.20",
+    "Matrix": "1.7.5",
+    "RcppEigen": "0.3.4.0.2",
+    "jsonlite": "2.0.0"
+  },
+  "session_info": [
+    "R version 4.4.1 (2024-06-14)",
+    "Platform: aarch64-apple-darwin20",
+    "Running under: macOS 27.0.1",
+    "",
+    "Matrix products: default",
+    "BLAS:   /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRblas.0.dylib ",
+    "LAPACK: /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.0",
+    "",
+    "locale:",
+    "[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8",
+    "",
+    "time zone: Europe/London",
+    "tzcode source: internal",
+    "",
+    "attached base packages:",
+    "[1] stats     graphics  grDevices utils     datasets  methods   base     ",
+    "",
+    "loaded via a namespace (and not attached):",
+    "[1] compiler_4.4.1"
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+}

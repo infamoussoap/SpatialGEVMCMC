@@ -1,0 +1,94 @@
+{
+  "protocol_version": 1,
+  "size": 25,
+  "domain": [
+    0.0,
+    10.0
+  ],
+  "stations": 100,
+  "blocks": 30,
+  "seeds": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "model": {
+    "mu_prior": [
+      3.0,
+      0.5,
+      2.0,
+      0.5
+    ],
+    "logsigma_prior": [
+      3.0,
+      0.5,
+      0.3,
+      0.5
+    ],
+    "mu_intercept": 10.0,
+    "logsigma_intercept": 0.6931471805599453,
+    "xi_max": 0.5,
+    "zeta_prior_mean": 0.0,
+    "zeta_prior_sd": 0.65,
+    "generating_rho_tau": [
+      2.5,
+      1.5,
+      3.5,
+      0.22
+    ],
+    "generating_xi": 0.08
+  },
+  "inference": {
+    "field_tolerance": 2e-07,
+    "marginal_tolerance": 2e-05,
+    "initial_zeta": 0.12,
+    "probe_perturbations": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.12,
+        -0.08,
+        -0.1,
+        0.07,
+        0.04
+      ],
+      [
+        -0.1,
+        0.06,
+        0.13,
+        -0.05,
+        -0.03
+      ]
+    ]
+  },
+  "tolerances": {
+    "joint_density_max_abs": 2e-07,
+    "field_gradient_max_abs": 2e-07,
+    "field_hessian_max_abs": 2e-06,
+    "conditional_mode_max_abs": 2e-06,
+    "marginal_value_max_abs": 2e-07,
+    "marginal_gradient_max_abs": 2e-05,
+    "joint_mean_max_abs": 0.0005,
+    "joint_covariance_relative": 0.002,
+    "marginal_covariance_relative": 0.002,
+    "station_sd_max_relative": 0.002
+  },
+  "native_tolerances": {
+    "field_absolute": 0.0005,
+    "sd_relative": 0.002,
+    "xi_absolute": 0.0005,
+    "hyper_absolute": 0.0005
+  }
+}

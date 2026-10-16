@@ -1,0 +1,94 @@
+{
+  "seed": 28,
+  "vertices": 625,
+  "mesh_size": 25,
+  "stations": 100,
+  "blocks": 30,
+  "covariance_scope": "station_fields_and_five_parameters",
+  "observations": 3000,
+  "aligned_passed": true,
+  "native_matches": false,
+  "checks": {
+    "joint_density_max_abs": 1.0277290130034089e-10,
+    "field_gradient_max_abs": 4.740825787497016e-14,
+    "field_hessian_max_abs": 1.7053025658242404e-13,
+    "conditional_mode_max_abs": 4.297981526235617e-09,
+    "marginal_value_max_abs": 8.83028405951336e-09,
+    "marginal_gradient_max_abs": 2.337465332402644e-08,
+    "joint_mean_max_abs": 1.8705756410497543e-07,
+    "joint_covariance_relative": 4.448148402937587e-08,
+    "marginal_covariance_relative": 3.099723015872715e-07,
+    "station_sd_max_relative": 5.0668426121447396e-08
+  },
+  "tolerances": {
+    "joint_density_max_abs": 2e-07,
+    "field_gradient_max_abs": 2e-07,
+    "field_hessian_max_abs": 2e-06,
+    "conditional_mode_max_abs": 2e-06,
+    "marginal_value_max_abs": 2e-07,
+    "marginal_gradient_max_abs": 2e-05,
+    "joint_mean_max_abs": 0.0005,
+    "joint_covariance_relative": 0.002,
+    "marginal_covariance_relative": 0.002,
+    "station_sd_max_relative": 0.002
+  },
+  "checks_passed": {
+    "joint_density_max_abs": true,
+    "field_gradient_max_abs": true,
+    "field_hessian_max_abs": true,
+    "conditional_mode_max_abs": true,
+    "marginal_value_max_abs": true,
+    "marginal_gradient_max_abs": true,
+    "joint_mean_max_abs": true,
+    "joint_covariance_relative": true,
+    "marginal_covariance_relative": true,
+    "station_sd_max_relative": true
+  },
+  "native_differences": {
+    "mu_mode_max_abs": 0.011707993822521523,
+    "logsigma_mode_max_abs": 0.008737899083552714,
+    "field_mode_max_standardized": 0.07530032249247223,
+    "station_sd_max_relative": 0.020590683707463753,
+    "xi_mode_abs": 8.005346921416412e-05,
+    "jax_rho_tau": [
+      2.5253601879798326,
+      1.5366738220325975,
+      3.27948704814605,
+      0.20259274733446317
+    ],
+    "native_rho_sigma": [
+      2.6231813465719354,
+      0.41095169402352083,
+      3.5283389178124565,
+      0.07269392539842454
+    ],
+    "native_rho_effective_tau": [
+      2.6231813465719354,
+      1.5707692296501568,
+      3.5283389178124565,
+      0.20657499525083098
+    ],
+    "native_shape_mode": 0.0640175864610749,
+    "jax_shape_mode": 0.06393753299186074
+  },
+  "versions": {
+    "python": "3.12.13",
+    "jax": "0.10.1",
+    "numpy": "2.4.6",
+    "R": "R version 4.4.1 (2024-06-14)",
+    "TMB": "1.9.20"
+  },
+  "upstream_sha256": {
+    "INLA_SpatialGEV/SpatialGEV-master/src/TMB/model_ab_spde.hpp": "49efb6120f91dd1066470f54d5d154e639e0f241fac2e28fc65f5a20293fbd02",
+    "INLA_SpatialGEV/SpatialGEV-master/inst/include/SpatialGEV/utils.hpp": "49744ba0d138aa9c7068ad60675003739cb8080dd0ceea8d4254fd7668777c69"
+  },
+  "timings": {
+    "data_and_model_setup_s": 0.25314379199699033,
+    "jax_fit_s": 3.801178167006583,
+    "reference_wall_s": 89.60094708300312,
+    "r_aligned_fit_s": 32.698,
+    "r_native_fit_s": 36.8,
+    "r_compilation_s": 7.062
+  },
+  "elapsed_s": 94.49533816700568
+}

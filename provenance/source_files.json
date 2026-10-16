@@ -235,6 +235,46 @@
     "source": "Experiments/vendor/lrsol_asis_gev/spde.py",
     "source_sha256": "3402e9bc1ac9aa8149c3f5d97fa81c7638c9d1f870bb3fb86111a43ece8e7b3d"
   },
+  "SpatialGEVTests/aligned.cpp": {
+    "source": "SpatialGEVTests/aligned.cpp",
+    "source_sha256": "541fbc8ee86bf5cacc1434074f25902213b99e5ad153d1fc967c94117688dcc0"
+  },
+  "SpatialGEVTests/install_dependencies.R": {
+    "source": "SpatialGEVTests/install_dependencies.R",
+    "source_sha256": "645cfd380eb2329020a8af74a9e235f782e7ac1c1cbe33c3a45245bfcf8d3000"
+  },
+  "SpatialGEVTests/native.cpp": {
+    "source": "SpatialGEVTests/native.cpp",
+    "source_sha256": "313b47e67ed627e5500c2081bfbf817769ec2b437ecfa17fe1ba172acc03afa7"
+  },
+  "SpatialGEVTests/reference.R": {
+    "source": "SpatialGEVTests/reference.R",
+    "source_sha256": "13a48e3bfa83501031c03e80d1437816ba864a9a7286c0958be71490e1b77019"
+  },
+  "SpatialGEVTests/run_batch.py": {
+    "source": "SpatialGEVTests/run_batch.py",
+    "source_sha256": "be4895572950d854619b642e95c2a923cd713a813d6d5d6fa87cb3b69bffd6da"
+  },
+  "SpatialGEVTests/test_spatialgev.py": {
+    "source": "SpatialGEVTests/test_spatialgev.py",
+    "source_sha256": "f12a124fe8d97ceb77d0f55e956c023bbb497862cbd6463ca4ccc67ad768627c"
+  },
+  "SpatialGEVTests/vendor/SpatialGEV/DESCRIPTION": {
+    "source": "INLA_SpatialGEV/SpatialGEV-master/DESCRIPTION",
+    "source_sha256": "181b53051f65ff17983d3e886378fa9278f2b68fa48e6e4f9675b35e8054f992"
+  },
+  "SpatialGEVTests/vendor/SpatialGEV/LICENSE.txt": {
+    "source": "INLA_SpatialGEV/SpatialGEV-master/LICENSE.txt",
+    "source_sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+  },
+  "SpatialGEVTests/vendor/SpatialGEV/inst/include/SpatialGEV/utils.hpp": {
+    "source": "INLA_SpatialGEV/SpatialGEV-master/inst/include/SpatialGEV/utils.hpp",
+    "source_sha256": "49744ba0d138aa9c7068ad60675003739cb8080dd0ceea8d4254fd7668777c69"
+  },
+  "SpatialGEVTests/vendor/SpatialGEV/src/TMB/model_ab_spde.hpp": {
+    "source": "INLA_SpatialGEV/SpatialGEV-master/src/TMB/model_ab_spde.hpp",
+    "source_sha256": "49efb6120f91dd1066470f54d5d154e639e0f241fac2e28fc65f5a20293fbd02"
+  },
   "higher_resolution_canada_mesh/Canada_SpatialGEV/launch.py": {
     "source": "higher_resolution_canada_mesh/Canada_SpatialGEV/launch.py",
     "source_sha256": "83e29f3cfc2fad3ef30f03e37ec55a35056ae2cf7f60d80917de0342928f4d5f"
@@ -1178,6 +1218,498 @@
   "reference_results/Experiments/timing.csv": {
     "source": "Experiments/timing.csv",
     "source_sha256": "42c517d8d460727c681786b8bbb37b300d01cc27ae44aced179c6fe6ad34118a"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/comparison.json",
+    "source_sha256": "185e51ed11314db4af790022489436c923347533eb62a768b1ae604f9aba9e4c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/field_hessian_1.mtx",
+    "source_sha256": "035275d1e0756a37afe0370b3307810b0d5c71e0eca9dba125a02e4b5d4c0067"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/field_hessian_2.mtx",
+    "source_sha256": "56a3dfc985e90a8a162ad5b86487914b249e9142bd3ffc76723fa8807b7bc399"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/field_hessian_3.mtx",
+    "source_sha256": "b7500ddb15d74f1ae67e794e5355be3592dbd2e58ad4410b857fcc52db96899a"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/inputs.json",
+    "source_sha256": "104cd4db4989ef94cdaedaba5ec5f20c9eb298ee0baf1e26f74890a839716ad5"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/jax.json",
+    "source_sha256": "c4f52519d552e9b38002c9262b3242cf831f6c494c79dfdfb65441f5b919e2ee"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/reference.json",
+    "source_sha256": "113ff4537417c26a3d6c0cd537d2dcbef7a7616fe456e77e517ac46f597f2370"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/station_comparison.csv",
+    "source_sha256": "36e8528af34b68d207b5599086727bca2f2a65e43ad8e145868228efea118e80"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_28/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_28/synthetic_data.npz",
+    "source_sha256": "bdf77ac4c010722b8d74cb4e5633b1d4a166a1b755157e954ff73b460be7cffe"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/comparison.json",
+    "source_sha256": "d32e1b2c97b4234d14df8e31e54a81029f0998c76d697ed4b40804f280e69c31"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/field_hessian_1.mtx",
+    "source_sha256": "97396d7e957f40f1d1195e0599289dca8cfd221758b2eedcd19d7a9ef914125a"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/field_hessian_2.mtx",
+    "source_sha256": "c0ab71f90667bf979235985f59d103115c7aeb47a691f509c0f69786eac055fe"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/field_hessian_3.mtx",
+    "source_sha256": "5a74498c1c77c85fbbb5290ab5105430d497ff0cc5a47677470cd2a18e4ccc5b"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/inputs.json",
+    "source_sha256": "ce40fc548be481696060fe8b87a76fc84affe32d51933aff5863a62748c2d92e"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/jax.json",
+    "source_sha256": "ee1d4040cf55dd3ad69130049b98ff2b3ef4067758f559af210fc19e70f7a03b"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/reference.json",
+    "source_sha256": "f1ecb073a327569667364d96756576baae5e2e0ae3a3803999478d04c9b4bf74"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/station_comparison.csv",
+    "source_sha256": "fc0944cc113c2873e41e38f877056c6cfaef1a86fc0e031f63399c17bd443c5f"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_29/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_29/synthetic_data.npz",
+    "source_sha256": "e9cced5e28e27e55708cc1ee49cd43f5b79a42a215764c132600fbe8ac35ba06"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/comparison.json",
+    "source_sha256": "5bae1079a370c1387e440ce3ca1e33ba2c00a2d642192a4e0afdb03a62f049ac"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/field_hessian_1.mtx",
+    "source_sha256": "83597cfa0036cef4b399ab3493362a6025f105b129a184c33ac38a3e2843233d"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/field_hessian_2.mtx",
+    "source_sha256": "2b2fb37c1a32767fc68706f47f123a60e173b88d5435388b07c146daa7df69c8"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/field_hessian_3.mtx",
+    "source_sha256": "f9ad044892eae08bf7cc0bef4c370d9955b5db506e4168da95a3a53b681c9ae0"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/inputs.json",
+    "source_sha256": "0a6c2a47a9ea6b4ade563b2565948542ed555a00c7ebd8ec7de61cf152bde0a3"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/jax.json",
+    "source_sha256": "0c9510502fc78c7ec9c51d7d185299e85e6f9797bb8a66c729cf45e84218263f"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/reference.json",
+    "source_sha256": "ad5ac0edd75111651569912f8636805c848296ebdb0ca456f36e42924560d2c1"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/station_comparison.csv",
+    "source_sha256": "4f72e8eb305c06e5374bde43e0b2ac7add715246ea0aab7aa808cb9f5f3746ab"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_30/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_30/synthetic_data.npz",
+    "source_sha256": "e1449838e1ef6daa4dc41d5c51b33ca80ba073cfc94309a99c75d50ebcedef25"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/comparison.json",
+    "source_sha256": "8837ea69224148c8dc655595088b1c4d535b0ed59caa73739c7fe1643329d83c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/field_hessian_1.mtx",
+    "source_sha256": "43d751a43b59e0f38910ccc543387edaed4b34e180f11ce9b7226d9ff7f96a6b"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/field_hessian_2.mtx",
+    "source_sha256": "c1f24927ea79d1c0e5c803df21a3c60ab4067456172cc88a816a9e7c0a0f851d"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/field_hessian_3.mtx",
+    "source_sha256": "11df0ce2fa074cabf0be01e826f2434692048e1a8528f8c2b63cb0287f4c50b5"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/inputs.json",
+    "source_sha256": "fcc94c0f23097e41276d88ff8f046abc434578565e48c45d3b2ae1c126b212ea"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/jax.json",
+    "source_sha256": "ba9be1844e660eeb131551006e28ae6df7d5f97cb99962acd7209c4a19060fa8"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/reference.json",
+    "source_sha256": "db87c71cc52f76775b6e84f7ba3b3bcf3c6d1802965f2d33c8a462b3948b3b30"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/station_comparison.csv",
+    "source_sha256": "dbb9e40f12789d8d51f8a2cedaa23787c8395bfe004646cf75dc87bb9dc8d20e"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_31/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_31/synthetic_data.npz",
+    "source_sha256": "c69d74f54ee3403095184e25f6faec15eccb8f9fbd51281cddfc6bcb8067306c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/comparison.json",
+    "source_sha256": "5d947071e327afb738c7170f27770ed1af953a67816b2a73cec0fe81df671640"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/field_hessian_1.mtx",
+    "source_sha256": "cb59fb9f85cd5d38cf26691ee611707f3ea11ee6f3f96495152cc678f98dc211"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/field_hessian_2.mtx",
+    "source_sha256": "2c2dd2114519ac739ed1224e60a84a215becc7cf6c04d3675a146b6c6cdb235b"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/field_hessian_3.mtx",
+    "source_sha256": "6e0bbd7ff5344ffd7393677385d83a3fb72c45f59a7084fd90b79ff81ad5aa6a"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/inputs.json",
+    "source_sha256": "7701765012d0bf508a5271b99651bf4866170afb843ba4b0651cb26a473742f2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/jax.json",
+    "source_sha256": "f921bbda2cb68e194c492d2093112fa8725ae39a1e9d76bc81ccb07ebf50c588"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/reference.json",
+    "source_sha256": "dfc4965d3da7023c05c1901795281031d9e0bff6b7227e865c197a25df775163"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/station_comparison.csv",
+    "source_sha256": "c58492a7011bef151c1be25af929cc46375c5eb9e59c8363fcd2fef6b89a693d"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_32/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_32/synthetic_data.npz",
+    "source_sha256": "a410ce2ac6b9bd0fc06f32367b79fe6c949d5cca413046df76ec3a22f6cfaafb"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/comparison.json",
+    "source_sha256": "4cc03f6aaeb066ed24442e8cebfd920ce9db8ec88ac4edbccc567da9097c0523"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/field_hessian_1.mtx",
+    "source_sha256": "132713772b9d634f735a525be1ccba90ad5aed3f83ed4ca7a75936f166e8c8a3"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/field_hessian_2.mtx",
+    "source_sha256": "287bd16ec118260e0fdd91dbb1562afcb9492eeddeb81b3675c968b8ad38689f"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/field_hessian_3.mtx",
+    "source_sha256": "938616bcb48f2297f18455abbd96f213a57c93283288d416321bfcd3f88dabe5"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/inputs.json",
+    "source_sha256": "33ec937758c6d7cf7bccfef0ba4c038a17c3829f6c8f7e6f7cbd6c5d223a12eb"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/jax.json",
+    "source_sha256": "ce5156be5ed531a7879443829bb3cb5ed1b43ed50fb81f33fd8e8dd78c4e4278"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/reference.json",
+    "source_sha256": "0fd29a708d396e83021701435c5c098138545ccb52bee3a1aec29ea068af4ca1"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/station_comparison.csv",
+    "source_sha256": "0a936457d97e1b69401bda5ac4392e96773e9a6c3e0f8a4ddb83a43025218be5"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_33/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_33/synthetic_data.npz",
+    "source_sha256": "8c4962e56b7119c35c6b3717f2cf9acbd52ef973e6c4ee4e168c48e5b8dfd5b2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/comparison.json",
+    "source_sha256": "3cb8e50644874c27486382b0f449361d9fb368da92d65eeaeaf6f2646dc9db0d"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/field_hessian_1.mtx",
+    "source_sha256": "429247f7a2bdec47a8306c87f4541ed087f0d15a7fa7e8908d7a30d25ed78628"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/field_hessian_2.mtx",
+    "source_sha256": "1ca94509cf22a6667d919f045ab9c3bc0c5d66a42a1b74d5d897d1c0361c5df5"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/field_hessian_3.mtx",
+    "source_sha256": "15bab663fda6cf1a7933b583f7ca99f32d02b4ddf8ab6e7398868aef70f18a50"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/inputs.json",
+    "source_sha256": "39f96956170ccf59f6419731430ca12e8fc0fed22e85c12933a30c41490f6129"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/jax.json",
+    "source_sha256": "f6823b3bb9b0aeafa670ac729a5307f23f818377cd68016d804a7aeadfb82829"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/reference.json",
+    "source_sha256": "e59eeecf56baaf99d1a1696af9c24f136cc6f3233866ada02e176392b9cde521"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/station_comparison.csv",
+    "source_sha256": "4dbffe4873638474f8380833bcf66e5eedd29f4be00615929482d72ef4e07921"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_34/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_34/synthetic_data.npz",
+    "source_sha256": "29470ffae80e93c8df4cef277d853f0775de6fe0b6cc509715ec301ec8b93118"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/comparison.json",
+    "source_sha256": "9a3502417aea940258831e2f73b9c664838b1abaa770f4c8ae737abbcc0bc240"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/field_hessian_1.mtx",
+    "source_sha256": "758ef35bd803d89851676ca98ff11484da9c53da8cddc56c933486e78910e193"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/field_hessian_2.mtx",
+    "source_sha256": "f80d45446229459e5d076b670a8d2054dcf1e5be08acc0468d8d7b886dc99051"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/field_hessian_3.mtx",
+    "source_sha256": "40130d21bb895635ebab18967fd9049872b6eeaddeb436c217e300bed570c4d6"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/inputs.json",
+    "source_sha256": "feb73a350c078466bf94607ab5023bf11fbd32a2e5805d69d306740963f62a79"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/jax.json",
+    "source_sha256": "47ad02c4f172212b12c467f6f6f693c3d93b6e60413fdab7c34e6caebfb600d7"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/reference.json",
+    "source_sha256": "717ea351405460e1d8e504ab0b75d86461c8a85080db22e87fd5c2b5c36a1ae2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/station_comparison.csv",
+    "source_sha256": "32e8e2921714fb170b632a929945f12552a0d4bb1aefb7c4853a633d82129008"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_35/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_35/synthetic_data.npz",
+    "source_sha256": "33417456d8bce5611746b09591193a6b744f173d5f97410a2bfacf2f6f959734"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/comparison.json",
+    "source_sha256": "54277ede53860fab9ddeddc2cb06720cb3566540933c38b6fcb8ddd21ce9435a"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/field_hessian_1.mtx",
+    "source_sha256": "ee59d9a625953a5e4d1604fa357bfff27702b128394abf526e1f71036ce6b068"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/field_hessian_2.mtx",
+    "source_sha256": "ebefa657fd3717fb3fcb94bb49f0d9fd5c6b8204b2953f02225747aa94470eed"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/field_hessian_3.mtx",
+    "source_sha256": "2884feed09738ec856433b87f0cbd27f906692cca00de2fc1f1fa6b12f3ef0f3"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/inputs.json",
+    "source_sha256": "761b305f9c9b8105dd4a3a67da87770d55c912d25ba86eb1dc8492cddd0fe096"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/jax.json",
+    "source_sha256": "f0eba4e7968919b431a9d232bd6708731dd96436c1b7d5864babd57388ad3553"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/reference.json",
+    "source_sha256": "525b538e52b09d3dcfd467506ddc060a063c627761ec524553d352762c6d4807"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/station_comparison.csv",
+    "source_sha256": "87dc9fd7f83de3a3741caac96c242a9bbb7a1f0dd2559423d2c6b4044412c975"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_36/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_36/synthetic_data.npz",
+    "source_sha256": "2a6b650ab1af557de9a343ec28633cfedeee26ffd7047fccaa7360ae2d33ae23"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/M0.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/M0.mtx",
+    "source_sha256": "b70282c395bbb01514255bf5481b85b45df9994e5183ef3c1f5e0c2b601abc1c"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/M1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/M1.mtx",
+    "source_sha256": "9885979a9e7c1c520d56eb1c34d1c4a0c4b965a11745bbc27930d742ab856ee2"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/M2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/M2.mtx",
+    "source_sha256": "cb49e83af7e27b2fdec990929990e6757c115898ff0fe5d24e8b80df6159f3b4"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/comparison.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/comparison.json",
+    "source_sha256": "ea853160f1a1cc7453bbc8362fc18c42b98d1dfef8cf854fef6614397c0e164a"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/field_hessian_1.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/field_hessian_1.mtx",
+    "source_sha256": "e9e71267afdc3a573393d3d65aef9cc24755e8790df63f08cbbc4c8338a23130"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/field_hessian_2.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/field_hessian_2.mtx",
+    "source_sha256": "7252d38883b5c4fe1204d249c7509b8697b955d43d8bb093d309cb8ac8d23a77"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/field_hessian_3.mtx": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/field_hessian_3.mtx",
+    "source_sha256": "411cc80452e0ec0c1217490e7fdbb78155d3c165cf7ee09b30514322138720a0"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/inputs.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/inputs.json",
+    "source_sha256": "b8621682a18f69419eac6a2d289368a6472133d5fb28a49782d1b1140e5c3524"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/jax.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/jax.json",
+    "source_sha256": "8d3c6210d49d3857b3a27fe629c5e1ba2b2fc64249ac4d03a24cfd63a65cdbbd"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/reference.json": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/reference.json",
+    "source_sha256": "94149681c4e1ed8c43a2359b1a0e7ae615d9956b6585ab467859133960125c76"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/station_comparison.csv": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/station_comparison.csv",
+    "source_sha256": "987cd512e355584c357f678fe4c30aacb3a2b7ec4b60ddb0a0db3b566f898b22"
+  },
+  "reference_results/SpatialGEVTests/25x25/seed_37/synthetic_data.npz": {
+    "source": "SpatialGEVTests/results_25x25/seed_37/synthetic_data.npz",
+    "source_sha256": "075d676cf0427c3cfad3dc26b481cb630aea3f3208f0acc03384f2e77fd37b34"
+  },
+  "reference_results/SpatialGEVTests/25x25/summary.csv": {
+    "source": "SpatialGEVTests/results_25x25/summary.csv",
+    "source_sha256": "025d82c2419a63a8067a41e9014dc1664897fcc7a305944291cff4c72387becc"
+  },
+  "reference_results/SpatialGEVTests/25x25/summary.json": {
+    "source": "SpatialGEVTests/results_25x25/summary.json",
+    "source_sha256": "63abe8d166f06bb4c598e296d49c4b76575f0ccb687737b040da0bda444220bb"
+  },
+  "reference_results/SpatialGEVTests/25x25/summary.txt": {
+    "source": "SpatialGEVTests/results_25x25/summary.txt",
+    "source_sha256": "713435c18e1798a805af9bdf81cdffffa6838861347d559d6dcb5eb841b6bc1b"
   },
   "reference_results/higher_resolution_canada_mesh/Canada_SpatialGEV/completion_verification.json": {
     "source": "higher_resolution_canada_mesh/Canada_SpatialGEV/completion_verification.json",

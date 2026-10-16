@@ -7,7 +7,8 @@ included, along with the higher-resolution Canadian mesh experiment.
 
 The numerical implementations are bundled locally. No installation from
 the original development directory, R/INLA, or external data download is
-needed to run the supplied experiments.
+needed to run the UK and Canada experiments. Optional synthetic validation
+against the original SpatialGEV implementation additionally uses R/TMB.
 
 ## Install
 
@@ -42,6 +43,31 @@ The second runs all six input-check entry points in isolated processes,
 checking observations, station ordering, mesh coverage, and model setup.
 It constructs full modal bases but performs no optimization or sampling.
 Input checks may take a minute. Both commands work from any directory.
+
+## Validate JAXSpatialGEV against SpatialGEV
+
+Ten saved synthetic comparisons use a 25 x 25 mesh, 100 randomly selected
+vertex stations, and 30 observations per station. Verify their numerical
+evidence without JAX, R, or refitting:
+
+```sh
+python SpatialGEVTests/verify_results.py
+python -m unittest discover -s SpatialGEVTests -p test_saved_results.py -v
+```
+
+To run a fresh comparison, install the optional R dependencies and fit one
+dataset. Writable output is separate from the frozen evidence:
+
+```sh
+Rscript --vanilla SpatialGEVTests/install_dependencies.R
+python SpatialGEVTests/run_batch.py --seeds 28
+```
+
+All ten matched-convention checks passed in the reference runs. The original
+unmodified R model retains different field-scaling and shape-prior
+conventions; its station SDs differed by at most 2.06%. Protocol, thresholds,
+all-ten reproduction commands, and scope are documented in
+[SpatialGEVTests/README.md](SpatialGEVTests/README.md).
 
 ## Reproduce the original UK and Canada experiments
 
@@ -110,6 +136,10 @@ runs were CPU runs on Apple Silicon; timing is machine dependent.
 - `reference_results/`: completed-run CSV/JSON summaries, diagnostics,
   input/source hashes, and selected higher-resolution figures. These are
   separated from writable output locations so a clean clone fits afresh.
+- `SpatialGEVTests/`: optional R/TMB cross-implementation tests, exact minimal
+  upstream source/license, a fixed protocol, and saved-result verification.
+  Its frozen reference evidence also includes small synthetic NPZ arrays
+  and sparse Matrix Market files under `reference_results/SpatialGEVTests/`.
 - `provenance/`: original-file hashes, environment records, and a list of
   curation changes. `bundle_manifest.json` checks the published contents.
 
@@ -133,9 +163,10 @@ Replication starts with the supplied finalized annual maxima. The original
 raw monthly extraction and complete observation preprocessing pipeline
 are not supplied. Mesh-generation evidence is included; the exact fitted
 meshes are the authoritative inputs. Archived drafts, cancelled validation
-fits, and the original third-party R SpatialGEV source tree are excluded.
-This repository does not rebuild the manuscript or its auxiliary validation
-appendices.
+fits, and the full original third-party R SpatialGEV source tree are excluded.
+Two original headers and their license are included for the optional
+synthetic implementation validation. This repository does not rebuild the
+manuscript or its auxiliary validation appendices.
 
 The model uses location and log-scale Matérn SPDE fields on fixed P1 FEM
 meshes, retaining every modal coefficient, with a common transformed GEV
@@ -145,5 +176,6 @@ R-hat and ESS thresholds are diagnostic screens, not proof of convergence.
 Interval content describes the specified posterior, not frequentist
 coverage. Exact repetition of wall times or bitwise draws is not promised.
 
-No new software license is assigned by this curation. Data retain their
-source terms; publishing these files does not relicense third-party data.
+No new software license is assigned by this curation. The included upstream
+SpatialGEV files retain their GPL-3 license and attribution. Data retain
+their source terms; publishing these files does not relicense third-party data.

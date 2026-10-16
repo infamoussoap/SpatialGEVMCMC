@@ -5,3 +5,6 @@
 *.pdf binary
 # Preserve finalized CSV bytes, including the original UK CRLF endings.
 Experiments/finalized_data/*.csv -text whitespace=cr-at-eol
+# Keep the published synthetic evidence and upstream snapshot byte exact.
+reference_results/SpatialGEVTests/25x25/**/*.csv -text whitespace=cr-at-eol
+SpatialGEVTests/vendor/SpatialGEV/** -text whitespace=cr-at-eol
