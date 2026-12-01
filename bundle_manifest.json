@@ -10,8 +10,8 @@
       "size_bytes": 1873
     },
     "DATA_SOURCES.md": {
-      "sha256": "c20d817390429ec0580ba2ced4ae65c5f608de661e15a6d27297f623c711c1cd",
-      "size_bytes": 4556
+      "sha256": "af4039c52a5caf4aa252d547cda460a250d19a53ed3f5685c81aa4088f8f3bda",
+      "size_bytes": 4316
     },
     "Experiments/Canada_MCMC/run.py": {
       "sha256": "b18a506185d89ba074df4cd04f0fdf0cc4e856edcb4872b6cd6ba8325f12b19d",
@@ -249,13 +249,9 @@
       "sha256": "3402e9bc1ac9aa8149c3f5d97fa81c7638c9d1f870bb3fb86111a43ece8e7b3d",
       "size_bytes": 5208
     },
-    "LEGACY.md": {
-      "sha256": "ea3a230200398b45e2249afdef0a928747eb25bb4c0dd6fdc0929ffd0deca72e",
-      "size_bytes": 8550
-    },
     "README.md": {
-      "sha256": "c2a5614504058573643a8af4e68280635e3a0b423a77577970d412bd3d6184f8",
-      "size_bytes": 786
+      "sha256": "748f6e7f0dafa1a998156460412d02723c4b09fe1d97712e1ecf5ba53a101a26",
+      "size_bytes": 6194
     },
     "SpatialGEVTests/README.md": {
       "sha256": "315b3c392fae9de42a8542f362899567d0c3e43287f0f4adc79627e017515605",
@@ -328,6 +324,10 @@
     "SpatialGEVTests/verify_results.py": {
       "sha256": "e7e1b9c6d0c5c1d76096630420b21e1c71168df9b20fd3d1e52f303094b1757e",
       "size_bytes": 20883
+    },
+    "UK_CANADA_WORKFLOWS.md": {
+      "sha256": "a268f698f5d27c2d1cc3bd9f88f24659ff06a12d48ca8367c01ebd2e27611ead",
+      "size_bytes": 8182
     },
     "higher_resolution_canada_mesh/Canada_SpatialGEV/launch.py": {
       "sha256": "71ddbc84f33203e545d6eb37fcd95fdea7172a6c050360be6abf5592302221d7",
@@ -3315,5 +3315,5 @@
     }
   },
   "prepared_date": "2026-12-01",
-  "total_bytes": 214830364
+  "total_bytes": 214835164
 }

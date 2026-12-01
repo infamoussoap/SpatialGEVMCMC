@@ -1,9 +1,10 @@
-# SpatialGEVMCMC replication bundle
+# UK and Canada fitting and diagnostics
 
 Code, finalized observations, and fixed meshes for spatial GEV inference
 with median-reference LR-SOL ASIS MCMC and the sparse Laplace--MQ
 approximation. Both UK rainfall and Canadian snowfall experiments are
 included, along with the higher-resolution Canadian mesh experiment.
+[Replication bundle](README.md)
 
 The numerical implementations are bundled locally. No installation from
 the original development directory, R/INLA, or external data download is
@@ -69,7 +70,7 @@ conventions; its station SDs differed by at most 2.06%. Protocol, thresholds,
 all-ten reproduction commands, and scope are documented in
 [SpatialGEVTests/README.md](SpatialGEVTests/README.md).
 
-## Reproduce the original UK and Canada experiments
+## Fit UK rainfall and Canadian snowfall
 
 ```sh
 python Experiments/run_all.py
@@ -77,7 +78,7 @@ python Experiments/run_all.py
 
 This fits Canada MCMC, UK MCMC, and both Laplace--MQ approximations, then
 runs the comparison, return-level, funnel, uncertainty, and convergence
-analyses. There is a five-minute cooldown before each original MCMC fit.
+analyses. There is a five-minute cooldown before each MCMC fit.
 Use `--start-canada-now` to skip the first cooldown. The detailed protocol
 and individual commands are in [Experiments/README.txt](Experiments/README.txt).
 
@@ -129,7 +130,7 @@ runs were CPU runs on Apple Silicon; timing is machine dependent.
 
 ## Included files and saved reference results
 
-- `Experiments/`: runnable original experiment code, frozen numerical
+- `Experiments/`: fitting and analysis scripts, frozen numerical
   packages, finalized CSV observations, and fitted meshes/station tables.
 - `higher_resolution_canada_mesh/`: exact finer mesh, FEM arrays, runtime
   source snapshots, runners, and analysis code.
@@ -159,14 +160,9 @@ inputs retain their original bytes. UK station order is fixed by
 records two excluded station histories; zero maxima were removed before
 the finalized CSV was created.
 
-Replication starts with the supplied finalized annual maxima. The original
-raw monthly extraction and complete observation preprocessing pipeline
-are not supplied. Mesh-generation evidence is included; the exact fitted
-meshes are the authoritative inputs. Archived drafts, cancelled validation
-fits, and the full original third-party R SpatialGEV source tree are excluded.
-Two original headers and their license are included for the optional
-synthetic implementation validation. This repository does not rebuild the
-manuscript or its auxiliary validation appendices.
+These commands use the supplied annual maxima and fitted meshes. The
+data preparation guide covers provider downloads and cohort selection.
+[Observation preparation](paper/data/README.md)
 
 The model uses location and log-scale Matérn SPDE fields on fixed P1 FEM
 meshes, retaining every modal coefficient, with a common transformed GEV
