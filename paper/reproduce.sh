@@ -24,6 +24,9 @@ case "$stage" in
     national-assets)
         "$python_bin" paper_support/scripts/build_fresh_assets.py "$@"
         ;;
+    parameter-maps)
+        "$python_bin" paper_support/scripts/build_parameter_maps.py
+        ;;
     edinburgh)
         "$python_bin" results/scripts/run_edinburgh.py --run "$@"
         ;;
@@ -38,12 +41,12 @@ case "$stage" in
           --seeds 28 29 30 31 32 33 34 35 36 37 "$@"
         ;;
     all)
-        for part in check national national-assets edinburgh regional paca synthetic; do
+        for part in check national national-assets edinburgh regional parameter-maps paca synthetic; do
             bash reproduce.sh "$part"
         done
         ;;
     *)
-        echo "Usage: bash reproduce.sh {check|national|national-assets|edinburgh|regional|paca|synthetic|all}" >&2
+        echo "Usage: bash reproduce.sh {check|national|national-assets|edinburgh|regional|parameter-maps|paca|synthetic|all}" >&2
         exit 2
         ;;
 esac

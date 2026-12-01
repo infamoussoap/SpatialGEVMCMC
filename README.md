@@ -94,6 +94,7 @@ ways to resume long runs. [Reproduction guide](paper/README.md)
 | Fit one national case | `bash reproduce.sh national --countries France` |
 | Fit all three national cases | `bash reproduce.sh national` |
 | Generate national figures and tables after fitting | `bash reproduce.sh national-assets` |
+| Plot national GEV location and scale after preparing the regional boundaries | `bash reproduce.sh parameter-maps` ([Appendix A maps and prerequisites](paper/README.md#appendix-a-parameter-maps)) |
 | Run the local Stan comparison and tuning pilots | `bash reproduce.sh edinburgh` |
 | Run mapped-land averages, paired contrasts, and exceedance-area analyses after the national fits | `bash reproduce.sh regional all` |
 | Recheck the French variational correction after the regional analyses | `bash reproduce.sh paca` |

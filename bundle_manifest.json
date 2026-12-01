@@ -1,5 +1,5 @@
 {
-  "file_count": 828,
+  "file_count": 832,
   "files": {
     ".gitattributes": {
       "sha256": "a823fc739576e3e4ed56d837cf12992fe90a693b84ceff95987686142240f741",
@@ -250,8 +250,8 @@
       "size_bytes": 5208
     },
     "README.md": {
-      "sha256": "748f6e7f0dafa1a998156460412d02723c4b09fe1d97712e1ecf5ba53a101a26",
-      "size_bytes": 6194
+      "sha256": "4f25ff3c9a8585043de66a0cfdcd0aabd18bf1cb46f3f34faf8f4d2c09535ffb",
+      "size_bytes": 6393
     },
     "SpatialGEVTests/README.md": {
       "sha256": "315b3c392fae9de42a8542f362899567d0c3e43287f0f4adc79627e017515605",
@@ -618,8 +618,8 @@
       "size_bytes": 898
     },
     "paper/README.md": {
-      "sha256": "96f7686671d04d2f0955946c3b9921f97bdfe92207a822c471a255a2c69f1e4b",
-      "size_bytes": 4353
+      "sha256": "ba151e8b3b9213c8e95288da413731563d12329c21349cd43dbe4611b57761c4",
+      "size_bytes": 5718
     },
     "paper/data/README.md": {
       "sha256": "34320b2fea0f961da0e8fa6ed55ede13dbbaeac8fa4dc277cc951d06ba78e37f",
@@ -1341,6 +1341,10 @@
       "sha256": "9558c65b18c17545a2ab598a5519e9259c6015c45e659c1258e2a4d15ed1e631",
       "size_bytes": 37480
     },
+    "paper/paper_support/scripts/build_parameter_maps.py": {
+      "sha256": "3eb14d68be00ed52af6239a9b75313de42a472ad9fa808ae84097a9a0f0835ed",
+      "size_bytes": 12777
+    },
     "paper/pytest.ini": {
       "sha256": "c6c7874ac1a2379ec6c79882e6c130b122d46d453127b2bcd5d8dfa5212fa374",
       "size_bytes": 128
@@ -1372,6 +1376,18 @@
     "paper/reference/figures/corrections.pdf": {
       "sha256": "8281e095374e41a128f06b678bc23d51e8dfa61096f3ac7330f98140ec299a2d",
       "size_bytes": 149029
+    },
+    "paper/reference/figures/gev_parameter_means_canada.pdf": {
+      "sha256": "073aa0cec9a91c58e4b1324c3506d1f45d44ceaa578507b03ece4de3b530d415",
+      "size_bytes": 2096470
+    },
+    "paper/reference/figures/gev_parameter_means_france.pdf": {
+      "sha256": "88a456abc156b829f38964d1ddf93b375ed4f46e36d672c1dc5c7c4139c69808",
+      "size_bytes": 1009269
+    },
+    "paper/reference/figures/gev_parameter_means_uk.pdf": {
+      "sha256": "17a398bb05ddf2a0e4bd7ccb360c7f6db4da5e330c56bf26855a5bb5af4696a7",
+      "size_bytes": 907530
     },
     "paper/reference/figures/local_spread.pdf": {
       "sha256": "1618f5b7e487a680978e81278707cf1cd964640d7ae07cfb6960626b6f4cffd3",
@@ -1502,12 +1518,12 @@
       "size_bytes": 928
     },
     "paper/reproduce.sh": {
-      "sha256": "f103f58659332529789710c13692c08f5cd1a34a9e543659a2d0a6df2e2eb580",
-      "size_bytes": 1378
+      "sha256": "fe03b081d29ffd3f9fe49a8623fd2bc46e772ab716311d6e9b9a3d05e644e6e2",
+      "size_bytes": 1507
     },
     "paper/requirements.txt": {
-      "sha256": "589fc93e17fea8bece805345331115417c60e755b9f42e3343297df3c9e9e562",
-      "size_bytes": 159
+      "sha256": "9a7f90bc1893477db068f378c2552eb9427382263266b34e1b2544bbf2929a1e",
+      "size_bytes": 174
     },
     "paper/results/scripts/build_figures.py": {
       "sha256": "7f783daf834e89e68fac10257394ab94e8d9b5fa0af81fd300b21562abd538bc",
@@ -3315,5 +3331,5 @@
     }
   },
   "prepared_date": "2026-12-01",
-  "total_bytes": 214835164
+  "total_bytes": 218862918
 }

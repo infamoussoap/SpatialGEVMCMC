@@ -6,6 +6,7 @@ pyproj==3.7.2
 jax==0.10.1
 jaxlib==0.10.1
 matplotlib==3.10.9
+pillow==12.2.0
 arviz==1.2.0
 xarray==2026.4.0
 pytest==9.1.1

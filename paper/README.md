@@ -58,9 +58,36 @@ especially the Canadian refinements.
 
 ## Published outputs
 
-The figure PDFs and TeX table fragments in `reference/` come from arXiv v1.
+The original seven figure PDFs and the TeX table fragments in `reference/` come from arXiv v1.
 The accompanying CSVs contain the timing components, Edinburgh Monte Carlo
 comparisons, regional interval and common-law checks, and exceedance
 summaries from the archived analysis. New runs write their own outputs at
 the locations above. [Figures](reference/figures) · [Tables](reference/tables)
 · [Edinburgh CSVs](reference/edinburgh) · [Regional CSVs](reference/regional)
+
+### Appendix A parameter maps
+
+The manuscript revision adds maps of GEV location and scale for each country.
+The first column shows the retained MCMC means. The other columns show L-MQ
+minus MCMC and L-MQ-TMC minus MCMC on the same color scale within each row.
+Each fit has one common shape parameter. The two approximation differences
+for shape coincide because TMC preserves the L-MQ shape distribution.
+
+| Figure | MCMC mean shape | L-MQ minus MCMC | L-MQ-TMC minus MCMC |
+| --- | ---: | ---: | ---: |
+| [UK rainfall](reference/figures/gev_parameter_means_uk.pdf) | 0.07098 | −0.000058 | −0.000058 |
+| [French temperature](reference/figures/gev_parameter_means_france.pdf) | −0.20870 | −0.000237 | −0.000237 |
+| [Canadian snowfall](reference/figures/gev_parameter_means_canada.pdf) | 0.02080 | −0.000373 | −0.000373 |
+
+After the national fits and the [regional workflow](experiments/README.md)
+through the `partitions` stage, run the following from `paper/`.
+
+```sh
+bash reproduce.sh parameter-maps
+```
+
+The command uses the saved draws, Gaussian fits, and mapped-land boundaries.
+It writes PDF and PNG files to `paper_support/fresh_run_assets/figures/` and
+prints the shape summaries for the captions. For the MCMC scale maps, it
+interpolates log scale on the mesh and exponentiates within each retained draw
+before averaging.
