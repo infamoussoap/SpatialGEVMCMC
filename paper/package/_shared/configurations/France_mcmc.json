@@ -1,0 +1,70 @@
+{
+  "run": {
+    "chains": 5,
+    "samples": 5000,
+    "chunk_size": 250
+  },
+  "adaptation": {
+    "windows": 2,
+    "window_size": 1000,
+    "tune": 500,
+    "settle": 500
+  },
+  "lrsol": {
+    "steps": 6,
+    "total_angle": 1.0,
+    "target_accept": 0.8,
+    "min_total_angle": 0.0001,
+    "max_total_angle": 1.5707963267948966,
+    "angle_jitter": 0.0
+  },
+  "centered": {
+    "steps": 6,
+    "total_angle": 0.3,
+    "target_accept": 0.8,
+    "min_total_angle": 0.0001,
+    "max_total_angle": 1.5707963267948966,
+    "angle_jitter": 0.0
+  },
+  "laplace": {
+    "maxiter": 1500,
+    "refresh_maxiter": 1500
+  },
+  "shared_angles": true,
+  "xi": {
+    "xi_max": 0.5,
+    "zeta_prior_mean": 0.0,
+    "zeta_prior_sd": 0.65
+  },
+  "sampler": "blocked_asis_median_fields",
+  "implementation_package": "package.mcmc",
+  "model": {
+    "mu_prior": {
+      "rho0": 300.0,
+      "p_rho": 0.5,
+      "tau0": 15.0,
+      "p_tau": 0.5
+    },
+    "logsigma_prior": {
+      "rho0": 300.0,
+      "p_rho": 0.5,
+      "tau0": 0.5,
+      "p_tau": 0.5
+    },
+    "mu_intercept": 33.61892296215212,
+    "logsigma_intercept": 1.378891506302074,
+    "response_units": "degC",
+    "coordinate_units": "km"
+  },
+  "seed": 0,
+  "dataset": "France",
+  "paper_retained_per_chain": 5000,
+  "extension": {
+    "check_every": 1000,
+    "maximum_samples": 10000,
+    "rhat_limit": 1.01,
+    "ess_bulk_min": 400,
+    "ess_tail_min": 400,
+    "scope": "All sampler coordinates and both mesh fields"
+  }
+}

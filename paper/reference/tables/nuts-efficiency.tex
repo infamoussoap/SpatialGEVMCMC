@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{
+Median bulk and tail ESS per second within each reported natural-scale or
+derived-quantity group; $n$ is the number of quantities. Ratios are LR-S-HMC
+divided by NUTS, using whole-job elapsed time. Ratios using retained-phase
+sampling time differ by at most 0.1 at the reported precision.
+These are observed efficiency summaries,
+not a benchmark at established matched posterior accuracy.
+}
+\label{tab:nuts-efficiency}
+\begin{tabular*}{\linewidth}
+{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Group & $n$ & \shortstack{LR-S-HMC\\bulk} & \shortstack{LR-S-HMC\\tail} & \shortstack{NUTS\\bulk} & \shortstack{NUTS\\tail} & \shortstack{Bulk\\ratio} & \shortstack{Tail\\ratio}\\
+\midrule
+Hyperparameters & 5 & 83.37 & 79.61 & 2.21 & 2.76 & 37.8 & 28.9\\
+Station $\mu$ & 277 & 174.90 & 180.29 & 15.85 & 8.91 & 11.0 & 20.2\\
+Station $\eta$ & 277 & 175.84 & 182.41 & 15.69 & 9.00 & 11.2 & 20.3\\
+Station $z_{100}$ & 277 & 180.41 & 182.43 & 15.77 & 8.88 & 11.4 & 20.5\\
+Network functionals & 2 & 180.57 & 169.25 & 14.63 & 8.85 & 12.3 & 19.1\\
+\bottomrule
+\end{tabular*}
+\end{table}

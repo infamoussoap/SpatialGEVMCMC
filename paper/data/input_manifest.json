@@ -1,0 +1,104 @@
+{
+  "UK": {
+    "stations": 3177,
+    "observed_maxima": 64190,
+    "mesh_vertices": 1337,
+    "source_csv_sha256": "15b7fce8270b85879e4312901c90dc491e7c2fdd4f920bfaca5e30516ac3e524",
+    "mesh_sha256": "7d0d4be7294ee230bd04db9947e0e91ed61549fd9d4c9658f4e4bf487d514e69",
+    "stations_sha256": "082832c06baa184890002223b06f8de01156cb9f9a5e332279449a61c74040f9",
+    "excluded_station_years": [],
+    "selection": {
+      "first_year": 1996,
+      "last_year": 2025,
+      "minimum_valid_day_fraction": 0.7,
+      "minimum_accepted_years": 10,
+      "Canada": {
+        "positive_annual_maxima_only": true,
+        "station_identifier": "fixed_station_id",
+        "valid_days": "Sum of ECCC DAYS_WITH_VALID_SNOWFALL across available months"
+      },
+      "France": {
+        "accepted_quality_codes": [
+          0,
+          1
+        ],
+        "station_identifier": "station_id"
+      },
+      "UK": {
+        "qc_version": 1,
+        "daily_observation_day_count": 1,
+        "finite_nonnegative_rainfall_only": true,
+        "duplicate_dates": "One valid day for coverage; maximum over valid records",
+        "station_identifier": "src_id"
+      }
+    }
+  },
+  "France": {
+    "stations": 2550,
+    "observed_maxima": 57493,
+    "mesh_vertices": 2500,
+    "source_csv_sha256": "081ff8633d3097096950ee6a9835a6b27a4d9330cafc8881cc2dfc2b44ba4da4",
+    "mesh_sha256": "1e4060019115ca1512391401ce6564848818624afa20dde0ba736cc0b7db0577",
+    "stations_sha256": "d1bb6eb9aae6c2be21a93244a8e4c2e1ccd3da86555c99a25fa74f42ae3a302e",
+    "excluded_station_years": [],
+    "selection": {
+      "first_year": 1996,
+      "last_year": 2025,
+      "minimum_valid_day_fraction": 0.7,
+      "minimum_accepted_years": 10,
+      "Canada": {
+        "positive_annual_maxima_only": true,
+        "station_identifier": "fixed_station_id",
+        "valid_days": "Sum of ECCC DAYS_WITH_VALID_SNOWFALL across available months"
+      },
+      "France": {
+        "accepted_quality_codes": [
+          0,
+          1
+        ],
+        "station_identifier": "station_id"
+      },
+      "UK": {
+        "qc_version": 1,
+        "daily_observation_day_count": 1,
+        "finite_nonnegative_rainfall_only": true,
+        "duplicate_dates": "One valid day for coverage; maximum over valid records",
+        "station_identifier": "src_id"
+      }
+    }
+  },
+  "Canada": {
+    "stations": 819,
+    "observed_maxima": 13954,
+    "mesh_vertices": 3951,
+    "source_csv_sha256": "8a48bc0752bd2e4d122ab7691323ec51d219c2b3578d128772804b72b6874e12",
+    "mesh_sha256": "f01a18a59d86f9459406116e556a2118a4f7b241534897e3d06413fb1be00709",
+    "stations_sha256": "33728e39d9376099df75e95c1f508a2454dee91da61af7db67de7ed5362c3c89",
+    "excluded_station_years": [],
+    "selection": {
+      "first_year": 1996,
+      "last_year": 2025,
+      "minimum_valid_day_fraction": 0.7,
+      "minimum_accepted_years": 10,
+      "Canada": {
+        "positive_annual_maxima_only": true,
+        "station_identifier": "fixed_station_id",
+        "valid_days": "Sum of ECCC DAYS_WITH_VALID_SNOWFALL across available months"
+      },
+      "France": {
+        "accepted_quality_codes": [
+          0,
+          1
+        ],
+        "station_identifier": "station_id"
+      },
+      "UK": {
+        "qc_version": 1,
+        "daily_observation_day_count": 1,
+        "finite_nonnegative_rainfall_only": true,
+        "duplicate_dates": "One valid day for coverage; maximum over valid records",
+        "station_identifier": "src_id"
+      }
+    }
+  }
+}

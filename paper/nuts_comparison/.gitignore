@@ -1,0 +1,13 @@
+rlib/
+stan_model_cache/
+stan_bridge_build/
+__pycache__/
+/mcmc/
+/rstan_full/
+/pilots/
+/comparison/
+/*.npz
+/*.csv
+/*.json
+/*.png
+/*.pdf

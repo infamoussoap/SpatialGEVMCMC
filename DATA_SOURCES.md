@@ -1,5 +1,32 @@
 # Data sources and conditions
 
+## Experiments in arXiv:2611.40183v1
+
+The paper reproduction inputs are in `paper/data/clean_data/` and
+`paper/mesh/`. The UK and Canadian inputs use the providers and terms
+below. The archived station exclusions in the section on Canadian
+snowfall describe the earlier replication bundle. The paper cohorts,
+selection rules, file hashes, and optional raw download and preparation
+commands are documented with the new inputs.
+[Paper observation preparation](paper/data/README.md)
+
+The French inputs contain annual maxima of daily maximum shelter
+temperature (TX, degrees Celsius) over 1996–2025, aggregated from the
+daily files published by Météo-France. The selected cohort uses quality
+codes 0 and 1 and covers metropolitan France including Corsica. The
+source catalogue uses the Etalab Open Licence 2.0. Cite Météo-France,
+*Données climatologiques de base – quotidiennes*, snapshot retrieved
+25 October 2026.
+[Dataset record](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-quotidiennes)
+[Etalab Open Licence 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/)
+
+Canada’s raw monthly observations can be downloaded from ECCC GeoMet.
+[GeoMet monthly climate summaries](https://api.weather.gc.ca/collections/climate-monthly)
+
+The fixed French mesh uses EPSG:2154 in kilometers. The regional workflow
+uses separately sourced administrative and hydrographic polygons.
+[Regional source versions and processing](paper/experiments/README.md)
+
 ## UK rainfall
 
 The finalized UK CSV contains annual maxima of daily rainfall for
@@ -37,10 +64,10 @@ acceptance under the source agreement. Data are supplied without a
 warranty of completeness, quality, or accuracy. The source agreement,
 including its liability and responsible-use provisions, governs use.
 
-The coordinate-fixed, nonzero annual aggregation is supplied exactly as
-used. The model excludes station histories `8101002_01` and `8204195_01`;
-the station tables and audits document this. The original monthly download
-and full extraction/preprocessing code are not included.
+The earlier bundle contains a separate aggregation of nonzero annual
+maxima with fixed station coordinates. That model excludes station
+histories `8101002_01` and `8204195_01`, as documented in the station
+tables and audits.
 
 ## Meshes and geometry
 

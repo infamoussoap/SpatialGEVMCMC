@@ -1,0 +1,105 @@
+{
+  "dataset": "Canada",
+  "completed_utc": "2026-10-27T20:34:07.346996+00:00",
+  "fit": {
+    "mu": 40.05160494043959,
+    "sigma": 26.13481855658606,
+    "xi": 0.12098990647120121,
+    "log_sigma": 3.2632684695957717,
+    "log_likelihood": -68511.78933697037
+  },
+  "candidate_offsets": {
+    "mu_intercept": 40.05160494043959,
+    "logsigma_intercept": 3.2632684695957717
+  },
+  "specification": {
+    "model": "Constant location, scale and shape pooled GEV",
+    "observations": "load_target(country).data.values",
+    "weighting": "Each retained observed station-year has weight one",
+    "likelihood": "Exact supported GEV likelihood; no continuation",
+    "estimation": "Constrained multistart maximum likelihood",
+    "shape_search_bounds": [
+      -0.95,
+      2.0
+    ],
+    "shape_bound_check": "Accepted optimum strictly inside bounds",
+    "shape_start_values": [
+      -0.3,
+      0.0,
+      0.2
+    ],
+    "spatial_shape_prior_changed": false,
+    "response_units": "cm",
+    "stations": 819,
+    "observed_maxima": 13954,
+    "valid_zero_values_retained": 0,
+    "preprocessing": {
+      "first_year": 1996,
+      "last_year": 2025,
+      "minimum_valid_day_fraction": 0.7,
+      "minimum_accepted_years": 10,
+      "Canada": {
+        "positive_annual_maxima_only": true,
+        "station_identifier": "fixed_station_id",
+        "valid_days": "Sum of ECCC DAYS_WITH_VALID_SNOWFALL across available months"
+      },
+      "France": {
+        "accepted_quality_codes": [
+          0,
+          1
+        ],
+        "station_identifier": "station_id"
+      },
+      "UK": {
+        "qc_version": 1,
+        "daily_observation_day_count": 1,
+        "finite_nonnegative_rainfall_only": true,
+        "duplicate_dates": "One valid day for coverage; maximum over valid records",
+        "station_identifier": "src_id"
+      }
+    }
+  },
+  "diagnostics": {
+    "optimizer_success": true,
+    "gradient_max_abs_standardized_mean_nll": 1.2737567037421167e-07,
+    "minimum_support": 0.8155088796950543,
+    "n_starts": 3,
+    "n_valid_starts": 3,
+    "optimizer_iterations": 9,
+    "scipy_shape_c": -0.12098990647120121,
+    "independent_logpdf_max_abs_error": 2.6645352591003757e-15,
+    "independent_log_likelihood_abs_error": 0.0,
+    "all_observations_finite": true
+  },
+  "provenance": {
+    "selected_values_sha256": "903ca44a835ea7fc7f66f04826009191a1bed810981f5770d585b91b720b935d",
+    "selected_station_index_sha256": "1da7cf80a2f7f8fd51f73e52af1c59851f170ae17b55e4edf5f713a9c2e21233",
+    "selected_station_ids_sha256": "404d7764b3cdffb3a284300109d648aadd762f96ab09ee3aa47e0c05a6506b26",
+    "source_csv": "data/clean_data/Canada/annual_maxima.csv",
+    "source_csv_sha256": "8a48bc0752bd2e4d122ab7691323ec51d219c2b3578d128772804b72b6874e12",
+    "mesh_sha256": "f01a18a59d86f9459406116e556a2118a4f7b241534897e3d06413fb1be00709",
+    "stations_sha256": "33728e39d9376099df75e95c1f508a2454dee91da61af7db67de7ed5362c3c89",
+    "original_model_fingerprint": "17408a17130280f7096623c77848fde3a09b5d2a4af82b778d9696b11f0888c6",
+    "old_offsets": {
+      "mu_intercept": 33.917807,
+      "logsigma_intercept": 3.25422
+    },
+    "configuration_sha256": {
+      "Canada_mcmc.json": "2223a706eba41c7ec92789f8400542cea870f4178af5ae6dfc7975e611b05ad1",
+      "Canada_l_mq.json": "85e15da4f47433ec5dff6a9b3218bbe7adb37b262d164fe42508ce1e58ae70b9"
+    }
+  },
+  "software": {
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "fitter": "data/scripts/France/fit_pooled_gev.py",
+    "fitter_sha256": "7d297c3a627f4b0e988ba1653cc69e4ec72ffc630c773ebcb065d0a5cf11671f",
+    "runner_sha256": "f757afaf0879b662eae2fa643c65b197cfba1f8a0f7e378ca4aeffbb602562a3"
+  },
+  "timing": {
+    "pooled_fit_s": 0.007151708996389061,
+    "target_load_and_fit_s": 9.832960875006393
+  },
+  "configuration_files_modified": false
+}

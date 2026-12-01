@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Discarded adaptation schedule and frozen block angles, shared across chains and retained continuations.}
+\label{tab:sampler_tuning}\label{tab:frozen-angles}
+\begin{tabular}{lrrr}
+\toprule
+ & UK & France & Canada\\
+\midrule
+Reference updates & 1,000; 2,000 & 1,000; 2,000 &
+ \shortstack{1,000; 2,000;\\3,000; 4,000}\\
+Angle freeze iteration & 2,500 & 2,500 & 4,500\\
+Split steps per block & 6 & 6 & 8\\
+Frozen field/shape angle & $90^\circ$ & $90^\circ$ & $90^\circ$\\
+Frozen hyperparameter angle & $90^\circ$ & $90^\circ$ & $74.955^\circ$\\
+\bottomrule
+\end{tabular}
+\end{table}

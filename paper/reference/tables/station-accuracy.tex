@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Network mean absolute standardized errors in station field means, return-level means, and 95\% return-level endpoints. $L,U$ count stations whose corresponding reference tail content exceeds 0.05. $S_\mu<0.9$ counts underdispersed location marginals.}
+\label{tab:station-accuracy}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Dataset & Method & $\mu$ & $\eta$ & $z_{100}$ & $q_{.025}$ & $q_{.975}$ & $L$ & $U$ & $S_\mu<.9$\\
+\midrule
+UK & L-MQ & 0.012 & 0.126 & 0.111 & 0.114 & 0.156 & 0 & 6 & 0\\
+UK & L-MQ-TMC & 0.006 & 0.006 & 0.006 & 0.023 & 0.038 & 0 & 0 & 0\\
+France & L-MQ & 0.039 & 0.254 & 0.194 & 0.215 & 0.320 & 0 & 664 & 0\\
+France & L-MQ-TMC & 0.007 & 0.009 & 0.009 & 0.050 & 0.105 & 0 & 0 & 0\\
+Canada & L-MQ & 0.033 & 0.241 & 0.209 & 0.186 & 0.358 & 0 & 282 & 52\\
+Canada & L-MQ-TMC & 0.008 & 0.008 & 0.012 & 0.031 & 0.106 & 0 & 0 & 52\\
+\bottomrule
+\end{tabular}
+\end{table}

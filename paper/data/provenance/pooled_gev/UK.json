@@ -1,0 +1,105 @@
+{
+  "dataset": "UK",
+  "completed_utc": "2026-10-27T20:33:55.181489+00:00",
+  "fit": {
+    "mu": 32.91643966946051,
+    "sigma": 10.859217307718954,
+    "xi": 0.12970574904148338,
+    "log_sigma": 2.3850142407961066,
+    "log_likelihood": -259136.3326287597
+  },
+  "candidate_offsets": {
+    "mu_intercept": 32.91643966946051,
+    "logsigma_intercept": 2.3850142407961066
+  },
+  "specification": {
+    "model": "Constant location, scale and shape pooled GEV",
+    "observations": "load_target(country).data.values",
+    "weighting": "Each retained observed station-year has weight one",
+    "likelihood": "Exact supported GEV likelihood; no continuation",
+    "estimation": "Constrained multistart maximum likelihood",
+    "shape_search_bounds": [
+      -0.95,
+      2.0
+    ],
+    "shape_bound_check": "Accepted optimum strictly inside bounds",
+    "shape_start_values": [
+      -0.3,
+      0.0,
+      0.2
+    ],
+    "spatial_shape_prior_changed": false,
+    "response_units": "mm",
+    "stations": 3177,
+    "observed_maxima": 64190,
+    "valid_zero_values_retained": 0,
+    "preprocessing": {
+      "first_year": 1996,
+      "last_year": 2025,
+      "minimum_valid_day_fraction": 0.7,
+      "minimum_accepted_years": 10,
+      "Canada": {
+        "positive_annual_maxima_only": true,
+        "station_identifier": "fixed_station_id",
+        "valid_days": "Sum of ECCC DAYS_WITH_VALID_SNOWFALL across available months"
+      },
+      "France": {
+        "accepted_quality_codes": [
+          0,
+          1
+        ],
+        "station_identifier": "station_id"
+      },
+      "UK": {
+        "qc_version": 1,
+        "daily_observation_day_count": 1,
+        "finite_nonnegative_rainfall_only": true,
+        "duplicate_dates": "One valid day for coverage; maximum over valid records",
+        "station_identifier": "src_id"
+      }
+    }
+  },
+  "diagnostics": {
+    "optimizer_success": true,
+    "gradient_max_abs_standardized_mean_nll": 2.2218281995568626e-07,
+    "minimum_support": 0.7382234701547767,
+    "n_starts": 3,
+    "n_valid_starts": 3,
+    "optimizer_iterations": 7,
+    "scipy_shape_c": -0.12970574904148338,
+    "independent_logpdf_max_abs_error": 3.552713678800501e-15,
+    "independent_log_likelihood_abs_error": 2.9103830456733704e-11,
+    "all_observations_finite": true
+  },
+  "provenance": {
+    "selected_values_sha256": "9e1c126ca3c6bc7e9cdc96cda7284fd4d143109a85db76d0f75093f0cb5da372",
+    "selected_station_index_sha256": "efc8bff745437a416c5700dcd3e5ef45ac570a7ececbef527db5b024a90ea701",
+    "selected_station_ids_sha256": "30f4fef0958486825d69afa15f73f6c6aa26dbf7c1dd35539585f6d9f26e3092",
+    "source_csv": "data/clean_data/UK/annual_maxima.csv",
+    "source_csv_sha256": "15b7fce8270b85879e4312901c90dc491e7c2fdd4f920bfaca5e30516ac3e524",
+    "mesh_sha256": "7d0d4be7294ee230bd04db9947e0e91ed61549fd9d4c9658f4e4bf487d514e69",
+    "stations_sha256": "082832c06baa184890002223b06f8de01156cb9f9a5e332279449a61c74040f9",
+    "original_model_fingerprint": "698aba69a7ed82a6cf764b08f593b94da6ee98a4146ff2197ca82fde798deec7",
+    "old_offsets": {
+      "mu_intercept": 32.958127,
+      "logsigma_intercept": 2.379545
+    },
+    "configuration_sha256": {
+      "UK_mcmc.json": "40b147404a31a3adf8ef26aac318d07264c345f09a8ac944e70c2321077b73ee",
+      "UK_l_mq.json": "4df9414a171490c448e847ccbeb84076b6f633d23ff585287fd7bf0effd43eb0"
+    }
+  },
+  "software": {
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "fitter": "data/scripts/France/fit_pooled_gev.py",
+    "fitter_sha256": "7d297c3a627f4b0e988ba1653cc69e4ec72ffc630c773ebcb065d0a5cf11671f",
+    "runner_sha256": "f757afaf0879b662eae2fa643c65b197cfba1f8a0f7e378ca4aeffbb602562a3"
+  },
+  "timing": {
+    "pooled_fit_s": 0.014083041984122247,
+    "target_load_and_fit_s": 0.9290866249939427
+  },
+  "configuration_files_modified": false
+}

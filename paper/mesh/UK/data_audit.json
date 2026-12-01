@@ -1,0 +1,31 @@
+{
+  "dataset": "UK",
+  "stations": 3177,
+  "observed_maxima": 64190,
+  "zero_maxima_retained": 0,
+  "negative_maxima_retained": 0,
+  "all_zero_stations_retained": 0,
+  "constant_stations_with_multiple_blocks": 0,
+  "min_blocks_per_station": 10,
+  "max_blocks_per_station": 30,
+  "response_min": 11.0,
+  "response_max": 501.0,
+  "automatic_quality_filtering": false,
+  "minimum_valid_day_fraction": 0.7,
+  "minimum_accepted_years": 10,
+  "first_year": 1996,
+  "last_year": 2025,
+  "mesh_vertices": 1337,
+  "geometry_unchanged": true,
+  "quality_control": {
+    "qc_version": 1,
+    "daily_observation_day_count": 1,
+    "finite_nonnegative_rainfall_only": true,
+    "duplicate_dates": "One valid day for coverage; maximum over valid records",
+    "station_identifier": "src_id"
+  },
+  "primary_annual_blocks": 72908,
+  "minimum_observed_coverage": 0.7021857923497268,
+  "source_csv": "data/clean_data/UK/annual_maxima.csv",
+  "prepared_utc": "2026-10-25T20:36:54.050497+00:00"
+}

@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Numerical fit checks. Gradient is the marginal objective gradient norm; curvature compares two finite-difference step sizes. Factor error is the conditional precision factorization residual. Support is the minimum $1+\xi(y-\mu)e^{-\eta}$ at the conditional mode. Final regularization is zero for all fits.}
+\label{tab:fit-checks}
+\begin{tabular}{lrrrr}
+\toprule
+Dataset & Gradient & Curvature & Factor error & Support\\
+\midrule
+UK & 1.49e-04 & 2.18e-06 & 4.11e-16 & 0.846\\
+France & 1.05e-04 & 2.23e-06 & 3.37e-16 & 0.138\\
+Canada & 6.35e-05 & 1.00e-05 & 3.18e-16 & 0.948\\
+\bottomrule
+\end{tabular}
+\end{table}

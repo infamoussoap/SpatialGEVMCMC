@@ -1,0 +1,11 @@
+numpy==2.4.6
+scipy==1.17.1
+numba==0.65.1
+pandas==2.3.3
+pyproj==3.7.2
+jax==0.10.1
+jaxlib==0.10.1
+matplotlib==3.10.9
+arviz==1.2.0
+xarray==2026.4.0
+pytest==9.1.1

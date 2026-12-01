@@ -1,0 +1,334 @@
+// Keep Stan's native sampler and RNG alive across diagnostic checkpoints.
+#include <RcppEigen.h>
+#include <rstan/io/rlist_ref_var_context.hpp>
+#include <stan/services/util/create_rng.hpp>
+#include <stan/services/util/initialize.hpp>
+#include <stan/mcmc/hmc/nuts/adapt_dense_e_nuts.hpp>
+#include <stan/model/hessian.hpp>
+#include <stan/services/sample/hmc_nuts_dense_e_adapt.hpp>
+#include <iomanip>
+#include <memory>
+#include <sstream>
+
+namespace edinburgh_bridge {
+
+class ChainLogger : public stan::callbacks::logger {
+ public:
+  explicit ChainLogger(unsigned int chain) : chain_(chain) {}
+
+  void info(const std::string& message) override { print(message); }
+  void info(const std::stringstream& message) override { print(message.str()); }
+  void warn(const std::string& message) override { print(message); }
+  void warn(const std::stringstream& message) override { print(message.str()); }
+  void error(const std::string& message) override { print(message); }
+  void error(const std::stringstream& message) override { print(message.str()); }
+  void fatal(const std::string& message) override { print(message); }
+  void fatal(const std::stringstream& message) override { print(message.str()); }
+
+ private:
+  unsigned int chain_;
+
+  void print(const std::string& message) {
+    Rcpp::Rcout << "Chain " << chain_ << ": " << message << std::endl;
+  }
+};
+
+class Runner {
+ public:
+  Runner(Rcpp::List data, unsigned int seed, unsigned int chain,
+         int warmup, int depth, bool initialize = true,
+         Rcpp::Nullable<Rcpp::List> initial = R_NilValue,
+         Rcpp::Nullable<Rcpp::NumericMatrix> inverse_metric = R_NilValue)
+      : data_(data), context_(data_), model_(context_, seed, &Rcpp::Rcout),
+        rng_(stan::services::util::create_rng(seed, chain)),
+        sampler_(model_, rng_), sample_(Eigen::VectorXd::Zero(
+            model_.num_params_r()), 0.0, 0.0), logger_(chain), seed_(seed),
+        chain_(chain), warmup_(warmup), depth_(depth), warmup_done_(0),
+        sampling_done_(0), adapting_(false) {
+    if (warmup < 1 || depth < 1) {
+      Rcpp::stop("Warmup and maximum tree depth must be positive");
+    }
+
+    Eigen::MatrixXd metric = Eigen::MatrixXd::Identity(
+        model_.num_params_r(), model_.num_params_r());
+    if (inverse_metric.isNotNull()) {
+      metric = Rcpp::as<Eigen::MatrixXd>(Rcpp::NumericMatrix(inverse_metric));
+      if (metric.rows() != model_.num_params_r() ||
+          metric.cols() != model_.num_params_r() || !metric.allFinite() ||
+          !metric.isApprox(metric.transpose()) ||
+          metric.llt().info() != Eigen::Success) {
+        Rcpp::stop("Initial inverse metric must be finite, symmetric and SPD");
+      }
+    }
+    sampler_.set_metric(metric);
+    sampler_.set_nominal_stepsize(1.0);
+    sampler_.set_stepsize_jitter(0.0);
+    sampler_.set_max_depth(depth_);
+    sampler_.get_stepsize_adaptation().set_mu(std::log(10.0));
+    sampler_.get_stepsize_adaptation().set_delta(0.995);
+    sampler_.get_stepsize_adaptation().set_gamma(0.05);
+    sampler_.get_stepsize_adaptation().set_kappa(0.75);
+    sampler_.get_stepsize_adaptation().set_t0(10.0);
+
+    if (initialize) {
+      Rcpp::List supplied = initial.isNotNull() ? Rcpp::List(initial)
+                                                : Rcpp::List::create();
+      rstan::io::rlist_ref_var_context init_context(supplied);
+      stan::callbacks::writer init_writer;
+      std::vector<double> initial = stan::services::util::initialize(
+          model_, init_context, rng_, 2.0, true, logger_, init_writer);
+      Eigen::Map<Eigen::VectorXd> q(initial.data(), initial.size());
+      sample_ = stan::mcmc::sample(q, 0.0, 0.0);
+      sampler_.set_window_params(warmup_, 75, 50, 25, logger_);
+      sampler_.engage_adaptation();
+      sampler_.z().q = q;
+      sampler_.init_stepsize(logger_);
+      adapting_ = true;
+    }
+  }
+
+  Rcpp::NumericMatrix advance(int iterations) {
+    if (iterations < 1) Rcpp::stop("Iterations must be positive");
+    if (adapting_ && warmup_done_ + iterations > warmup_) {
+      Rcpp::stop("Finish warmup before advancing retained sampling");
+    }
+
+    int dimension = model_.num_params_r();
+    Rcpp::NumericMatrix result(iterations, dimension + 7);
+    for (int i = 0; i < iterations; ++i) {
+      Rcpp::checkUserInterrupt();
+      sample_ = sampler_.transition(sample_, logger_);
+
+      std::vector<double> diagnostic;
+      sample_.get_sample_params(diagnostic);
+      sampler_.get_sampler_params(diagnostic);
+      std::vector<double> q(sample_.cont_params().data(),
+                            sample_.cont_params().data() + dimension);
+      std::vector<int> discrete;
+      std::vector<double> constrained;
+      model_.write_array(rng_, q, discrete, constrained, true, true,
+                         &Rcpp::Rcout);
+      if (constrained.size() != static_cast<size_t>(dimension)) {
+        Rcpp::stop("This bridge expects only unconstrained real parameters");
+      }
+
+      for (int j = 0; j < dimension; ++j) result(i, j) = constrained[j];
+      for (int j = 0; j < 7; ++j) result(i, dimension + j) = diagnostic[j];
+      if (adapting_) ++warmup_done_; else ++sampling_done_;
+    }
+
+    result.attr("dimnames") = Rcpp::List::create(R_NilValue, names());
+    return result;
+  }
+
+  void freeze() {
+    if (!adapting_) return;
+    if (warmup_done_ != warmup_) {
+      Rcpp::stop("All requested warmup iterations must finish before freezing");
+    }
+
+    sampler_.disengage_adaptation();
+    adapting_ = false;
+  }
+
+  Rcpp::List checkpoint() {
+    std::ostringstream rng_state;
+    rng_state << rng_;
+    return Rcpp::List::create(
+        Rcpp::Named("format_version") = 2,
+        Rcpp::Named("metric") = "dense_e",
+        Rcpp::Named("adapt_delta") =
+            sampler_.get_stepsize_adaptation().get_delta(),
+        Rcpp::Named("seed") = seed_, Rcpp::Named("chain_id") = chain_,
+        Rcpp::Named("warmup") = warmup_, Rcpp::Named("maxdepth") = depth_,
+        Rcpp::Named("warmup_done") = warmup_done_,
+        Rcpp::Named("sampling_done") = sampling_done_,
+        Rcpp::Named("adapting") = adapting_,
+        Rcpp::Named("resume_supported") = !adapting_,
+        Rcpp::Named("q") = Rcpp::wrap(sample_.cont_params()),
+        Rcpp::Named("log_probability") = sample_.log_prob(),
+        Rcpp::Named("accept_stat") = sample_.accept_stat(),
+        Rcpp::Named("inverse_metric") = Rcpp::wrap(sampler_.z().inv_e_metric_),
+        Rcpp::Named("step_size") = sampler_.get_nominal_stepsize(),
+        Rcpp::Named("rng_state") = rng_state.str());
+  }
+
+  void restore(Rcpp::List checkpoint) {
+    if (Rcpp::as<int>(checkpoint["format_version"]) != 2 ||
+        Rcpp::as<std::string>(checkpoint["metric"]) != "dense_e" ||
+        !Rcpp::as<bool>(checkpoint["resume_supported"]) ||
+        Rcpp::as<bool>(checkpoint["adapting"])) {
+      Rcpp::stop("Only frozen production checkpoints can be resumed exactly");
+    }
+
+    Eigen::VectorXd q = Rcpp::as<Eigen::VectorXd>(checkpoint["q"]);
+    Eigen::MatrixXd metric = Rcpp::as<Eigen::MatrixXd>(
+        checkpoint["inverse_metric"]);
+    double step = Rcpp::as<double>(checkpoint["step_size"]);
+    if (q.size() != model_.num_params_r() || metric.rows() != q.size() ||
+        metric.cols() != q.size() || !q.allFinite() || !metric.allFinite() ||
+        !metric.isApprox(metric.transpose()) ||
+        metric.llt().info() != Eigen::Success ||
+        !std::isfinite(step) || step <= 0) {
+      Rcpp::stop("Invalid frozen checkpoint state");
+    }
+
+    std::istringstream rng_state(Rcpp::as<std::string>(checkpoint["rng_state"]));
+    rng_state >> rng_;
+    if (rng_state.fail()) Rcpp::stop("Cannot restore Stan RNG state");
+    sampler_.set_metric(metric);
+    sampler_.set_nominal_stepsize(step);
+    sampler_.z().q = q;
+    sample_ = stan::mcmc::sample(q,
+        Rcpp::as<double>(checkpoint["log_probability"]),
+        Rcpp::as<double>(checkpoint["accept_stat"]));
+    warmup_done_ = Rcpp::as<int>(checkpoint["warmup_done"]);
+    sampling_done_ = Rcpp::as<int>(checkpoint["sampling_done"]);
+    adapting_ = false;
+  }
+
+ private:
+  Rcpp::List data_;
+  rstan::io::rlist_ref_var_context context_;
+  stan_model model_;
+  boost::ecuyer1988 rng_;
+  stan::mcmc::adapt_dense_e_nuts<stan_model, boost::ecuyer1988> sampler_;
+  stan::mcmc::sample sample_;
+  ChainLogger logger_;
+  unsigned int seed_, chain_;
+  int warmup_, depth_, warmup_done_, sampling_done_;
+  bool adapting_;
+
+  Rcpp::CharacterVector names() {
+    std::vector<std::string> parameter_names;
+    model_.constrained_param_names(parameter_names, false, false);
+    for (auto& name : parameter_names) {
+      size_t dot = name.find('.');
+      if (dot != std::string::npos) {
+        name[dot] = '[';
+        for (size_t i = dot + 1; i < name.size(); ++i) {
+          if (name[i] == '.') name[i] = ',';
+        }
+        name += ']';
+      }
+    }
+
+    std::vector<std::string> diagnostic_names;
+    sample_.get_sample_param_names(diagnostic_names);
+    sampler_.get_sampler_param_names(diagnostic_names);
+    parameter_names.insert(parameter_names.end(), diagnostic_names.begin(),
+                            diagnostic_names.end());
+    return Rcpp::wrap(parameter_names);
+  }
+};
+
+}  // namespace edinburgh_bridge
+
+// [[Rcpp::export]]
+SEXP stan_bridge_init(Rcpp::List data, unsigned int seed,
+                      unsigned int chain_id, int warmup = 3000,
+                      int maxdepth = 10,
+                      Rcpp::Nullable<Rcpp::List> initial = R_NilValue,
+                      Rcpp::Nullable<Rcpp::NumericMatrix> inverse_metric =
+                          R_NilValue) {
+  return Rcpp::XPtr<edinburgh_bridge::Runner>(new edinburgh_bridge::Runner(
+      data, seed, chain_id, warmup, maxdepth, true, initial, inverse_metric),
+      true);
+}
+
+// [[Rcpp::export]]
+Rcpp::List stan_bridge_hessian(Rcpp::List data, Eigen::VectorXd q) {
+  rstan::io::rlist_ref_var_context context(data);
+  stan_model model(context, 0, &Rcpp::Rcout);
+  if (q.size() != model.num_params_r() || !q.allFinite()) {
+    Rcpp::stop("Invalid unconstrained point for the Stan Hessian");
+  }
+  double value;
+  Eigen::VectorXd gradient;
+  Eigen::MatrixXd hessian;
+  stan::model::hessian(model, q, value, gradient, hessian, &Rcpp::Rcout);
+  return Rcpp::List::create(Rcpp::Named("log_density") = value,
+      Rcpp::Named("gradient") = gradient, Rcpp::Named("hessian") = hessian,
+      Rcpp::Named("jacobian") = true);
+}
+
+namespace edinburgh_bridge {
+
+class MatrixWriter : public stan::callbacks::writer {
+ public:
+  std::vector<std::string> header;
+  std::vector<std::vector<double> > rows;
+
+  void operator()(const std::vector<std::string>& value) override {
+    header = value;
+  }
+  void operator()(const std::vector<double>& value) override {
+    rows.push_back(value);
+  }
+
+  Rcpp::NumericMatrix matrix() {
+    Rcpp::NumericMatrix result(rows.size(), header.size());
+    for (size_t i = 0; i < rows.size(); ++i) {
+      if (rows[i].size() != header.size()) {
+        Rcpp::stop("Incomplete Stan service row");
+      }
+      for (size_t j = 0; j < header.size(); ++j) result(i, j) = rows[i][j];
+    }
+    result.attr("dimnames") = Rcpp::List::create(R_NilValue,
+                                                Rcpp::wrap(header));
+    return result;
+  }
+};
+
+}  // namespace edinburgh_bridge
+
+// [[Rcpp::export]]
+Rcpp::NumericMatrix stan_bridge_service(Rcpp::List data, Rcpp::List initial,
+    Eigen::MatrixXd inverse_metric, unsigned int seed, unsigned int chain_id,
+    int warmup = 150, int samples = 20, int maxdepth = 6) {
+  rstan::io::rlist_ref_var_context context(data), init_context(initial);
+  Rcpp::List metric = Rcpp::List::create(
+      Rcpp::Named("inv_metric") = Rcpp::wrap(inverse_metric));
+  rstan::io::rlist_ref_var_context metric_context(metric);
+  stan_model model(context, seed, &Rcpp::Rcout);
+  edinburgh_bridge::ChainLogger logger(chain_id);
+  edinburgh_bridge::MatrixWriter writer;
+  stan::callbacks::writer init_writer, diagnostics;
+  stan::callbacks::interrupt interrupt;
+  int result = stan::services::sample::hmc_nuts_dense_e_adapt(model,
+      init_context, metric_context, seed, chain_id, 2.0, warmup, samples, 1,
+      true, 0, 1.0, 0.0, maxdepth, 0.995, 0.05, 0.75, 10.0, 75, 50, 25,
+      interrupt, logger, init_writer, writer, diagnostics);
+  if (result != 0) Rcpp::stop("Stan dense NUTS service returned an error");
+  return writer.matrix();
+}
+
+// [[Rcpp::export]]
+Rcpp::NumericMatrix stan_bridge_advance(SEXP pointer, int iterations) {
+  Rcpp::XPtr<edinburgh_bridge::Runner> runner(pointer);
+  return runner->advance(iterations);
+}
+
+// [[Rcpp::export]]
+Rcpp::List stan_bridge_freeze(SEXP pointer) {
+  Rcpp::XPtr<edinburgh_bridge::Runner> runner(pointer);
+  runner->freeze();
+  return runner->checkpoint();
+}
+
+// [[Rcpp::export]]
+Rcpp::List stan_bridge_checkpoint(SEXP pointer) {
+  Rcpp::XPtr<edinburgh_bridge::Runner> runner(pointer);
+  return runner->checkpoint();
+}
+
+// [[Rcpp::export]]
+SEXP stan_bridge_restore(Rcpp::List data, Rcpp::List checkpoint) {
+  std::unique_ptr<edinburgh_bridge::Runner> runner(new edinburgh_bridge::Runner(
+      data, Rcpp::as<unsigned int>(checkpoint["seed"]),
+      Rcpp::as<unsigned int>(checkpoint["chain_id"]),
+      Rcpp::as<int>(checkpoint["warmup"]),
+      Rcpp::as<int>(checkpoint["maxdepth"]), false));
+  runner->restore(checkpoint);
+  return Rcpp::XPtr<edinburgh_bridge::Runner>(runner.release(), true);
+}

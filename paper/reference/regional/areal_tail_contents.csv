@@ -1,0 +1,94 @@
+country,functional,quantity_id,quantity,region_id,method,q025,q975,L,U,interval_content,K,lower_flag,upper_flag
+UK,area_average,area_average:scotland,Scotland,scotland,MQ,93.54696227400616,96.4652252758006,0.00036,0.24336,0.75628,0.47274,False,True
+UK,area_average,area_average:scotland,Scotland,scotland,TAYLOR_THIRD,94.45944262719622,97.42989940346095,0.02448,0.02884,0.94668,0.011539999999999995,False,False
+UK,area_average,area_average:scotland,Scotland,scotland,VBC,94.45133048847777,97.42144511364783,0.02344,0.02936,0.9472,0.015880000000000005,False,False
+UK,area_average,area_average:england,England,england,MQ,78.74450965777537,80.18502863359339,0.00284,0.14052,0.85664,0.33502999999999994,False,True
+UK,area_average,area_average:england,England,england,TAYLOR_THIRD,79.05677908390071,80.5069811314188,0.02532,0.02728,0.9474,0.012770000000000059,False,False
+UK,area_average,area_average:england,England,england,VBC,79.05610408451257,80.5062914581462,0.02524,0.02744,0.94732,0.013380000000000059,False,False
+UK,area_average,area_average:wales,Wales,wales,MQ,100.72210869727074,103.87223947048702,0.00736,0.08596,0.90668,0.22036999999999995,False,True
+UK,area_average,area_average:wales,Wales,wales,TAYLOR_THIRD,101.16288344686849,104.33176018481387,0.02676,0.02796,0.94528,0.009479999999999933,False,False
+UK,area_average,area_average:wales,Wales,wales,VBC,101.16176831383589,104.33063093963915,0.02656,0.02804,0.9454,0.009650000000000047,False,False
+UK,area_average,area_average:northern_ireland,Northern Ireland,northern_ireland,MQ,73.93782640442053,78.29669622686959,0.00456,0.1086,0.88684,0.27718,False,True
+UK,area_average,area_average:northern_ireland,Northern Ireland,northern_ireland,TAYLOR_THIRD,74.69121444853393,79.1276392085322,0.02628,0.02776,0.94596,0.013430000000000053,False,False
+UK,area_average,area_average:northern_ireland,Northern Ireland,northern_ireland,VBC,74.68436761972478,79.12010186044589,0.02588,0.02788,0.94624,0.015059999999999962,False,False
+UK,contrast,contrast:scotland:england,Scotland - England,scotland:england,MQ,14.157846944067572,16.92934004009814,0.00172,0.13788,0.8604,0.34590000000000004,False,True
+UK,contrast,contrast:scotland:england,Scotland - England,scotland:england,TAYLOR_THIRD,14.753761049301048,17.579472634035156,0.02324,0.0254,0.95136,0.011099999999999999,False,False
+UK,contrast,contrast:scotland:england,Scotland - England,scotland:england,VBC,14.7463624834581,17.571647002411638,0.02248,0.02616,0.95136,0.015290000000000026,False,False
+UK,contrast,contrast:scotland:wales,Scotland - Wales,scotland:wales,MQ,-9.174355354189828,-5.406093139392667,0.00824,0.08212,0.90964,0.20231999999999994,False,True
+UK,contrast,contrast:scotland:wales,Scotland - Wales,scotland:wales,TAYLOR_THIRD,-8.70896839119456,-4.896009848675547,0.02604,0.02748,0.94648,0.011179999999999968,False,False
+UK,contrast,contrast:scotland:wales,Scotland - Wales,scotland:wales,VBC,-8.715928256567409,-4.903189495423646,0.02544,0.02816,0.9464,0.013510000000000022,False,False
+UK,contrast,contrast:scotland:northern_ireland,Scotland - Northern Ireland,scotland:northern_ireland,MQ,16.431024362904566,21.389337144524248,0.02268,0.03808,0.93924,0.049899999999999944,False,False
+UK,contrast,contrast:scotland:northern_ireland,Scotland - Northern Ireland,scotland:northern_ireland,TAYLOR_THIRD,16.530169785098323,21.584715538344255,0.02732,0.02652,0.94616,0.00789999999999999,False,False
+UK,contrast,contrast:scotland:northern_ireland,Scotland - Northern Ireland,scotland:northern_ireland,VBC,16.529341745971095,21.583313609046073,0.02716,0.02656,0.94628,0.007700000000000012,False,False
+UK,contrast,contrast:england:wales,England - Wales,england:wales,MQ,-24.285375621921034,-21.35146477562205,0.04052,0.01708,0.9424,0.07081000000000004,False,False
+UK,contrast,contrast:england:wales,England - Wales,england:wales,TAYLOR_THIRD,-24.426064366912655,-21.47365736311494,0.02652,0.02484,0.94864,0.007849999999999996,False,False
+UK,contrast,contrast:england:wales,England - Wales,england:wales,VBC,-24.42564662992889,-21.473247848478266,0.02656,0.02484,0.9486,0.007949999999999999,False,False
+UK,contrast,contrast:england:northern_ireland,England - Northern Ireland,england:northern_ireland,MQ,1.1867604314701907,5.506409583873278,0.06812,0.01012,0.92176,0.17641999999999997,True,False
+UK,contrast,contrast:england:northern_ireland,England - Northern Ireland,england:northern_ireland,TAYLOR_THIRD,0.6730916552156998,5.070447962698751,0.02656,0.0274,0.94604,0.009560000000000013,False,False
+UK,contrast,contrast:england:northern_ireland,England - Northern Ireland,england:northern_ireland,VBC,0.6801252084879792,5.076744495799218,0.0268,0.02724,0.94596,0.012080000000000035,False,False
+UK,contrast,contrast:wales:northern_ireland,Wales - Northern Ireland,wales:northern_ireland,MQ,23.64694992514471,28.729588976299112,0.04996,0.0158,0.93424,0.10799000000000003,False,False
+UK,contrast,contrast:wales:northern_ireland,Wales - Northern Ireland,wales:northern_ireland,TAYLOR_THIRD,23.267284984800867,28.424143467554927,0.02792,0.02748,0.9446,0.010250000000000009,False,False
+UK,contrast,contrast:wales:northern_ireland,Wales - Northern Ireland,wales:northern_ireland,VBC,23.273795375384836,28.430142152556414,0.0282,0.0272,0.9446,0.011419999999999986,False,False
+France,area_average,area_average:ile_de_france,Île-de-France,ile_de_france,MQ,41.248243890838225,41.76053151748666,0.00248,0.13184,0.86568,0.31261,False,True
+France,area_average,area_average:ile_de_france,Île-de-France,ile_de_france,TAYLOR_THIRD,41.35177412916442,41.871860527862204,0.02552,0.02728,0.9472,0.006750000000000034,False,False
+France,area_average,area_average:ile_de_france,Île-de-France,ile_de_france,VBC,41.352735834206044,41.87283233380565,0.02588,0.02704,0.94708,0.00927,False,False
+France,area_average,area_average:centre_val_de_loire,Centre-Val de Loire,centre_val_de_loire,MQ,41.621192548807386,41.98477335472329,0.00048,0.2896,0.70992,0.5131,False,True
+France,area_average,area_average:centre_val_de_loire,Centre-Val de Loire,centre_val_de_loire,TAYLOR_THIRD,41.74552320236568,42.114764304807494,0.0238,0.02972,0.94648,0.01536000000000004,False,False
+France,area_average,area_average:centre_val_de_loire,Centre-Val de Loire,centre_val_de_loire,VBC,41.745815504218605,42.11504416570038,0.02416,0.02948,0.94636,0.014469999999999983,False,False
+France,area_average,area_average:bourgogne_franche_comte,Bourgogne-Franche-Comté,bourgogne_franche_comte,MQ,40.74132010061753,41.08958379735149,0.0002,0.32336,0.67644,0.53606,False,True
+France,area_average,area_average:bourgogne_franche_comte,Bourgogne-Franche-Comté,bourgogne_franche_comte,TAYLOR_THIRD,40.86938628369643,41.223490462567476,0.02428,0.03188,0.94384,0.01257999999999998,False,False
+France,area_average,area_average:bourgogne_franche_comte,Bourgogne-Franche-Comté,bourgogne_franche_comte,VBC,40.86965665394565,41.223772261330005,0.02432,0.03172,0.94396,0.011450000000000016,False,False
+France,area_average,area_average:normandie,Normandie,normandie,MQ,39.53863601542342,40.0635384321525,0.00036,0.2362,0.76344,0.44966999999999996,False,True
+France,area_average,area_average:normandie,Normandie,normandie,TAYLOR_THIRD,39.690473221155386,40.223746139688735,0.02052,0.03288,0.9466,0.02022999999999997,False,False
+France,area_average,area_average:normandie,Normandie,normandie,VBC,39.69214499619056,40.22537369173627,0.02116,0.03208,0.94676,0.017669999999999964,False,False
+France,area_average,area_average:hauts_de_france,Hauts-de-France,hauts_de_france,MQ,39.83718165537261,40.42108893245995,0.00076,0.24304,0.7562,0.46603,False,True
+France,area_average,area_average:hauts_de_france,Hauts-de-France,hauts_de_france,TAYLOR_THIRD,40.01353431466338,40.60953154035093,0.02512,0.0288,0.94608,0.019079999999999986,False,False
+France,area_average,area_average:hauts_de_france,Hauts-de-France,hauts_de_france,VBC,40.02606045827281,40.622613469771835,0.02992,0.02472,0.94536,0.023170000000000024,False,False
+France,area_average,area_average:grand_est,Grand Est,grand_est,MQ,40.350516048131446,40.76386807489066,0.00052,0.29996,0.69952,0.52562,False,True
+France,area_average,area_average:grand_est,Grand Est,grand_est,TAYLOR_THIRD,40.49426906981624,40.9142154330694,0.02364,0.03172,0.94464,0.02100000000000002,False,False
+France,area_average,area_average:grand_est,Grand Est,grand_est,VBC,40.49586373785244,40.915816719733776,0.02428,0.03072,0.945,0.014639999999999986,False,False
+France,area_average,area_average:pays_de_la_loire,Pays de la Loire,pays_de_la_loire,MQ,40.63428838046508,41.13171655715488,0.001,0.22728,0.77172,0.44,False,True
+France,area_average,area_average:pays_de_la_loire,Pays de la Loire,pays_de_la_loire,TAYLOR_THIRD,40.780396364220465,41.285800248309286,0.02408,0.02776,0.94816,0.012440000000000007,False,False
+France,area_average,area_average:pays_de_la_loire,Pays de la Loire,pays_de_la_loire,VBC,40.78319667070736,41.28867721440568,0.02504,0.02652,0.94844,0.004609999999999975,False,False
+France,area_average,area_average:bretagne,Bretagne,bretagne,MQ,38.55036144208225,39.09579091218368,0.001,0.22384,0.77516,0.4417,False,True
+France,area_average,area_average:bretagne,Bretagne,bretagne,TAYLOR_THIRD,38.70943494556573,39.26414209698667,0.02352,0.03156,0.94492,0.012170000000000014,False,False
+France,area_average,area_average:bretagne,Bretagne,bretagne,VBC,38.71924960100153,39.2743155085823,0.02796,0.02748,0.94456,0.026890000000000025,False,False
+France,area_average,area_average:nouvelle_aquitaine,Nouvelle-Aquitaine,nouvelle_aquitaine,MQ,41.38381213242378,41.64816030097873,8e-05,0.44604,0.55388,0.6332,False,True
+France,area_average,area_average:nouvelle_aquitaine,Nouvelle-Aquitaine,nouvelle_aquitaine,TAYLOR_THIRD,41.50314091793584,41.771697411387926,0.02484,0.02804,0.94712,0.019569999999999976,False,False
+France,area_average,area_average:nouvelle_aquitaine,Nouvelle-Aquitaine,nouvelle_aquitaine,VBC,41.50416362913808,41.77266801446576,0.02608,0.02748,0.94644,0.014090000000000047,False,False
+France,area_average,area_average:occitanie,Occitanie,occitanie,MQ,41.46487019884052,41.73516144432392,0.0,0.37032,0.62968,0.58425,False,True
+France,area_average,area_average:occitanie,Occitanie,occitanie,TAYLOR_THIRD,41.57382893765139,41.848119128335995,0.02096,0.02756,0.95148,0.014090000000000047,False,False
+France,area_average,area_average:occitanie,Occitanie,occitanie,VBC,41.57470112025012,41.8490173576503,0.02164,0.02656,0.9518,0.009480000000000044,False,False
+France,area_average,area_average:auvergne_rhone_alpes,Auvergne-Rhône-Alpes,auvergne_rhone_alpes,MQ,40.51166423878786,40.77894292677335,0.00044,0.26468,0.73488,0.49872999999999995,False,True
+France,area_average,area_average:auvergne_rhone_alpes,Auvergne-Rhône-Alpes,auvergne_rhone_alpes,TAYLOR_THIRD,40.599416251763756,40.869615451111244,0.02252,0.02852,0.94896,0.017979999999999996,False,False
+France,area_average,area_average:auvergne_rhone_alpes,Auvergne-Rhône-Alpes,auvergne_rhone_alpes,VBC,40.599331042894946,40.86952225334206,0.02236,0.0288,0.94884,0.018350000000000033,False,False
+France,area_average,area_average:provence_alpes_cote_d_azur,Provence-Alpes-Côte d'Azur,provence_alpes_cote_d_azur,MQ,40.09446953470215,40.47669909686069,0.00096,0.19372,0.80532,0.42186,False,True
+France,area_average,area_average:provence_alpes_cote_d_azur,Provence-Alpes-Côte d'Azur,provence_alpes_cote_d_azur,TAYLOR_THIRD,40.199165587736935,40.587078285524306,0.02272,0.02568,0.9516,0.007529999999999981,False,False
+France,area_average,area_average:provence_alpes_cote_d_azur,Provence-Alpes-Côte d'Azur,provence_alpes_cote_d_azur,VBC,40.206585701257985,40.59485593460453,0.0274,0.02144,0.95116,0.035619999999999985,False,False
+France,area_average,area_average:corse,Corse,corse,MQ,40.93504158861117,41.717097718104256,0.00496,0.08764,0.9074,0.2374,False,True
+France,area_average,area_average:corse,Corse,corse,TAYLOR_THIRD,41.050740907246585,41.842268070969595,0.0262,0.02424,0.94956,0.005929999999999991,False,False
+France,area_average,area_average:corse,Corse,corse,VBC,41.05048493938196,41.841986318810044,0.02616,0.02424,0.9496,0.005570000000000019,False,False
+France,contrast,contrast:hauts_de_france:provence_alpes_cote_d_azur,Hauts-de-France - Provence-Alpes-Côte d'Azur,hauts_de_france:provence_alpes_cote_d_azur,MQ,-0.4970944523712646,0.18948973664621604,0.00964,0.06936,0.921,0.17644000000000004,False,True
+France,contrast,contrast:hauts_de_france:provence_alpes_cote_d_azur,Hauts-de-France - Provence-Alpes-Côte d'Azur,hauts_de_france:provence_alpes_cote_d_azur,TAYLOR_THIRD,-0.4281832113679016,0.2692250987730347,0.02512,0.0284,0.94648,0.015199999999999991,False,False
+France,contrast,contrast:hauts_de_france:provence_alpes_cote_d_azur,Hauts-de-France - Provence-Alpes-Côte d'Azur,hauts_de_france:provence_alpes_cote_d_azur,VBC,-0.4234941700253998,0.2750159274339623,0.02632,0.026,0.94768,0.0070199999999999985,False,False
+Canada,area_average,area_average:canadas_north,Canada’s North,canadas_north,MQ,97.64690518004106,129.32638397300838,0.006169230769230769,0.0727076923076923,0.9211230769230769,0.2268115384615385,False,True
+Canada,area_average,area_average:canadas_north,Canada’s North,canadas_north,TAYLOR_THIRD,101.14283769804663,134.1512569908009,0.02406153846153846,0.026584615384615384,0.9493538461538461,0.03112307692307692,False,False
+Canada,area_average,area_average:canadas_north,Canada’s North,canadas_north,VBC,101.07485840096325,134.06273380696624,0.023446153846153846,0.027061538461538463,0.9494923076923077,0.03491923076923076,False,False
+Canada,area_average,area_average:british_columbia,British Columbia,british_columbia,MQ,156.71483368769302,185.72637733119086,0.003246153846153846,0.10353846153846154,0.8932153846153846,0.27779230769230767,False,True
+Canada,area_average,area_average:british_columbia,British Columbia,british_columbia,TAYLOR_THIRD,161.1543024308378,191.6978536640685,0.02413846153846154,0.03283076923076923,0.9430307692307692,0.017300000000000093,False,False
+Canada,area_average,area_average:british_columbia,British Columbia,british_columbia,VBC,161.07682478857095,191.5965502932672,0.02356923076923077,0.03341538461538462,0.9430153846153846,0.02113846153846155,False,False
+Canada,area_average,area_average:prairies,Prairies,prairies,MQ,88.84061859802398,111.08663163941809,0.004646153846153846,0.0682,0.9271538461538461,0.2420846153846154,False,True
+Canada,area_average,area_average:prairies,Prairies,prairies,TAYLOR_THIRD,91.58824309117043,114.55678150115519,0.02506153846153846,0.028692307692307694,0.9462461538461538,0.02813461538461537,False,False
+Canada,area_average,area_average:prairies,Prairies,prairies,VBC,91.53032273965609,114.48904115535052,0.024307692307692308,0.02936923076923077,0.9463230769230769,0.03214230769230764,False,False
+Canada,area_average,area_average:ontario,Ontario,ontario,MQ,123.47386019169437,192.32147691351736,0.013723076923076923,0.04036923076923077,0.9459076923076923,0.09991923076923076,False,False
+Canada,area_average,area_average:ontario,Ontario,ontario,TAYLOR_THIRD,126.46058526738022,197.40428785840206,0.026615384615384614,0.027907692307692307,0.9454769230769231,0.011265384615384622,False,False
+Canada,area_average,area_average:ontario,Ontario,ontario,VBC,126.41511729969821,197.3361043114393,0.0264,0.028076923076923076,0.9455230769230769,0.012450000000000017,False,False
+Canada,area_average,area_average:quebec,Quebec,quebec,MQ,126.8309223751142,190.90839414175124,0.015661538461538463,0.03596923076923077,0.9483692307692307,0.07890769230769229,False,False
+Canada,area_average,area_average:quebec,Quebec,quebec,TAYLOR_THIRD,129.02514295873766,194.64908965217677,0.02483076923076923,0.025569230769230768,0.9496,0.00967307692307684,False,False
+Canada,area_average,area_average:quebec,Quebec,quebec,VBC,129.00548484257308,194.61822355263087,0.024784615384615384,0.025707692307692306,0.9495076923076923,0.01006153846153851,False,False
+Canada,area_average,area_average:atlantic,Atlantic,atlantic,MQ,172.33525716874576,224.1518044001032,0.008784615384615384,0.049,0.9422153846153846,0.15128846153846148,False,False
+Canada,area_average,area_average:atlantic,Atlantic,atlantic,TAYLOR_THIRD,176.09039851727712,229.61943673285904,0.02509230769230769,0.027307692307692307,0.9476,0.01466538461538458,False,False
+Canada,area_average,area_average:atlantic,Atlantic,atlantic,VBC,176.0511694321679,229.5681454629164,0.024938461538461538,0.02749230769230769,0.9475692307692307,0.01601923076923084,False,False
+Canada,contrast,contrast:atlantic:prairies,Atlantic - Prairies,atlantic:prairies,MQ,70.56044309068503,126.85894628920315,0.023323076923076922,0.036015384615384616,0.9406615384615384,0.04434615384615381,False,False
+Canada,contrast,contrast:atlantic:prairies,Atlantic - Prairies,atlantic:prairies,TAYLOR_THIRD,71.16572367629205,129.27017864750212,0.02643076923076923,0.02743076923076923,0.9461384615384615,0.005773076923076936,False,False
+Canada,contrast,contrast:atlantic:prairies,Atlantic - Prairies,atlantic:prairies,VBC,71.19283105501408,129.28143352031094,0.026523076923076924,0.02743076923076923,0.9460461538461539,0.006246153846153846,False,False

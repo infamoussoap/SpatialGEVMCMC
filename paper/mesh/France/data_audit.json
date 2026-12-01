@@ -1,0 +1,31 @@
+{
+  "dataset": "France",
+  "stations": 2550,
+  "observed_maxima": 57493,
+  "zero_maxima_retained": 0,
+  "negative_maxima_retained": 0,
+  "all_zero_stations_retained": 0,
+  "constant_stations_with_multiple_blocks": 0,
+  "min_blocks_per_station": 10,
+  "max_blocks_per_station": 30,
+  "response_min": 9.6,
+  "response_max": 46.0,
+  "automatic_quality_filtering": false,
+  "minimum_valid_day_fraction": 0.7,
+  "minimum_accepted_years": 10,
+  "first_year": 1996,
+  "last_year": 2025,
+  "mesh_vertices": 2500,
+  "geometry_unchanged": true,
+  "quality_control": {
+    "accepted_quality_codes": [
+      0,
+      1
+    ],
+    "station_identifier": "station_id"
+  },
+  "primary_annual_blocks": 63148,
+  "minimum_observed_coverage": 0.7013698630136986,
+  "source_csv": "data/clean_data/France/annual_maxima.csv",
+  "prepared_utc": "2026-10-25T20:37:34.421793+00:00"
+}

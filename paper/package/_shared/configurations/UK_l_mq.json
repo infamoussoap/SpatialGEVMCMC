@@ -1,0 +1,35 @@
+{
+  "model": {
+    "mu_prior": {
+      "rho0": 300.0,
+      "p_rho": 0.5,
+      "tau0": 15.0,
+      "p_tau": 0.5
+    },
+    "logsigma_prior": {
+      "rho0": 300.0,
+      "p_rho": 0.5,
+      "tau0": 0.5,
+      "p_tau": 0.5
+    },
+    "mu_intercept": 32.91643966946051,
+    "logsigma_intercept": 2.3850142407961066,
+    "response_units": "mm",
+    "coordinate_units": "km"
+  },
+  "xi": {
+    "xi_max": 0.5,
+    "zeta_prior_mean": 0.0,
+    "zeta_prior_sd": 0.65
+  },
+  "laplace": {
+    "field_tolerance": 2e-06,
+    "field_maxiter": 100,
+    "marginal_tolerance": 0.0003,
+    "marginal_maxiter": 150,
+    "curvature_step": 0.001
+  },
+  "dataset": "UK",
+  "draws": 20000,
+  "seed": 0
+}

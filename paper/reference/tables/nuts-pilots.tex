@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Matched Edinburgh NUTS tuning runs for the design of
+Section~\ref{sec:design}; only target acceptance changes. Divergences count the 20,000 retained
+transitions, excluding warmup. Rank/ESS extrema use the saved
+sampler-coordinate inventory; passing that screen does not
+remove divergence warnings.}
+\label{tab:nuts-pilots}
+\begin{tabular}{rrrrrrl}
+\toprule
+Target & Div. & Rate (\%) & $\max\widehat R$ & Min bulk
+& Min tail & Screen\\
+\midrule
+0.8 & 1,125 & 5.625 & 1.0179 & 191 & 39 & Fail\\
+0.9 & 333 & 1.665 & 1.0057 & 2547 & 1463 & Pass\\
+0.95 & 284 & 1.420 & 1.0014 & 2787 & 2266 & Pass\\
+0.995 & 39 & 0.195 & 1.0016 & 3059 & 2897 & Pass\\
+\bottomrule
+\end{tabular}
+\end{table}

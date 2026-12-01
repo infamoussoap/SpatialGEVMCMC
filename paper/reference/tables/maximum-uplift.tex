@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Northern station-maximum diagnostics. $K$ is the maximum CDF
+discrepancy, $S$ the empirical SD ratio, and $U$ the reference mass above
+the approximate 95\% interval's upper endpoint. The final two columns
+give $\max_i\widehat\E[Z_i]$ and the maximization contribution
+$\widehat\E[\max_iZ_i]-\max_i\widehat\E[Z_i]$
+(mm, degrees Celsius, and cm). These are
+finite-run summaries of the station-maximum diagnostic.}
+\label{tab:maximum-uplift}\label{tab:station-set-accuracy}
+\begin{tabular}{llrrrrr}
+\toprule
+Dataset & Method & $K$ & $S$ & $U$ & \shortstack{Largest\\station mean}
+& \shortstack{Maximization\\contribution}\\
+\midrule
+UK & L-MQ & 0.080 & 0.947 & 0.045 & 180.658 & 5.042\\
+& L-MQ-TMC & 0.012 & 0.965 & 0.032 & 182.094 & 5.526\\
+& MCMC & --- & 1.000 & --- & 182.181 & 5.633\\
+France & L-MQ & 0.294 & 0.847 & 0.102 & 43.159 & 1.077\\
+& L-MQ-TMC & 0.122 & 0.871 & 0.057 & 43.288 & 1.129\\
+& MCMC & --- & 1.000 & --- & 43.290 & 1.265\\
+Canada & L-MQ & 0.053 & 0.940 & 0.040 & 664.360 & 1.858\\
+& L-MQ-TMC & 0.010 & 0.964 & 0.031 & 677.355 & 1.926\\
+& MCMC & --- & 1.000 & --- & 679.419 & 2.001\\
+\bottomrule
+\end{tabular}
+\end{table}

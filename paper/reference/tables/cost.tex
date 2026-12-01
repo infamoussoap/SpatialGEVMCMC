@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Five-chain MCMC totals and approximation fitting components. Draws are retained per chain; MCMC minutes sum complete sampler-call timers including warmup and all continuations. Diagnostic extrema cover sampler coordinates and natural-scale checks. L-MQ and incremental TMC seconds exclude shared draw generation and posterior assessment.}
+\label{tab:cost}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Dataset & Draws & MCMC min & $\max\rh$ & Min bulk & Min tail & MQ s & TMC s\\
+\midrule
+UK & 5,000 & 13.23 & 1.0013 & 1881 & 3325 & 15.60 & 0.509\\
+France & 5,000 & 41.92 & 1.0011 & 5626 & 8971 & 57.29 & 0.536\\
+Canada & 13,000 & 222.15 & 1.0082 & 583 & 791 & 59.68 & 0.502\\
+\bottomrule
+\end{tabular}
+\end{table}

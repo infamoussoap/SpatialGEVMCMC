@@ -1,0 +1,22 @@
+{
+  "first_year": 1996,
+  "last_year": 2025,
+  "minimum_valid_day_fraction": 0.7,
+  "minimum_accepted_years": 10,
+  "Canada": {
+    "positive_annual_maxima_only": true,
+    "station_identifier": "fixed_station_id",
+    "valid_days": "Sum of ECCC DAYS_WITH_VALID_SNOWFALL across available months"
+  },
+  "France": {
+    "accepted_quality_codes": [0, 1],
+    "station_identifier": "station_id"
+  },
+  "UK": {
+    "qc_version": 1,
+    "daily_observation_day_count": 1,
+    "finite_nonnegative_rainfall_only": true,
+    "duplicate_dates": "One valid day for coverage; maximum over valid records",
+    "station_identifier": "src_id"
+  }
+}

@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Regional accuracy over the eight detailed regions. The first
+two columns maximize CDF discrepancy over region averages and all
+within-country paired contrasts. The remaining columns summarize
+exceedance-area profiles only where $0.02\le p\le0.98$; $N$ is the
+number of correlated region--threshold coordinates. Counts are not
+independent tests. All $L>0.05$ counts are zero.}
+\label{tab:regional-accuracy}
+\begin{tabular}{llrrrrrr}
+\toprule
+Dataset & Method & $\max K(\overline z_R)$ & $\max K(\mathrm{contrast})$
+& $\max|D(A)|$ & $S(A)$ range & $U>.05$ & $N$\\
+\midrule
+UK & L-MQ & .473 & .346 & 1.049 & .852--1.174 & 127 & 149\\
+UK & L-MQ-TMC & .013 & .011 & .036 & .971--1.009 & 0 & 149\\
+UK & L-MQ-VBC & .016 & .015 & .041 & .970--1.009 & 0 & 149\\
+France & L-MQ & .466 & .176 & 1.148 & .791--1.151 & 109 & 109\\
+France & L-MQ-TMC & .019 & .015 & .141 & .935--1.021 & 0 & 109\\
+France & L-MQ-VBC & .036 & .007 & .116 & .943--1.022 & 0 & 109\\
+Canada & L-MQ & .242 & .044 & .915 & .883--1.070 & 47 & 81\\
+Canada & L-MQ-TMC & .028 & .006 & .083 & .966--1.003 & 0 & 81\\
+Canada & L-MQ-VBC & .032 & .006 & .092 & .965--1.003 & 0 & 81\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{
+Natural-scale hyperparameter posterior medians and quantiles from the
+four-chain comparison. Ranges are in km, $\tau_\mu$ is in mm, and $\tau_\eta$
+and $\xi$ are dimensionless. The interval endpoints are posterior
+percentiles. For each method pair, the final column gives the maximum
+absolute standardized difference across the median and two endpoints from
+Eq.~\eqref{eq:nuts-standardized-difference}, using the saved primary MCSE
+estimates.
+}
+\label{tab:nuts-hyperparameters}
+\begin{tabular*}{\linewidth}
+{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Parameter & Method & Median & $q_{.025}$ & $q_{.975}$ & Max. $|z|$\\
+\midrule
+$\rho_\mu$ & LR-S-HMC & 69.96 & 43.98 & 137.30 & 0.826\\
+ & NUTS & 69.68 & 43.88 & 134.19 & \\
+$\tau_\mu$ & LR-S-HMC & 8.33 & 6.52 & 13.23 & 1.005\\
+ & NUTS & 8.32 & 6.50 & 13.17 & \\
+$\rho_\eta$ & LR-S-HMC & 53.84 & 31.33 & 110.45 & 0.901\\
+ & NUTS & 54.18 & 31.07 & 110.20 & \\
+$\tau_\eta$ & LR-S-HMC & 0.2799 & 0.2164 & 0.4211 & 0.924\\
+ & NUTS & 0.2799 & 0.2156 & 0.4144 & \\
+$\xi$ & LR-S-HMC & 0.03950 & 0.01956 & 0.06034 & 1.054\\
+ & NUTS & 0.03956 & 0.01928 & 0.05996 & \\
+\bottomrule
+\end{tabular*}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{
+Batch-MCSE sensitivity over 3,347 paired comparisons at each batch count: 833
+station or network quantities contribute means, SDs, and interval endpoints,
+while five hyperparameters contribute medians and 95\% interval endpoints.
+Standardized differences divide LR-S-HMC minus NUTS by the root-sum-square
+batch MCSE. The signed maximum and its globally Holm-adjusted p-value concern
+the comparison attaining the largest absolute discrepancy at each batch
+count. Holm adjustment uses comparisons with available p-values and
+significance level 0.05. Absence of rejections does not establish posterior
+equivalence.
+}
+\label{tab:nuts-sensitivity}
+\begin{tabular*}{\linewidth}
+{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+\shortstack{Batches\\per chain} & \shortstack{Overall\\max. $|z|$} & \shortstack{Hyperparameter\\max. $|z|$} & \shortstack{Signed\\maximum $z$} & \shortstack{Maximum\\Holm $p$} & \shortstack{Global Holm\\rejections}\\
+\midrule
+20 & 3.522 & 1.124 & +3.522 & 1.000 & 0\\
+40 & 3.694 & 1.152 & +3.694 & 0.738 & 0\\
+80 & 3.642 & 1.149 & -3.642 & 0.905 & 0\\
+\bottomrule
+\end{tabular*}
+\end{table}

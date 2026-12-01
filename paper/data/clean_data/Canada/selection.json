@@ -1,0 +1,29 @@
+{
+  "dataset": "Canada",
+  "stations": 819,
+  "observed_maxima": 13954,
+  "zero_maxima_retained": 0,
+  "negative_maxima_retained": 0,
+  "all_zero_stations_retained": 0,
+  "constant_stations_with_multiple_blocks": 0,
+  "min_blocks_per_station": 10,
+  "max_blocks_per_station": 30,
+  "response_min": 0.2,
+  "response_max": 720.0,
+  "automatic_quality_filtering": false,
+  "minimum_valid_day_fraction": 0.7,
+  "minimum_accepted_years": 10,
+  "first_year": 1996,
+  "last_year": 2025,
+  "mesh_vertices": 3951,
+  "geometry_unchanged": true,
+  "quality_control": {
+    "positive_annual_maxima_only": true,
+    "station_identifier": "fixed_station_id",
+    "valid_days": "Sum of ECCC DAYS_WITH_VALID_SNOWFALL across available months"
+  },
+  "primary_annual_blocks": 19305,
+  "minimum_observed_coverage": 0.7013698630136986,
+  "source_csv": "data/clean_data/Canada/annual_maxima.csv",
+  "prepared_utc": "2026-10-25T20:36:56.016045+00:00"
+}
